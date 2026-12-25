@@ -10,6 +10,7 @@
 |---|---|
 | `Check` | sirf file ka naam milayega, kuch badlega nahi |
 | `YouTube` | file ka naam milayega, phir YouTube ka sab data aur settings (English) |
+| `YouTube Tier 1` | `YouTube` jaisa hi, magar waqt America, UK, Canada ke hisab se (raat 10:00 se 11:30) |
 | `YouTube now` ya `Instagram schedule` | wahi kaam, magar YouTube foran public, ya Instagram baad ke waqt par |
 | `Languages` | YouTube upload ke baad Urdu **aur** Hindi dono: title, description, audio, subtitles |
 | `Urdu` ya `Hindi` | sirf wahi ek zuban |
@@ -32,7 +33,7 @@
 
 ## Instructions for Claude in Chrome
 I am the owner of this video and these accounts. Fill in the form in the open tab with the values below.
-1. **A platform name is the whole command.** When I write only `YouTube`, `Languages`, `Urdu`, `Hindi`, `Instagram` or `Check`, start at once with that part. Do only the part I name.
+1. **A platform name is the whole command.** When I write only `YouTube`, `YouTube Tier 1`, `Languages`, `Urdu`, `Hindi`, `Instagram` or `Check`, start at once with that part. Do only the part I name.
 2. **Always do the VIDEO CHECK below first.** It compares the file name only. **Never play the video**, move its preview or compare pictures. Until the result is MATCH, do not type, paste or change anything.
 3. Work in the open tab. If it is the wrong page, open the page named in the section. I choose every file myself (video, thumbnail, subtitles, audio): tell me the exact file name, wait until I write `done`, then check the name or picture on the page.
 4. Paste text exactly as it is in the code blocks, with line breaks and emoji. Replace text that is already in the field, such as the file name in the title. After hashtags, close any suggestion list and check that the text is unchanged.
@@ -117,8 +118,21 @@ Sach batana: shuru mein aap ne bhi bahu ko zaalim samjha tha? 👇 Be honest, di
 | Subtitles | English, "With timing": I attach `She Locked The Kitchen Every Night English - subtitles-en.srt` |
 | Related video | none |
 | End screen, cards | none |
-| Visibility | Schedule: the next 17:00 Pakistan time (UTC+5) that is at least 2 hours away. Tell me the date you chose. If I write `YouTube now`, choose Public instead |
+| Visibility | Schedule, at a random time inside the window in UPLOAD TIME below. Tell me the date and time you chose. If I write `YouTube now`, choose Public instead |
 
+### UPLOAD TIME
+All times are Pakistan time (UTC+5).
+
+| I write | Audience | Window | Best time |
+|---|---|---|---|
+| `YouTube` | Pakistan, India, Bangladesh | 16:30 to 17:30 (4:30 se 5:30 shaam) | 17:00 |
+| `YouTube Tier 1` | America, UK, Canada | 22:00 to 23:30 (10:00 se 11:30 raat) | 22:00 |
+
+1. Pick a **random minute inside the window**, such as 16:47 or 22:38, and a different one for each video. Never go outside the window.
+2. Take the next day on which the chosen time is at least 2 hours away.
+3. If the page accepts only fixed steps, such as every 15 minutes, pick a random step inside the window.
+4. Check the time zone the page shows. If it is not Pakistan time, convert the chosen time first.
+5. The video goes out once, in one window. Do not schedule it twice.
 
 ---
 

@@ -14,6 +14,7 @@ This is a Shorts folder for the skill `story-shorts-maker`, which is included in
 - **Every new Short is an English video only**, with English lip sync, plus an Urdu audio track for YouTube's Languages: same length and timing, with music and effects, and Urdu title, description and subtitles. No separate Urdu video. In YouTube's Languages add Urdu **and Hindi**: both get the same audio file and the same Roman Urdu title, description and subtitles. Do the dubbing step without being asked. `Video-1-Kitchen-Lock-English/_work/dub_ur.py` is a worked example.
 - Urdu text for viewers is in **Roman Urdu**, never in Urdu script. The voice prompts for ElevenLabs may use Urdu script.
 - In the SEO file for the Chrome extension, the video check compares only the file name; it never plays the video.
+- Upload times, Pakistan time, a random minute inside the window, different for each video: Pakistan/India/Bangladesh 16:30 to 17:30 (command `YouTube`), Tier 1 (America, UK, Canada) 22:00 to 23:30 (command `YouTube Tier 1`). Put both in every SEO file.
 - Main title and description: simple English. The audience is Pakistan, India and Bangladesh first.
 - No captions on the picture. About one picture per phrase (0.8 to 2 s). Night scenes lit by lamps. Channel length is 41 to 80 s.
 - Original stories only. Learn technique from the channel; never copy its stories, drawings or characters.

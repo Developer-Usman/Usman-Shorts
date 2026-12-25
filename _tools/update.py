@@ -34,10 +34,12 @@ def main():
         sys.exit("STOP: the original folders are not on this computer. Nothing was changed.")
     rsync(SKILL, DST)
     rsync(f"{SRC}/AhtyshamAfzal-v3", f"{ROOT}/AhtyshamAfzal-v3")
-    rsync(f"{SRC}/_work", f"{ROOT}/Channel-Data")
+    rsync(f"{SRC}/_work", f"{ROOT}/Channel-Data", "--exclude=/sources/")          # saved web pages belong to others
     subprocess.run(["cp", "-p", f"{SRC}/CHANNEL-ANALYSIS.md", ROOT], check=True)
     for v in sorted(os.listdir(SRC)):
-        if v.startswith("Video-") and os.path.isdir(f"{SRC}/{v}"):       # test pictures, old MP4s and log readers stay out
+        if v.startswith("Video-") and os.path.isdir(f"{SRC}/{v}") and not [f for f in os.listdir(f"{SRC}/{v}") if f.endswith(".mp4") and f != "TEST.mp4"]:
+            print(f"left out, not finished yet: {v}")
+        elif v.startswith("Video-") and os.path.isdir(f"{SRC}/{v}"):       # test pictures, old MP4s and log readers stay out
             rsync(f"{SRC}/{v}", f"{ROOT}/{v}", *[f"--exclude=/_work/**{x}" for x in (".png", ".jpg", ".mp4", "browser.sh", "fetch.py", "err.txt")],
                   "--exclude=/_work/big/", "--exclude=/_work/_*")
     # --- fixes for other computers, only in this copy ---

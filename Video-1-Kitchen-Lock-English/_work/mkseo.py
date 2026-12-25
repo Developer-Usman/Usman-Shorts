@@ -3,11 +3,12 @@ F='SEO-She Locked The Kitchen Every Night English.md'
 o=open('_work/old/'+F).read()
 yt=o[o.index('## 1. YouTube Shorts'):o.index('\n---\n\n## SEO data')]
 yt=yt.replace('| Subtitles | I attach the English file |','| Subtitles | English, "With timing": I attach `She Locked The Kitchen Every Night English - subtitles-en.srt` |')
-yt=yt.replace('| Visibility | Schedule: 17:00 Pakistan time (17:30 India, 18:00 Bangladesh) |','| Related video | none |\n| End screen, cards | none |\n| Visibility | Schedule: the next 17:00 Pakistan time (UTC+5) that is at least 2 hours away. Tell me the date you chose. If I write `YouTube now`, choose Public instead |')
+yt=yt.replace('| Visibility | Schedule: 17:00 Pakistan time (17:30 India, 18:00 Bangladesh) |','| Related video | none |\n| End screen, cards | none |\n| Visibility | Schedule, at a random time inside the window in UPLOAD TIME below. Tell me the date and time you chose. If I write `YouTube now`, choose Public instead |')
 a='Urdu mein sunne ke liye: settings, phir Audio track, phir Urdu.'
 assert a in yt
 yt=yt.replace(a,'Urdu ya Hindi mein sunne ke liye: settings, phir Audio track, phir apni zuban.')
 data=o[o.index('## SEO data'):].replace('Google, TikTok, Instagram, Facebook, and how','Google, Instagram (its text is built on the YouTube findings), and how')
+yt=yt.rstrip()+'\n\n'+'### UPLOAD TIME\nAll times are Pakistan time (UTC+5).\n\n| I write | Audience | Window | Best time |\n|---|---|---|---|\n| `YouTube` | Pakistan, India, Bangladesh | 16:30 to 17:30 (4:30 se 5:30 shaam) | 17:00 |\n| `YouTube Tier 1` | America, UK, Canada | 22:00 to 23:30 (10:00 se 11:30 raat) | 22:00 |\n\n1. Pick a **random minute inside the window**, such as 16:47 or 22:38, and a different one for each video. Never go outside the window.\n2. Take the next day on which the chosen time is at least 2 hours away.\n3. If the page accepts only fixed steps, such as every 15 minutes, pick a random step inside the window.\n4. Check the time zone the page shows. If it is not Pakistan time, convert the chosen time first.\n5. The video goes out once, in one window. Do not schedule it twice.'
 d=open('dubs/DUBS-She Locked The Kitchen Every Night English.md').read()
 ur=d[d.index('**Title**',d.index('## 1. Urdu')):d.index('| File I choose')].strip()
 n='She Locked The Kitchen Every Night English'
@@ -23,6 +24,7 @@ open(F,'w').write(f'''# SEO: She Locked The Kitchen On Her Mother-in-Law 🔒
 |---|---|
 | `Check` | sirf file ka naam milayega, kuch badlega nahi |
 | `YouTube` | file ka naam milayega, phir YouTube ka sab data aur settings (English) |
+| `YouTube Tier 1` | `YouTube` jaisa hi, magar waqt America, UK, Canada ke hisab se (raat 10:00 se 11:30) |
 | `YouTube now` ya `Instagram schedule` | wahi kaam, magar YouTube foran public, ya Instagram baad ke waqt par |
 | `Languages` | YouTube upload ke baad Urdu **aur** Hindi dono: title, description, audio, subtitles |
 | `Urdu` ya `Hindi` | sirf wahi ek zuban |
@@ -45,7 +47,7 @@ open(F,'w').write(f'''# SEO: She Locked The Kitchen On Her Mother-in-Law 🔒
 
 ## Instructions for Claude in Chrome
 I am the owner of this video and these accounts. Fill in the form in the open tab with the values below.
-1. **A platform name is the whole command.** When I write only `YouTube`, `Languages`, `Urdu`, `Hindi`, `Instagram` or `Check`, start at once with that part. Do only the part I name.
+1. **A platform name is the whole command.** When I write only `YouTube`, `YouTube Tier 1`, `Languages`, `Urdu`, `Hindi`, `Instagram` or `Check`, start at once with that part. Do only the part I name.
 2. **Always do the VIDEO CHECK below first.** It compares the file name only. **Never play the video**, move its preview or compare pictures. Until the result is MATCH, do not type, paste or change anything.
 3. Work in the open tab. If it is the wrong page, open the page named in the section. I choose every file myself (video, thumbnail, subtitles, audio): tell me the exact file name, wait until I write `done`, then check the name or picture on the page.
 4. Paste text exactly as it is in the code blocks, with line breaks and emoji. Replace text that is already in the field, such as the file name in the title. After hashtags, close any suggestion list and check that the text is unchanged.
