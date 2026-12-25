@@ -1,0 +1,666 @@
+{
+ "music": {
+  "file": "music.mp3",
+  "skip": 0.0,
+  "fade_out": [
+   79.89,
+   80.8
+  ],
+  "under_voice_db": -9,
+  "gap_db": -3
+ },
+ "sfx": [
+  {
+   "name": "teashop",
+   "at": "s1",
+   "level": -31,
+   "until": "s3",
+   "fade_in": 0.15,
+   "fade_out": 0.3
+  },
+  {
+   "name": "teashop",
+   "at": "s4",
+   "level": -30,
+   "until": "s5",
+   "fade_in": 0.15,
+   "fade_out": 0.3
+  },
+  {
+   "name": "teashop",
+   "at": "s14",
+   "level": -30,
+   "until": "s15",
+   "fade_in": 0.15,
+   "fade_out": 0.3
+  },
+  {
+   "name": "teashop",
+   "at": "s25",
+   "level": -33,
+   "until": "s26",
+   "fade_in": 0.15,
+   "fade_out": 0.3
+  },
+  {
+   "name": "teashop",
+   "at": "s28",
+   "level": -33,
+   "until": "s33",
+   "fade_in": 0.15,
+   "fade_out": 0.3
+  },
+  {
+   "name": "teashop",
+   "at": "s37",
+   "level": -34,
+   "until": "s38",
+   "fade_in": 0.15,
+   "fade_out": 0.3
+  },
+  {
+   "name": "teashop",
+   "at": "s43",
+   "level": -37,
+   "until": "s50",
+   "fade_in": 0.15,
+   "fade_out": 0.3
+  },
+  {
+   "name": "night",
+   "at": "s9",
+   "level": -32,
+   "until": "s10",
+   "fade_in": 0.3,
+   "fade_out": 0.4
+  },
+  {
+   "name": "night",
+   "at": "s16",
+   "level": -32,
+   "until": "s18",
+   "fade_in": 0.3,
+   "fade_out": 0.4
+  },
+  {
+   "name": "night",
+   "at": "s42",
+   "level": -32,
+   "until": "s43",
+   "fade_in": 0.3,
+   "fade_out": 0.4
+  },
+  {
+   "name": "night",
+   "at": "s50",
+   "level": -32,
+   "until": "end",
+   "fade_in": 0.3,
+   "fade_out": 0.4
+  },
+  {
+   "name": "garden",
+   "at": "s5",
+   "level": -31,
+   "until": "s7",
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "name": "garden",
+   "at": "s11",
+   "level": -31,
+   "until": "s14",
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "name": "garden",
+   "at": "s34",
+   "level": -31,
+   "until": "s36",
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "name": "sea",
+   "at": "s18",
+   "level": -28,
+   "until": "s23",
+   "fade_in": 0.4,
+   "fade_out": 0.4
+  },
+  {
+   "name": "sea",
+   "at": "s41",
+   "level": -29,
+   "until": "s42",
+   "skip": 5,
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "name": "fire",
+   "at": "s42",
+   "level": -31,
+   "until": "s43",
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "name": "fire",
+   "at": "s50",
+   "level": -31,
+   "until": "end",
+   "fade_in": 0.4,
+   "fade_out": 0.5
+  },
+  {
+   "name": "bus",
+   "at": "s23",
+   "level": -26,
+   "until": "s24",
+   "fade_in": 0.2,
+   "fade_out": 0.2
+  },
+  {
+   "name": "pour",
+   "at": "s1+0.2",
+   "level": -27
+  },
+  {
+   "name": "pour",
+   "at": "s25-0.1",
+   "level": -21,
+   "length": 1.15,
+   "fade_out": 0.1
+  },
+  {
+   "name": "heart",
+   "at": "s8-0.05",
+   "level": -17,
+   "skip": 0.28,
+   "length": 1.1,
+   "fade_out": 0.2
+  },
+  {
+   "name": "heart",
+   "at": "s15+0.3",
+   "level": -21,
+   "skip": 0.28,
+   "length": 2.1,
+   "fade_out": 0.3
+  },
+  {
+   "name": "clatter",
+   "at": "s8+1.05",
+   "level": -23,
+   "skip": 1.62
+  },
+  {
+   "name": "clatter",
+   "at": "s13",
+   "level": -28,
+   "skip": 0.45,
+   "length": 0.75,
+   "fade_out": 0.15
+  },
+  {
+   "name": "brick",
+   "at": "s12+0.1",
+   "level": -24,
+   "skip": 0.2,
+   "length": 0.4
+  },
+  {
+   "name": "bell",
+   "at": "s18",
+   "level": -20
+  },
+  {
+   "name": "bell",
+   "at": "s36",
+   "level": -27
+  },
+  {
+   "name": "scissors",
+   "at": "s19+0.17",
+   "level": -17
+  },
+  {
+   "name": "slap",
+   "at": [
+    "s26+0.2",
+    "s26+0.7",
+    "s26+1.2"
+   ],
+   "level": -19,
+   "skip": 0.68,
+   "length": 0.35
+  },
+  {
+   "name": "cheer",
+   "at": "s27-0.1",
+   "level": -24,
+   "skip": 0.3,
+   "length": 2.6,
+   "fade_out": 0.5
+  },
+  {
+   "name": "cheer",
+   "at": "s36",
+   "level": -32,
+   "skip": 0.3,
+   "length": 1.8,
+   "fade_out": 0.5
+  },
+  {
+   "name": "smash",
+   "at": "s32-0.05",
+   "level": -15,
+   "skip": 0.225
+  },
+  {
+   "name": "coin",
+   "at": "s33+0.52",
+   "level": -19
+  },
+  {
+   "name": "door",
+   "at": "s39+0.56",
+   "level": -19,
+   "skip": 0.55,
+   "length": 0.6,
+   "fade_out": 0.2
+  },
+  {
+   "name": "lock",
+   "at": "s39+0.85",
+   "level": -24
+  },
+  {
+   "name": "stamp",
+   "at": [
+    "s46+0.2",
+    "s47+0.2",
+    "s47+0.82"
+   ],
+   "level": -20
+  },
+  {
+   "name": "whoosh",
+   "at": [
+    "s5-0.15",
+    "s11-0.15",
+    "s18-0.15",
+    "s23-0.15",
+    "s28-0.15",
+    "s36-0.15",
+    "s42-0.15"
+   ],
+   "level": -29
+  },
+  {
+   "name": "whoosh",
+   "at": [
+    "s20+0.1",
+    "s24+0.05",
+    "s24+0.6",
+    "s31+0.05",
+    "s34"
+   ],
+   "level": -30
+  },
+  {
+   "name": "boom",
+   "at": [
+    "s1",
+    "s3",
+    "s15",
+    "s50+0.1"
+   ],
+   "level": -20
+  },
+  {
+   "name": "boom",
+   "at": [
+    "s8+0.95",
+    "s22",
+    "s32",
+    "s48"
+   ],
+   "level": -18
+  },
+  {
+   "name": "boom",
+   "at": [
+    "s7",
+    "s9+0.2",
+    "s17",
+    "s21",
+    "s28",
+    "s29",
+    "s30",
+    "s37+0.2",
+    "s41+1.2",
+    "s44",
+    "s49",
+    "s50+1.4"
+   ],
+   "level": -24
+  },
+  {
+   "name": "boom",
+   "at": [
+    "s10+0.1",
+    "s35+0.3",
+    "s43+0.2"
+   ],
+   "level": -27
+  }
+ ],
+ "duration": 84.38,
+ "shots": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 2,
+   "start": 2.53,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 3,
+   "start": 4.29,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 4,
+   "start": 5.58,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 5,
+   "start": 7.85,
+   "join": "flow",
+   "end_frame": false
+  },
+  {
+   "n": 6,
+   "start": 9.31,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 7,
+   "start": 11.07,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 8,
+   "start": 12.86,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 9,
+   "start": 14.89,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 10,
+   "start": 16.98,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 11,
+   "start": 19.34,
+   "join": "flow",
+   "end_frame": false
+  },
+  {
+   "n": 12,
+   "start": 20.63,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 13,
+   "start": 21.59,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 14,
+   "start": 22.39,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 15,
+   "start": 23.27,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 16,
+   "start": 25.75,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 17,
+   "start": 26.87,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 18,
+   "start": 28.47,
+   "join": "flow",
+   "end_frame": false
+  },
+  {
+   "n": 19,
+   "start": 30.55,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 20,
+   "start": 31.91,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 21,
+   "start": 33.7,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 22,
+   "start": 35.14,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 23,
+   "start": 36.06,
+   "join": "flow",
+   "end_frame": false
+  },
+  {
+   "n": 24,
+   "start": 38.38,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 25,
+   "start": 39.58,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 26,
+   "start": 40.62,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 27,
+   "start": 42.18,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 28,
+   "start": 44.78,
+   "join": "flow",
+   "end_frame": false
+  },
+  {
+   "n": 29,
+   "start": 45.82,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 30,
+   "start": 46.58,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 31,
+   "start": 47.3,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 32,
+   "start": 48.06,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 33,
+   "start": 49.58,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 34,
+   "start": 50.7,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 35,
+   "start": 51.9,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 36,
+   "start": 54.28,
+   "join": "flow",
+   "end_frame": false
+  },
+  {
+   "n": 37,
+   "start": 56.08,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 38,
+   "start": 57.24,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 39,
+   "start": 58.8,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 40,
+   "start": 60.24,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 41,
+   "start": 63.12,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 42,
+   "start": 65.73,
+   "join": "flow",
+   "end_frame": false
+  },
+  {
+   "n": 43,
+   "start": 69.27,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 44,
+   "start": 72.04,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 45,
+   "start": 73.27,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 46,
+   "start": 75.27,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 47,
+   "start": 77.04,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 48,
+   "start": 78.8,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 49,
+   "start": 79.8,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 50,
+   "start": 81.0,
+   "join": "flow",
+   "end_frame": false
+  }
+ ],
+ "title": "The Man Who Was Her Mother"
+}

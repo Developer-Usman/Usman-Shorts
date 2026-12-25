@@ -15,6 +15,8 @@ This is a Shorts folder for the skill `story-shorts-maker`, which is included in
 - Urdu text for viewers is in **Roman Urdu**, never in Urdu script. The voice prompts for ElevenLabs may use Urdu script.
 - In the SEO file for the Chrome extension, the video check compares only the file name; it never plays the video.
 - Upload times, Pakistan time, a random minute inside the window, different for each video: Pakistan/India/Bangladesh 16:30 to 17:30 (command `YouTube`), Tier 1 (America, UK, Canada) 22:00 to 23:30 (command `YouTube Tier 1`). Put both in every SEO file.
+- With every finished video give the thumbnail **and its complete AI image prompt**, in `UPLOAD-PACK.md` and in the chat message, also when the thumbnail is drawn in code. Example: `Video-2-Muthu-Master/UPLOAD-PACK.md`.
+- When a rule, the skill or a preference changes, ask the user at the end whether to update the GitHub repo. Push only after the yes.
 - Main title and description: simple English. The audience is Pakistan, India and Bangladesh first.
 - No captions on the picture. About one picture per phrase (0.8 to 2 s). Night scenes lit by lamps. Channel length is 41 to 80 s.
 - Original stories only. Learn technique from the channel; never copy its stories, drawings or characters.
@@ -22,7 +24,7 @@ This is a Shorts folder for the skill `story-shorts-maker`, which is included in
 - Claude cannot hear: ask the user to listen before upload.
 - ElevenLabs generations cost credits: never repeat a call as a retry.
 
-Read before a new video: `CHANNEL-ANALYSIS.md` (what works), the style file in the skill, `ELEVENLABS.md` (voices and prompts), and `Video-1-Kitchen-Lock-English/` as the finished example (`Art.tsx` has the people, `Shots.tsx` all 38 shots). New videos go in `Video-N-Short-Name/` here.
+Read before a new video: `CHANNEL-ANALYSIS.md` (what works), the style file in the skill, `ELEVENLABS.md` (voices and prompts), and `Video-1-Kitchen-Lock-English/` as the finished example (`Art.tsx` has the people, `Shots.tsx` all 38 shots). `Video-2-Muthu-Master/` is the newest: 50 shots, more people and places, a true story. New videos go in `Video-N-Short-Name/` here.
 
 `_work/` in the videos holds one-off helper scripts of that video. Of these, `final.sh <py> <skill>/scripts` makes the final render, the colour pass and the audit.
 

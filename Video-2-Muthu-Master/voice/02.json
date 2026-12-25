@@ -1,0 +1,30 @@
+{
+ "words": [
+  {
+   "text": "Master!",
+   "type": "word",
+   "start": 0.085,
+   "end": 0.725
+  },
+  {
+   "text": "One",
+   "type": "word",
+   "start": 0.885,
+   "end": 1.045
+  },
+  {
+   "text": "more",
+   "type": "word",
+   "start": 1.165,
+   "end": 1.285
+  },
+  {
+   "text": "tea!",
+   "type": "word",
+   "start": 1.445,
+   "end": 1.925
+  }
+ ],
+ "duration": 1.92,
+ "snapped": false
+}

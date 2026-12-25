@@ -1,0 +1,84 @@
+{
+ "words": [
+  {
+   "text": "This",
+   "type": "word",
+   "start": 0.164,
+   "end": 0.404
+  },
+  {
+   "text": "name",
+   "type": "word",
+   "start": 0.484,
+   "end": 0.724
+  },
+  {
+   "text": "kept",
+   "type": "word",
+   "start": 0.884,
+   "end": 1.044
+  },
+  {
+   "text": "my",
+   "type": "word",
+   "start": 1.124,
+   "end": 1.284
+  },
+  {
+   "text": "daughter",
+   "type": "word",
+   "start": 1.364,
+   "end": 1.684
+  },
+  {
+   "text": "safe.",
+   "type": "word",
+   "start": 1.764,
+   "end": 2.604
+  },
+  {
+   "text": "I",
+   "type": "word",
+   "start": 3.044,
+   "end": 3.124
+  },
+  {
+   "text": "will",
+   "type": "word",
+   "start": 3.204,
+   "end": 3.284
+  },
+  {
+   "text": "be",
+   "type": "word",
+   "start": 3.364,
+   "end": 3.524
+  },
+  {
+   "text": "Muthu",
+   "type": "word",
+   "start": 3.564,
+   "end": 4.244
+  },
+  {
+   "text": "until",
+   "type": "word",
+   "start": 4.404,
+   "end": 4.564
+  },
+  {
+   "text": "I",
+   "type": "word",
+   "start": 4.724,
+   "end": 4.764
+  },
+  {
+   "text": "die.",
+   "type": "word",
+   "start": 4.804,
+   "end": 5.284
+  }
+ ],
+ "duration": 5.28,
+ "snapped": false
+}

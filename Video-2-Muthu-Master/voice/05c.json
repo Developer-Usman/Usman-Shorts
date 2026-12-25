@@ -1,0 +1,118 @@
+{
+ "words": [
+  {
+   "text": "Then,",
+   "type": "word",
+   "start": 0.16,
+   "end": 0.64
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 0.72,
+   "end": 0.8
+  },
+  {
+   "text": "daughter",
+   "type": "word",
+   "start": 0.96,
+   "end": 1.12
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 1.2,
+   "end": 1.28
+  },
+  {
+   "text": "married.",
+   "type": "word",
+   "start": 1.36,
+   "end": 1.92
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 1.96,
+   "end": 2.0
+  },
+  {
+   "text": "job",
+   "type": "word",
+   "start": 2.08,
+   "end": 2.24
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 2.32,
+   "end": 2.48
+  },
+  {
+   "text": "done.",
+   "type": "word",
+   "start": 2.64,
+   "end": 3.04
+  },
+  {
+   "text": "She",
+   "type": "word",
+   "start": 3.12,
+   "end": 3.2
+  },
+  {
+   "text": "could",
+   "type": "word",
+   "start": 3.28,
+   "end": 3.36
+  },
+  {
+   "text": "be",
+   "type": "word",
+   "start": 3.4,
+   "end": 3.44
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 3.52,
+   "end": 3.6
+  },
+  {
+   "text": "woman",
+   "type": "word",
+   "start": 3.68,
+   "end": 3.92
+  },
+  {
+   "text": "again.",
+   "type": "word",
+   "start": 4.08,
+   "end": 4.64
+  },
+  {
+   "text": "But",
+   "type": "word",
+   "start": 4.68,
+   "end": 4.72
+  },
+  {
+   "text": "she",
+   "type": "word",
+   "start": 4.8,
+   "end": 4.96
+  },
+  {
+   "text": "says",
+   "type": "word",
+   "start": 5.04,
+   "end": 5.28
+  },
+  {
+   "text": "no.",
+   "type": "word",
+   "start": 5.36,
+   "end": 5.92
+  }
+ ]
+}

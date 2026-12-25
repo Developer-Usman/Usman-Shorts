@@ -1,0 +1,310 @@
+{
+ "words": [
+  {
+   "text": "Now",
+   "type": "word",
+   "start": 0.16,
+   "end": 0.32
+  },
+  {
+   "text": "she",
+   "type": "word",
+   "start": 0.4,
+   "end": 0.56
+  },
+  {
+   "text": "sits",
+   "type": "word",
+   "start": 0.64,
+   "end": 0.8
+  },
+  {
+   "text": "on",
+   "type": "word",
+   "start": 0.84,
+   "end": 0.88
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 0.96,
+   "end": 1.12
+  },
+  {
+   "text": "men's",
+   "type": "word",
+   "start": 1.2,
+   "end": 1.36
+  },
+  {
+   "text": "side",
+   "type": "word",
+   "start": 1.44,
+   "end": 1.6
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 1.64,
+   "end": 1.68
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "text": "bus.",
+   "type": "word",
+   "start": 2.0,
+   "end": 2.4
+  },
+  {
+   "text": "She",
+   "type": "word",
+   "start": 2.48,
+   "end": 2.56
+  },
+  {
+   "text": "paints",
+   "type": "word",
+   "start": 2.64,
+   "end": 2.88
+  },
+  {
+   "text": "walls.",
+   "type": "word",
+   "start": 2.96,
+   "end": 3.6
+  },
+  {
+   "text": "She",
+   "type": "word",
+   "start": 3.68,
+   "end": 3.76
+  },
+  {
+   "text": "pours",
+   "type": "word",
+   "start": 3.8,
+   "end": 4.08
+  },
+  {
+   "text": "tea.",
+   "type": "word",
+   "start": 4.16,
+   "end": 4.64
+  },
+  {
+   "text": "She",
+   "type": "word",
+   "start": 4.72,
+   "end": 4.8
+  },
+  {
+   "text": "slaps",
+   "type": "word",
+   "start": 4.88,
+   "end": 5.2
+  },
+  {
+   "text": "parotta",
+   "type": "word",
+   "start": 5.28,
+   "end": 5.68
+  },
+  {
+   "text": "dough,",
+   "type": "word",
+   "start": 5.72,
+   "end": 6.08
+  },
+  {
+   "text": "until",
+   "type": "word",
+   "start": 6.28,
+   "end": 6.48
+  },
+  {
+   "text": "everyone",
+   "type": "word",
+   "start": 6.56,
+   "end": 6.96
+  },
+  {
+   "text": "calls",
+   "type": "word",
+   "start": 7.04,
+   "end": 7.28
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 7.36,
+   "end": 7.44
+  },
+  {
+   "text": "Muthu",
+   "type": "word",
+   "start": 7.6,
+   "end": 7.92
+  },
+  {
+   "text": "Master.",
+   "type": "word",
+   "start": 8.16,
+   "end": 8.8
+  },
+  {
+   "text": "Ten",
+   "type": "word",
+   "start": 8.88,
+   "end": 8.96
+  },
+  {
+   "text": "years.",
+   "type": "word",
+   "start": 9.04,
+   "end": 9.68
+  },
+  {
+   "text": "Twenty.",
+   "type": "word",
+   "start": 9.92,
+   "end": 10.48
+  },
+  {
+   "text": "Thirty.",
+   "type": "word",
+   "start": 10.68,
+   "end": 11.28
+  },
+  {
+   "text": "One",
+   "type": "word",
+   "start": 11.4,
+   "end": 11.52
+  },
+  {
+   "text": "slip,",
+   "type": "word",
+   "start": 11.6,
+   "end": 12.08
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 12.16,
+   "end": 12.24
+  },
+  {
+   "text": "they",
+   "type": "word",
+   "start": 12.28,
+   "end": 12.32
+  },
+  {
+   "text": "would",
+   "type": "word",
+   "start": 12.4,
+   "end": 12.64
+  },
+  {
+   "text": "all",
+   "type": "word",
+   "start": 12.76,
+   "end": 12.88
+  },
+  {
+   "text": "know.",
+   "type": "word",
+   "start": 12.96,
+   "end": 13.52
+  },
+  {
+   "text": "Every",
+   "type": "word",
+   "start": 13.68,
+   "end": 13.84
+  },
+  {
+   "text": "coin",
+   "type": "word",
+   "start": 13.92,
+   "end": 14.16
+  },
+  {
+   "text": "she",
+   "type": "word",
+   "start": 14.28,
+   "end": 14.4
+  },
+  {
+   "text": "saves",
+   "type": "word",
+   "start": 14.507,
+   "end": 14.72
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 14.8,
+   "end": 14.88
+  },
+  {
+   "text": "for",
+   "type": "word",
+   "start": 15.0,
+   "end": 15.12
+  },
+  {
+   "text": "one",
+   "type": "word",
+   "start": 15.2,
+   "end": 15.36
+  },
+  {
+   "text": "girl,",
+   "type": "word",
+   "start": 15.44,
+   "end": 15.92
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 16.0,
+   "end": 16.16
+  },
+  {
+   "text": "that",
+   "type": "word",
+   "start": 16.24,
+   "end": 16.4
+  },
+  {
+   "text": "girl",
+   "type": "word",
+   "start": 16.48,
+   "end": 16.8
+  },
+  {
+   "text": "keeps",
+   "type": "word",
+   "start": 16.88,
+   "end": 17.12
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 17.2,
+   "end": 17.28
+  },
+  {
+   "text": "secret.",
+   "type": "word",
+   "start": 17.36,
+   "end": 18.08
+  }
+ ]
+}

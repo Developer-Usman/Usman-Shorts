@@ -1,0 +1,44 @@
+  0.05-  2.57 speed 1.13 level -21 cut -70  Yahan sab is aadmi ko Master kehte hain.
+  2.63-  5.51 speed 1.20 level -24 cut -67  Magar shayad hi koi jaanta hai, yeh ek maa hai.
+  5.68-  7.65 speed 1.20 level -22 cut -99  "Master! Ek chai aur!"
+  7.90- 11.01 speed 1.15 level -22 cut -68  Chhattees saal pehle, woh bees saal ki dulhan hai.
+ 11.12- 14.71 speed 1.00 level -20 cut -67  Shaadi ke pandrah din baad, shohar ka dil ruk jaata hai.
+ 14.90- 16.79 speed 1.00 level -26 cut -99  Aur us ke pait mein bacha hai.
+ 17.05- 19.09 speed 1.00 level -22 cut -99  "Main dobara shaadi nahi karungi."
+ 19.36- 20.61 speed 1.14 level -22 cut -68  Woh kaam par nikalti hai.
+ 20.68- 21.59 speed 1.10 level -24 cut -58  Kabhi eintein.
+ 21.62- 22.46 speed 1.20 level -24 cut -64  Kabhi hotel.
+ 22.46- 23.35 speed 1.13 level -20 cut -69  Kabhi chai khana.
+ 23.42- 25.82 speed 1.05 level -21 cut -67  Aur har jagah mard use tang karte hain.
+ 25.85- 28.18 speed 1.00 level -19 cut -72  Ghar baith jaye, to bachi ko kaun khilaye?
+ 28.50- 30.61 speed 1.13 level -20 cut -68  Woh samundar kinare ek mandir jaati hai.
+ 30.65- 31.99 speed 1.10 level -27 cut -66  Apne baal kaat deti hai.
+ 32.02- 33.79 speed 1.16 level -22 cut -67  Qameez aur lungi pehanti hai,
+ 33.82- 35.19 speed 1.09 level -23 cut -70  aur naya naam rakhti hai.
+ 35.22- 35.81 speed 1.00 level -28 cut -99  Muthu.
+ 36.14- 38.46 speed 1.03 level -20 cut -65  Ab woh bus mein mardon ki taraf baithti hai.
+ 38.47- 39.64 speed 1.20 level -24 cut -63  Deewarein rangti hai.
+ 39.65- 40.69 speed 1.13 level -22 cut -64  Chai banati hai.
+ 40.70- 42.21 speed 1.11 level -18 cut -68  Parathe ka aata goondhti hai,
+ 42.24- 44.83 speed 1.18 level -22 cut -48  yahan tak ke sab use Muthu Master kehne lagte hain.
+ 44.86- 45.81 speed 1.05 level -23 cut -58  Das saal.
+ 45.90- 46.63 speed 1.20 level -29 cut -67  Bees.
+ 46.66- 47.27 speed 1.00 level -29 cut -69  Tees.
+ 47.36- 49.58 speed 1.09 level -22 cut -70  Ek ghalti, aur sab ko pata chal jaata.
+ 49.62- 52.20 speed 1.20 level -23 cut -69 CHECK overlap 0.22 Ek ek sikka woh apni beti ke liye bachati hai,
+ 51.98- 54.33 speed 1.20 level -24 cut -68  aur wohi beti yeh raaz chhupa kar rakhti hai.
+ 54.34- 56.05 speed 1.00 level -20 cut -65  Phir beti ki shaadi ho jaati hai.
+ 56.15- 57.09 speed 1.00 level -20 cut -62  Farz poora hua.
+ 57.32- 58.88 speed 1.13 level -19 cut -68  Ab woh phir aurat ban sakti hai.
+ 58.91- 60.42 speed 1.20 level -28 cut -99 CHECK overlap 0.12 Magar woh kehti hai, nahi.
+ 60.30- 62.85 speed 1.00 level -22 cut -90  "Is naam ne meri beti ko mehfooz rakha.
+ 63.18- 65.28 speed 1.00 level -22 cut -99  Main marte dam tak Muthu rahungi."
+ 65.80- 69.21 speed 1.00 level -23 cut -67  Sattawan saal ki umar mein, jism thak chuka hai.
+ 69.33- 71.25 speed 1.00 level -21 cut -71  Use bewaon wali pension chahiye.
+ 72.12- 74.60 speed 1.00 level -23 cut -68  Magar shohar ki maut ka koi kaghaz nahi.
+ 75.32- 77.78 speed 1.00 level -20 cut -69  Aur us ka har card ek hi baat kehta hai.
+ 78.85- 79.38 speed 1.00 level -29 cut -69  Muthu.
+ 79.85- 80.70 speed 1.00 level -18 cut -66  Ek mard.
+ 81.06- 83.83 speed 1.00 level -22 cut -99  Us ka bhes kuch zyada hi kamyab raha.
+peak 0.6939529
+levels dB  voice -19.5  music -30.2  sfx -28.6  (good: about -20 / -32 / -28)

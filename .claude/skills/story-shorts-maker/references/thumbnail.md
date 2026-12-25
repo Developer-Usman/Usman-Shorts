@@ -7,7 +7,9 @@ With every finished video comes **one** thumbnail, made on the platform of the v
 | `google` | give the complete prompt in the pack and in chat, with the character image to attach; the user makes it in Flow and saves it as `<Title> - thumbnail.png` |
 | `codex` | `codex_image.py --out "<Title> - thumbnail.png" --ref images/C1.png --prompt-file _work/thumbnail.txt` |
 | `gemini` | in the browser as in `animation.md`, sent under the name `thumbnail`, then copy `images/gem/thumbnail.png` to `<Title> - thumbnail.png` |
-| `code` | `code_video.py still <frame>`, or `--comp Thumb` for a composition with lettering |
+| `code` | `code_video.py still <frame>`, or `--comp Thumb` for a composition with lettering; the prompt is given as well |
+
+**The prompt is always given to the user too** (user, 2026-12-26), on `code` as well, where the picture itself is drawn in code: describe the finished thumbnail in the format below, put it in the pack and in the chat message, and tell the user to attach the finished thumbnail as a reference.
 
 The rules here hold for every style; the light, drawing and lettering come from "Thumbnail" in the video's style file. It should use the techniques that work for the reference and still be recognisably ours: different picture, words and lettering.
 

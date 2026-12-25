@@ -1,6 +1,6 @@
 # AhtyshamAfzal style Shorts: yahan se shuru karein
 
-**Last updated: 26 December 2026, 12:07 AM**
+**Last updated: 26 December 2026, 12:39 AM**
 
 Is folder mein woh sab hai jis se "She Locked The Kitchen Every Night" bani, Urdu aur English dono versions.
 
@@ -36,6 +36,7 @@ Video cloud mein banegi, laptop band ho tab bhi.
 | `LAST-UPDATED.txt` | aakhri update ki tareekh aur history |
 | `CLAUDE.md` | Claude ke liye rules, khud parhta hai |
 | `Video-1-Kitchen-Lock-English/` | English video, Urdu audio, subtitles, SEO, thumbnail, poora code |
+| `Video-2-Muthu-Master/` | "The Man Who Was Her Mother": English video, Urdu audio, subtitles, SEO, thumbnail aur us ka prompt, poora code |
 | `Video-1-Kitchen-Lock/` | Urdu video, awazein, music, effects, poora code |
 | `AhtyshamAfzal-v3/` | aap ki asal style kit |
 | `CHANNEL-ANALYSIS.md`, `Channel-Data/` | channel ka analysis aur us ka data |

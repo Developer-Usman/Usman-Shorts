@@ -41,7 +41,7 @@ def main():
             print(f"left out, not finished yet: {v}")
         elif v.startswith("Video-") and os.path.isdir(f"{SRC}/{v}"):       # test pictures, old MP4s and log readers stay out
             rsync(f"{SRC}/{v}", f"{ROOT}/{v}", *[f"--exclude=/_work/**{x}" for x in (".png", ".jpg", ".mp4", "browser.sh", "fetch.py", "err.txt")],
-                  "--exclude=/_work/big/", "--exclude=/_work/_*")
+                  "--exclude=/_work/big/", "--exclude=/_work/_*", *(["--exclude=/_work/voice.py"] if v == "Video-2-Muthu-Master" else []))   # signed download links
     # --- fixes for other computers, only in this copy ---
     cv = f"{DST}/scripts/code_video.py"
     edit(cv, '''    if sys.platform != "darwin" or not found:
@@ -56,8 +56,9 @@ def main():
         sys.exit("STOP: code_video.py has changed: --gl=angle is not there 3 times")
     t = t.replace('"--gl=angle"', "GL").replace('\nHERE = ', '\nGL = "--gl=swangle" if sys.platform.startswith("linux") else "--gl=angle"      # Linux: no graphics card\nHERE = ', 1)
     open(cv, "w", encoding="utf-8").write(t)
-    edit(f"{ROOT}/Video-1-Kitchen-Lock-English/_work/dub_ur.py", "SK=os.path.expanduser('~/.claude/skills/story-shorts-maker/scripts')",
-         "SK=os.path.abspath('../.claude/skills/story-shorts-maker/scripts')")
+    for v in ("Video-1-Kitchen-Lock-English", "Video-2-Muthu-Master"):
+        edit(f"{ROOT}/{v}/_work/dub_ur.py", "SK=os.path.expanduser('~/.claude/skills/story-shorts-maker/scripts')",
+             "SK=os.path.abspath('../.claude/skills/story-shorts-maker/scripts')")
     # --- small skill for claude.ai / the phone: this style only ---
     zp = f"{ROOT}/story-shorts-maker-AHTYSHAM.zip"
     with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:

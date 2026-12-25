@@ -1,0 +1,40 @@
+{
+ "words": [
+  {
+   "text": "Her",
+   "type": "word",
+   "start": 0.151,
+   "end": 0.16
+  },
+  {
+   "text": "disguise",
+   "type": "word",
+   "start": 0.28,
+   "end": 0.8
+  },
+  {
+   "text": "had",
+   "type": "word",
+   "start": 0.88,
+   "end": 1.04
+  },
+  {
+   "text": "worked",
+   "type": "word",
+   "start": 1.12,
+   "end": 1.44
+  },
+  {
+   "text": "too",
+   "type": "word",
+   "start": 1.52,
+   "end": 1.76
+  },
+  {
+   "text": "well.",
+   "type": "word",
+   "start": 1.84,
+   "end": 2.32
+  }
+ ]
+}

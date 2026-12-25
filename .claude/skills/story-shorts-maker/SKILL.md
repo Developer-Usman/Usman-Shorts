@@ -217,7 +217,7 @@ Read `references/audit.md` and follow it: run `audit.py` (or `audit.py TEST.mp4`
 Save it as `UPLOAD-PACK.md` as soon as the final video passes the audit:
 
 - 5 titles under 50 characters, a contradiction plus one emoji, best one marked. Nothing the script doesn't support.
-- Thumbnail: always, without being asked, write one complete prompt with `references/thumbnail.md` (close to the reference in technique, never the same picture, words or lettering), make the image on the video's platform as `<Title> - thumbnail.png`, look at it, and send it with the finished video. On `google` the user makes it: put the prompt in the chat message as well. Keep the prompt in the pack.
+- Thumbnail: always, without being asked, write one complete prompt with `references/thumbnail.md` (close to the reference in technique, never the same picture, words or lettering), make the image on the video's platform as `<Title> - thumbnail.png`, look at it, and send it with the finished video. On `google` the user makes it. On **every platform, `code` too**, give the user the complete prompt: in the pack and in the chat message with the finished video, so they can make another version in Gemini, ChatGPT or Flow.
 - A pinned comment asking the viewer a question (the SEO file later holds the final wording).
 - Sources, and which moments are dramatised.
 
