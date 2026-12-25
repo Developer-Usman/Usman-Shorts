@@ -1,6 +1,6 @@
 # AhtyshamAfzal style Shorts: yahan se shuru karein
 
-**Last updated: 25 December 2026, 10:20 PM**
+**Last updated: 25 December 2026, 11:31 PM**
 
 Is folder mein woh sab hai jis se "She Locked The Kitchen Every Night" bani, Urdu aur English dono versions.
 
@@ -17,7 +17,7 @@ Is folder mein woh sab hai jis se "She Locked The Kitchen Every Night" bani, Urd
 
 ## Claude mobile app se
 Phone laptop ka folder khud nahi parh sakta. Is liye folder ek dafa GitHub par rakhna hoga:
-1. Is folder ko GitHub par **private** repository bana kar upload karein. Laptop par Claude se kahein: "is folder ko private GitHub repo bana do".
+1. Yeh folder GitHub par hai: `Developer-Usman/Usman-Shorts`. Folder badle to laptop par Claude se kahein: "GitHub repo update karo".
 2. claude.ai/code par GitHub connect karein, aur ElevenLabs connector on rakhein.
    Wahin environment ki settings mein **Allowed domains** mein `elevenlabsusercontent.com` likhein aur **Allow package managers** on rakhein. Is ke baghair awazein download nahi hongi.
 3. Phone par Claude app > **Code** tab > yeh repository chunein, aur likhein:

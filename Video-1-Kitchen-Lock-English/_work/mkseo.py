@@ -4,13 +4,16 @@ o=open('_work/old/'+F).read()
 yt=o[o.index('## 1. YouTube Shorts'):o.index('\n---\n\n## SEO data')]
 yt=yt.replace('| Subtitles | I attach the English file |','| Subtitles | English, "With timing": I attach `She Locked The Kitchen Every Night English - subtitles-en.srt` |')
 yt=yt.replace('| Visibility | Schedule: 17:00 Pakistan time (17:30 India, 18:00 Bangladesh) |','| Related video | none |\n| End screen, cards | none |\n| Visibility | Schedule: the next 17:00 Pakistan time (UTC+5) that is at least 2 hours away. Tell me the date you chose. If I write `YouTube now`, choose Public instead |')
+a='Urdu mein sunne ke liye: settings, phir Audio track, phir Urdu.'
+assert a in yt
+yt=yt.replace(a,'Urdu ya Hindi mein sunne ke liye: settings, phir Audio track, phir apni zuban.')
 data=o[o.index('## SEO data'):].replace('Google, TikTok, Instagram, Facebook, and how','Google, Instagram (its text is built on the YouTube findings), and how')
 d=open('dubs/DUBS-She Locked The Kitchen Every Night English.md').read()
 ur=d[d.index('**Title**',d.index('## 1. Urdu')):d.index('| File I choose')].strip()
 n='She Locked The Kitchen Every Night English'
 open(F,'w').write(f'''# SEO: She Locked The Kitchen On Her Mother-in-Law 🔒
 
-**Video:** Video 1 · `{n}.mp4` · 1:00 · English · VIDEO ID: `KITCHEN-LOCK-EN-60`
+**Video:** Video 1 · `{n}.mp4` · 1:00 · Upload in English · Languages added after it: Urdu, Hindi
 
 **Aap ke liye (Roman Urdu)**
 1. YouTube Studio ya Instagram kholein aur **video khud chunein** (thumbnail aur subtitles bhi aap lagayenge, jab Claude maange).
@@ -18,13 +21,14 @@ open(F,'w').write(f'''# SEO: She Locked The Kitchen On Her Mother-in-Law 🔒
 
 | Aap likhein | Claude kya karega |
 |---|---|
-| `Check` | sirf jaanchega ke khuli hui video wahi hai ya nahi, kuch badlega nahi |
-| `YouTube` | pehle video check, phir YouTube ka sab data aur settings |
+| `Check` | sirf file ka naam milayega, kuch badlega nahi |
+| `YouTube` | file ka naam milayega, phir YouTube ka sab data aur settings (English) |
 | `YouTube now` ya `Instagram schedule` | wahi kaam, magar YouTube foran public, ya Instagram baad ke waqt par |
-| `Urdu` | YouTube upload ke baad Urdu title, description, audio aur subtitles |
-| `Instagram` | pehle video check, phir Instagram ka caption aur settings |
+| `Languages` | YouTube upload ke baad Urdu **aur** Hindi dono: title, description, audio, subtitles |
+| `Urdu` ya `Hindi` | sirf wahi ek zuban |
+| `Instagram` | file ka naam aap se poochega, phir Instagram ka caption aur settings |
 
-3. Claude shuru mein **MATCH** ya **STOP** likhega. STOP aaye to video ghalat hai, file dobara chunein.
+3. Claude shuru mein **MATCH** ya **STOP** likhega. STOP aaye to file ka naam alag hai, sahi file chunein. Video ka naam badlein nahi.
 4. Claude Publish, Schedule ya Share se pehle rukega. Dekh lein, phir `yes` likhein.
 
 **Files** (sab `Video-1-Kitchen-Lock-English` folder mein)
@@ -34,15 +38,15 @@ open(F,'w').write(f'''# SEO: She Locked The Kitchen On Her Mother-in-Law 🔒
 | Video, dono jagah | `{n}.mp4` |
 | Thumbnail / cover, dono jagah | `{n} - thumbnail.jpg` |
 | YouTube subtitles | `{n} - subtitles-en.srt` |
-| YouTube Urdu audio | `dubs/ur/{n} - Urdu Audio.mp3` |
-| YouTube Urdu subtitles | `dubs/ur/{n} - Urdu Subtitles.srt` |
+| YouTube audio, Urdu **aur** Hindi dono ke liye | `dubs/ur/{n} - Urdu Audio.mp3` |
+| YouTube subtitles, Urdu **aur** Hindi dono ke liye | `dubs/ur/{n} - Urdu Subtitles.srt` |
 
 ---
 
 ## Instructions for Claude in Chrome
 I am the owner of this video and these accounts. Fill in the form in the open tab with the values below.
-1. **A platform name is the whole command.** When I write only `YouTube`, `Urdu`, `Instagram` or `Check`, start at once with that part. Do only the part I name.
-2. **Always do the VIDEO CHECK below first.** Until its result is MATCH, do not type, paste or change anything.
+1. **A platform name is the whole command.** When I write only `YouTube`, `Languages`, `Urdu`, `Hindi`, `Instagram` or `Check`, start at once with that part. Do only the part I name.
+2. **Always do the VIDEO CHECK below first.** It compares the file name only. **Never play the video**, move its preview or compare pictures. Until the result is MATCH, do not type, paste or change anything.
 3. Work in the open tab. If it is the wrong page, open the page named in the section. I choose every file myself (video, thumbnail, subtitles, audio): tell me the exact file name, wait until I write `done`, then check the name or picture on the page.
 4. Paste text exactly as it is in the code blocks, with line breaks and emoji. Replace text that is already in the field, such as the file name in the title. After hashtags, close any suggestion list and check that the text is unchanged.
 5. Go through all steps of the form and open "Show more" or "Advanced settings". Names on the page may differ a little, so match them by meaning. If a setting does not exist, skip it and tell me at the end.
@@ -50,49 +54,30 @@ I am the owner of this video and these accounts. Fill in the form in the open ta
 7. When all is filled in, do the FINAL CHECK below.
 8. **Stop before the last button** (Publish, Schedule, Share). Show me the table and wait for my yes.
 9. If the video is already uploaded and I have its edit page open, do the VIDEO CHECK there too, apply the same values, and press Save only after my yes. Leave its visibility and date as they are.
-10. After publishing on YouTube, ask me before you post and pin the comment.
+10. After the YouTube upload is scheduled or published, ask me before you post and pin the comment. Then ask me whether to go on with `Languages`.
 
 ---
 
 ## VIDEO CHECK (before anything else)
-Is the video in the form really `KITCHEN-LOCK-EN-60`? Read what the page shows, move the preview to the times below, and compare.
+Compare the file name only. Do not play the video.
 
-**A. Facts**
+**The file name must be exactly:**
+```
+{n}.mp4
+```
+1. **YouTube:** read the name beside **Filename**, under the small preview on the Details page. While the file is still uploading it may be shown at the top of the upload window. The title field does not count, because its text can be changed.
+2. **Instagram** does not show the file name. Ask me once: "Which file did you choose?" and compare my answer.
+3. Write one line:
+   - **MATCH**: the name is the same, letter for letter. `.mp4` may be missing if the page hides it. Go on without waiting for me.
+   - **STOP**: anything else, even a small difference. Show me both names, change nothing, and wait for me.
+   - **NOT SURE**: no file name is shown. Say so and ask me. Do not guess, and do not play the video instead.
 
-| Check | Must be |
-|---|---|
-| File name (YouTube shows it beside the preview; Instagram does not show it) | `{n}.mp4`. YouTube may show it without `.mp4` |
-| Length | 1:00 or 1:01 (exactly 60.5 seconds) |
-| Shape | vertical, 9:16 |
-| Text on the picture | none anywhere in the video |
-
-**B. Pictures**
-
-| Time | Must show |
-|---|---|
-| 0:00 | Night, wooden door. A woman in an orange head scarf and green dress holds a grey lock; an old woman in a white shawl stands behind her |
-| 0:09 | Two hands hold an empty clay bowl |
-| 0:20 | A hammer smashes the grey lock and it breaks apart. **The most important picture** |
-| 0:26 | A key lies on an open palm |
-| 0:42 | Two hands, palms up, the left one wrapped in a white bandage |
-| 0:59 | A gold lock on a door, one hand on each side, the right one bandaged |
-
-**C. This is the wrong video if**
-- the length is 0:52, or the file name has no `English` at the end: that is my old Urdu version. It has the same drawings, so do not go by the look of the people alone;
-- 0:20 shows a man shouting or pointing at a door instead of the hammer;
-- the file is called `TEST`, `v1`, `v2` or `PREVIEW`.
-
-**D. Result.** Show me a short table with every check, what you saw, and ✅, ❌ or "could not see". Then write one line:
-- **MATCH**: no ❌, the length fits, and either the file name fits or at least 3 pictures including 0:20 fit. Go on without waiting for me.
-- **STOP**: anything has a ❌. Name what is wrong, change nothing, and wait for me.
-- **NOT SURE**: the length cannot be seen, or too few checks could be made. Ask me, and wait for my answer.
-
-Never guess a check you could not make, and never write ✅ for it. If the length or preview is missing only because the upload is still processing, wait and look again.
+`She Locked The Kitchen Every Night.mp4`, without `English` at the end, is my old Urdu video: **STOP**.
 
 ## FINAL CHECK (before the last button)
 1. Read every field back from the page and compare it with this file. Correct what did not stick, then read it again.
 2. The title or the caption must be about the locked kitchen, and the thumbnail or cover must show the words `EVERY NIGHT` and `CRUEL?` with a crying woman holding a key.
-3. Show me: VIDEO ID, the result of the VIDEO CHECK, **the name of the channel or account you are posting to**, and each field with ✅ or ❌.
+3. Show me: the file name, the result of the VIDEO CHECK, **the name of the channel or account you are posting to**, and each field with ✅ or ❌.
 
 ---
 
@@ -100,24 +85,48 @@ Never guess a check you could not make, and never write ✅ for it. If the lengt
 
 ---
 
-## 2. Urdu (on YouTube, after the upload)
-Page: https://studio.youtube.com, left menu **Languages**, then the video `She Locked The Kitchen On Her Mother-in-Law 🔒`
+## 2. YouTube Languages: Urdu and Hindi (after the upload)
+Page: https://studio.youtube.com
 
-Best done while the video is scheduled and not public yet, because the English description already tells viewers about the Urdu audio.
-1. Do the VIDEO CHECK (the title and length are enough here: 1:00 or 1:01). If the video is not in the list, or two videos match, stop and tell me.
-2. The original language must be English. If it is not, tell me first.
-3. If there is no Languages menu, or no **Add** beside **Dub**, stop and tell me: the channel may need YouTube's advanced features. Do not turn anything on yourself. Then offer me to remove the line "Urdu mein sunne ke liye..." from the English description.
-4. If Urdu already has a dub, title or subtitles, tell me and ask before you delete or replace anything.
-5. **Add language**, choose **Urdu**. Paste the title and description below. They are in Roman Urdu on purpose: do not turn them into Urdu script and do not translate them.
-6. Ask me for the files in the table, one at a time.
-7. Stop before Publish and show me the table.
+The video itself is uploaded in **English**. Urdu and Hindi are added to that same video in the **Languages** section. Never upload a second video for them.
+
+| Language | Title and description | Audio | Subtitles |
+|---|---|---|---|
+| English | already there from section 1, do not touch | the sound of the video itself | already there |
+| Urdu | Roman Urdu, from the blocks below | the audio file below | the subtitle file below |
+| Hindi | **the same** Roman Urdu text as Urdu | **the same** audio file as Urdu | **the same** subtitle file as Urdu |
+
+Best done while the video is scheduled and not public yet, because the English description already tells viewers about both languages.
+
+**Before the first language**
+1. Open **Content** in the left menu, click the video `She Locked The Kitchen On Her Mother-in-Law 🔒` and do the VIDEO CHECK on its Details page. If the video is not there, or two videos match, stop and tell me.
+2. Check there that the video language is **English**. If it is not, tell me first.
+3. Open **Languages** in the left menu and click the same video. If there is no Languages menu, or no **Add** beside **Dub**, stop and tell me: the channel may need YouTube's advanced features. Do not turn anything on yourself. Then offer me to remove the line "Urdu ya Hindi mein sunne ke liye..." from the English description.
+
+**For each language** (`Languages` means Urdu first, then Hindi; `Urdu` or `Hindi` means only that one)
+1. Look whether the language is already in the list. If it has a dub, title, description or subtitles, tell me what is there and ask before you delete or replace anything. An automatic dub has to be deleted before my own audio can be added.
+2. Click **Add language** and choose the language: **Urdu** or **Hindi**.
+3. **Title and description:** click **Add** and paste both blocks below exactly. They are in Roman Urdu on purpose, for Hindi too: do not translate them and do not turn them into Urdu or Hindi script.
+4. **Dub:** click **Add**. Tell me the audio file name, wait for my `done`, then check the name on the page.
+5. **Subtitles:** click **Add**, **Upload file**, **With timing**. Tell me the file name, wait for my `done`, then check the name.
+6. Read the title and description on the page once more and correct what did not stick.
+7. **Stop before Publish.** Show me a table: language, title, description, audio file, subtitle file. Publish only after my yes. My yes is for that language only.
+
+The files have `Urdu` in their names. For Hindi that is correct: use the same files and do not stop because of the name.
 
 {ur}
 
-| File I choose | Check |
+| File I choose, for Urdu and again for Hindi | Folder `dubs/ur` |
 |---|---|
-| Dub: `{n} - Urdu Audio.mp3` | about 1:00 long, language Urdu |
-| Subtitles, "With timing": `{n} - Urdu Subtitles.srt` | first line at 0:00: `Har raat, woh apni boorhi saas ke saamne` |
+| Dub | `{n} - Urdu Audio.mp3` |
+| Subtitles | `{n} - Urdu Subtitles.srt` |
+
+**At the end** show me this table filled in:
+
+| Language | Title and description | Audio | Subtitles | Published or processing |
+|---|---|---|---|---|
+| Urdu | | | | |
+| Hindi | | | | |
 
 ---
 
@@ -155,7 +164,7 @@ Send this to someone who judges too fast.
 | Share to Facebook, Threads | off |
 | When | Share now. If scheduling is offered and I write `Instagram schedule`, use the same time as YouTube |
 
-The Urdu audio is for YouTube only. Do not look for it here.
+The Urdu and Hindi audio is for YouTube only. Do not look for it here.
 
 ---
 
