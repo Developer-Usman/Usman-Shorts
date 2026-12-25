@@ -1,0 +1,56 @@
+{
+ "tempo": 1.14,
+ "parts": [
+  {
+   "file": "voice/01.mp3",
+   "words": "voice/01.json",
+   "gap": 0.1
+  },
+  {
+   "file": "voice/02t.wav",
+   "words": "voice/02t.json",
+   "gap": 0.15,
+   "tempo": 1.05
+  },
+  {
+   "file": "voice/03v.wav",
+   "words": "voice/03.json",
+   "gap": 0.22
+  },
+  {
+   "file": "voice/04.mp3",
+   "words": "voice/04.json",
+   "gap": 0.3,
+   "gain": -2.0,
+   "tempo": 1.0
+  },
+  {
+   "file": "voice/05.mp3",
+   "words": "voice/05.json",
+   "gap": 0.15
+  },
+  {
+   "file": "voice/06.mp3",
+   "words": "voice/06.json",
+   "gap": 0.4,
+   "tempo": 1.05
+  },
+  {
+   "file": "voice/07.mp3",
+   "words": "voice/07.json",
+   "gap": 0.25,
+   "gain": 1.0
+  },
+  {
+   "file": "voice/08.mp3",
+   "words": "voice/08.json",
+   "gap": 0.4,
+   "gain": 1.0
+  },
+  {
+   "file": "voice/09.mp3",
+   "words": "voice/09.json",
+   "gap": 0
+  }
+ ]
+}

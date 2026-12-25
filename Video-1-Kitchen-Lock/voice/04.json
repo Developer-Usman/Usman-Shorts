@@ -1,0 +1,54 @@
+{
+ "words": [
+  {
+   "text": "صبح",
+   "type": "word",
+   "start": 0.416,
+   "end": 0.48
+  },
+  {
+   "text": "ہوتے",
+   "type": "word",
+   "start": 0.56,
+   "end": 0.84
+  },
+  {
+   "text": "ہی",
+   "type": "word",
+   "start": 0.88,
+   "end": 0.96
+  },
+  {
+   "text": "نکل",
+   "type": "word",
+   "start": 1,
+   "end": 1.2
+  },
+  {
+   "text": "جاؤ",
+   "type": "word",
+   "start": 1.24,
+   "end": 1.36
+  },
+  {
+   "text": "میرے",
+   "type": "word",
+   "start": 1.4,
+   "end": 1.56
+  },
+  {
+   "text": "گھر",
+   "type": "word",
+   "start": 1.6,
+   "end": 1.72
+  },
+  {
+   "text": "سے!",
+   "type": "word",
+   "start": 1.76,
+   "end": 2.08
+  }
+ ],
+ "duration": 2.24,
+ "snapped": false
+}

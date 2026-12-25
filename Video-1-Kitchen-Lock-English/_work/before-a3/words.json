@@ -1,0 +1,1121 @@
+{
+ "words": [
+  {
+   "text": "Every",
+   "type": "word",
+   "start": 0.044,
+   "end": 0.421
+  },
+  {
+   "text": "single",
+   "type": "word",
+   "start": 0.491,
+   "end": 0.772
+  },
+  {
+   "text": "night,",
+   "type": "word",
+   "start": 0.842,
+   "end": 1.263
+  },
+  {
+   "text": "while",
+   "type": "word",
+   "start": 1.404,
+   "end": 1.544
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 1.649,
+   "end": 1.754
+  },
+  {
+   "text": "old",
+   "type": "word",
+   "start": 1.825,
+   "end": 1.965
+  },
+  {
+   "text": "mother-in-law",
+   "type": "word",
+   "start": 2.035,
+   "end": 2.526
+  },
+  {
+   "text": "watched,",
+   "type": "word",
+   "start": 2.596,
+   "end": 3.158
+  },
+  {
+   "text": "she",
+   "type": "word",
+   "start": 3.228,
+   "end": 3.298
+  },
+  {
+   "text": "locked",
+   "type": "word",
+   "start": 3.368,
+   "end": 3.649
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 3.684,
+   "end": 3.719
+  },
+  {
+   "text": "kitchen",
+   "type": "word",
+   "start": 3.789,
+   "end": 4.0
+  },
+  {
+   "text": "door.",
+   "type": "word",
+   "start": 4.07,
+   "end": 4.596
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 4.632,
+   "end": 4.772
+  },
+  {
+   "text": "old",
+   "type": "word",
+   "start": 4.842,
+   "end": 4.982
+  },
+  {
+   "text": "woman",
+   "type": "word",
+   "start": 5.053,
+   "end": 5.263
+  },
+  {
+   "text": "would",
+   "type": "word",
+   "start": 5.333,
+   "end": 5.544
+  },
+  {
+   "text": "knock.",
+   "type": "word",
+   "start": 5.579,
+   "end": 6.035
+  },
+  {
+   "text": "Daughter,",
+   "type": "word",
+   "start": 6.123,
+   "end": 6.695
+  },
+  {
+   "text": "please...",
+   "type": "word",
+   "start": 6.885,
+   "end": 7.685
+  },
+  {
+   "text": "I'm",
+   "type": "word",
+   "start": 7.952,
+   "end": 8.257
+  },
+  {
+   "text": "so",
+   "type": "word",
+   "start": 8.409,
+   "end": 8.561
+  },
+  {
+   "text": "hungry.",
+   "type": "word",
+   "start": 8.638,
+   "end": 9.4
+  },
+  {
+   "text": "But",
+   "type": "word",
+   "start": 9.489,
+   "end": 9.498
+  },
+  {
+   "text": "she",
+   "type": "word",
+   "start": 9.568,
+   "end": 9.638
+  },
+  {
+   "text": "just",
+   "type": "word",
+   "start": 9.708,
+   "end": 9.848
+  },
+  {
+   "text": "hid",
+   "type": "word",
+   "start": 9.989,
+   "end": 10.129
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 10.199,
+   "end": 10.269
+  },
+  {
+   "text": "key",
+   "type": "word",
+   "start": 10.34,
+   "end": 10.41
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 10.48,
+   "end": 10.55
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 10.62,
+   "end": 10.691
+  },
+  {
+   "text": "fist,",
+   "type": "word",
+   "start": 10.761,
+   "end": 11.147
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 11.252,
+   "end": 11.322
+  },
+  {
+   "text": "said",
+   "type": "word",
+   "start": 11.392,
+   "end": 11.603
+  },
+  {
+   "text": "nothing.",
+   "type": "word",
+   "start": 11.673,
+   "end": 12.234
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 12.445,
+   "end": 12.585
+  },
+  {
+   "text": "whole",
+   "type": "word",
+   "start": 12.726,
+   "end": 12.866
+  },
+  {
+   "text": "street",
+   "type": "word",
+   "start": 12.936,
+   "end": 13.217
+  },
+  {
+   "text": "whispered,",
+   "type": "word",
+   "start": 13.287,
+   "end": 13.813
+  },
+  {
+   "text": "that",
+   "type": "word",
+   "start": 13.989,
+   "end": 14.129
+  },
+  {
+   "text": "girl",
+   "type": "word",
+   "start": 14.199,
+   "end": 14.41
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 14.48,
+   "end": 14.55
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 14.62,
+   "end": 14.761
+  },
+  {
+   "text": "monster.",
+   "type": "word",
+   "start": 15.006,
+   "end": 15.533
+  },
+  {
+   "text": "Then",
+   "type": "word",
+   "start": 15.813,
+   "end": 15.954
+  },
+  {
+   "text": "one",
+   "type": "word",
+   "start": 16.024,
+   "end": 16.094
+  },
+  {
+   "text": "evening,",
+   "type": "word",
+   "start": 16.164,
+   "end": 16.702
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 16.749,
+   "end": 16.796
+  },
+  {
+   "text": "husband",
+   "type": "word",
+   "start": 16.866,
+   "end": 17.147
+  },
+  {
+   "text": "came",
+   "type": "word",
+   "start": 17.217,
+   "end": 17.357
+  },
+  {
+   "text": "home",
+   "type": "word",
+   "start": 17.427,
+   "end": 17.568
+  },
+  {
+   "text": "from",
+   "type": "word",
+   "start": 17.638,
+   "end": 17.708
+  },
+  {
+   "text": "abroad.",
+   "type": "word",
+   "start": 17.778,
+   "end": 18.456
+  },
+  {
+   "text": "He",
+   "type": "word",
+   "start": 18.504,
+   "end": 18.55
+  },
+  {
+   "text": "grabbed",
+   "type": "word",
+   "start": 18.62,
+   "end": 18.831
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 18.901,
+   "end": 18.971
+  },
+  {
+   "text": "hammer,",
+   "type": "word",
+   "start": 19.182,
+   "end": 19.462
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 19.533,
+   "end": 19.603
+  },
+  {
+   "text": "smashed",
+   "type": "word",
+   "start": 19.673,
+   "end": 20.024
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 20.059,
+   "end": 20.094
+  },
+  {
+   "text": "lock.",
+   "type": "word",
+   "start": 20.164,
+   "end": 20.585
+  },
+  {
+   "text": "First",
+   "type": "word",
+   "start": 20.784,
+   "end": 21.024
+  },
+  {
+   "text": "thing",
+   "type": "word",
+   "start": 21.104,
+   "end": 21.184
+  },
+  {
+   "text": "tomorrow,",
+   "type": "word",
+   "start": 21.264,
+   "end": 21.784
+  },
+  {
+   "text": "get",
+   "type": "word",
+   "start": 21.984,
+   "end": 22.144
+  },
+  {
+   "text": "out",
+   "type": "word",
+   "start": 22.224,
+   "end": 22.304
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 22.344,
+   "end": 22.384
+  },
+  {
+   "text": "my",
+   "type": "word",
+   "start": 22.464,
+   "end": 22.544
+  },
+  {
+   "text": "house!",
+   "type": "word",
+   "start": 22.624,
+   "end": 23.264
+  },
+  {
+   "text": "His",
+   "type": "word",
+   "start": 23.374,
+   "end": 23.515
+  },
+  {
+   "text": "wife",
+   "type": "word",
+   "start": 23.585,
+   "end": 23.865
+  },
+  {
+   "text": "didn't",
+   "type": "word",
+   "start": 23.936,
+   "end": 24.076
+  },
+  {
+   "text": "argue.",
+   "type": "word",
+   "start": 24.146,
+   "end": 24.708
+  },
+  {
+   "text": "She",
+   "type": "word",
+   "start": 24.918,
+   "end": 24.988
+  },
+  {
+   "text": "just",
+   "type": "word",
+   "start": 25.058,
+   "end": 25.269
+  },
+  {
+   "text": "put",
+   "type": "word",
+   "start": 25.339,
+   "end": 25.409
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 25.479,
+   "end": 25.55
+  },
+  {
+   "text": "key",
+   "type": "word",
+   "start": 25.62,
+   "end": 25.76
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 25.795,
+   "end": 25.83
+  },
+  {
+   "text": "his",
+   "type": "word",
+   "start": 25.901,
+   "end": 26.041
+  },
+  {
+   "text": "hand.",
+   "type": "word",
+   "start": 26.111,
+   "end": 26.637
+  },
+  {
+   "text": "At",
+   "type": "word",
+   "start": 26.953,
+   "end": 27.023
+  },
+  {
+   "text": "midnight,",
+   "type": "word",
+   "start": 27.094,
+   "end": 27.62
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 27.725,
+   "end": 27.795
+  },
+  {
+   "text": "woke",
+   "type": "word",
+   "start": 27.865,
+   "end": 28.006
+  },
+  {
+   "text": "up.",
+   "type": "word",
+   "start": 28.076,
+   "end": 28.462
+  },
+  {
+   "text": "There",
+   "type": "word",
+   "start": 28.708,
+   "end": 28.778
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 28.813,
+   "end": 28.848
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 28.918,
+   "end": 28.988
+  },
+  {
+   "text": "light",
+   "type": "word",
+   "start": 29.094,
+   "end": 29.199
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 29.234,
+   "end": 29.269
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 29.339,
+   "end": 29.409
+  },
+  {
+   "text": "kitchen.",
+   "type": "word",
+   "start": 29.526,
+   "end": 29.901
+  },
+  {
+   "text": "His",
+   "type": "word",
+   "start": 30.209,
+   "end": 30.251
+  },
+  {
+   "text": "mother",
+   "type": "word",
+   "start": 30.357,
+   "end": 30.462
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 30.532,
+   "end": 30.602
+  },
+  {
+   "text": "standing",
+   "type": "word",
+   "start": 30.672,
+   "end": 30.953
+  },
+  {
+   "text": "at",
+   "type": "word",
+   "start": 30.988,
+   "end": 31.023
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 31.094,
+   "end": 31.164
+  },
+  {
+   "text": "burning",
+   "type": "word",
+   "start": 31.269,
+   "end": 31.515
+  },
+  {
+   "text": "stove,",
+   "type": "word",
+   "start": 31.585,
+   "end": 32.041
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 32.076,
+   "end": 32.146
+  },
+  {
+   "text": "end",
+   "type": "word",
+   "start": 32.216,
+   "end": 32.287
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 32.357,
+   "end": 32.427
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 32.497,
+   "end": 32.567
+  },
+  {
+   "text": "shawl",
+   "type": "word",
+   "start": 32.637,
+   "end": 32.848
+  },
+  {
+   "text": "about",
+   "type": "word",
+   "start": 32.988,
+   "end": 33.199
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 33.234,
+   "end": 33.269
+  },
+  {
+   "text": "catch",
+   "type": "word",
+   "start": 33.339,
+   "end": 33.55
+  },
+  {
+   "text": "fire.",
+   "type": "word",
+   "start": 33.83,
+   "end": 34.158
+  },
+  {
+   "text": "He",
+   "type": "word",
+   "start": 34.205,
+   "end": 34.251
+  },
+  {
+   "text": "ran",
+   "type": "word",
+   "start": 34.322,
+   "end": 34.462
+  },
+  {
+   "text": "in,",
+   "type": "word",
+   "start": 34.532,
+   "end": 34.859
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 34.907,
+   "end": 34.953
+  },
+  {
+   "text": "pulled",
+   "type": "word",
+   "start": 34.988,
+   "end": 35.164
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 35.234,
+   "end": 35.304
+  },
+  {
+   "text": "back.",
+   "type": "word",
+   "start": 35.444,
+   "end": 35.795
+  },
+  {
+   "text": "Tell",
+   "type": "word",
+   "start": 35.866,
+   "end": 36.095
+  },
+  {
+   "text": "me,",
+   "type": "word",
+   "start": 36.171,
+   "end": 36.362
+  },
+  {
+   "text": "son...",
+   "type": "word",
+   "start": 36.4,
+   "end": 37.085
+  },
+  {
+   "text": "who",
+   "type": "word",
+   "start": 37.39,
+   "end": 37.619
+  },
+  {
+   "text": "are",
+   "type": "word",
+   "start": 37.695,
+   "end": 37.924
+  },
+  {
+   "text": "you?",
+   "type": "word",
+   "start": 38.038,
+   "end": 38.533
+  },
+  {
+   "text": "That's",
+   "type": "word",
+   "start": 38.714,
+   "end": 38.925
+  },
+  {
+   "text": "when",
+   "type": "word",
+   "start": 38.995,
+   "end": 39.065
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 39.135,
+   "end": 39.206
+  },
+  {
+   "text": "saw",
+   "type": "word",
+   "start": 39.276,
+   "end": 39.416
+  },
+  {
+   "text": "his",
+   "type": "word",
+   "start": 39.486,
+   "end": 39.627
+  },
+  {
+   "text": "wife's",
+   "type": "word",
+   "start": 39.697,
+   "end": 40.048
+  },
+  {
+   "text": "hands.",
+   "type": "word",
+   "start": 40.258,
+   "end": 40.785
+  },
+  {
+   "text": "Both",
+   "type": "word",
+   "start": 41.1,
+   "end": 41.241
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 41.311,
+   "end": 41.381
+  },
+  {
+   "text": "them,",
+   "type": "word",
+   "start": 41.451,
+   "end": 41.907
+  },
+  {
+   "text": "burned.",
+   "type": "word",
+   "start": 42.153,
+   "end": 42.785
+  },
+  {
+   "text": "Your",
+   "type": "word",
+   "start": 42.884,
+   "end": 43.025
+  },
+  {
+   "text": "mother",
+   "type": "word",
+   "start": 43.095,
+   "end": 43.305
+  },
+  {
+   "text": "eats,",
+   "type": "word",
+   "start": 43.446,
+   "end": 43.972
+  },
+  {
+   "text": "then",
+   "type": "word",
+   "start": 44.148,
+   "end": 44.288
+  },
+  {
+   "text": "forgets",
+   "type": "word",
+   "start": 44.358,
+   "end": 44.779
+  },
+  {
+   "text": "she",
+   "type": "word",
+   "start": 44.849,
+   "end": 44.99
+  },
+  {
+   "text": "ate.",
+   "type": "word",
+   "start": 45.06,
+   "end": 45.551
+  },
+  {
+   "text": "I",
+   "type": "word",
+   "start": 45.832,
+   "end": 45.972
+  },
+  {
+   "text": "kept",
+   "type": "word",
+   "start": 46.112,
+   "end": 46.253
+  },
+  {
+   "text": "pulling",
+   "type": "word",
+   "start": 46.323,
+   "end": 46.604
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 46.674,
+   "end": 46.744
+  },
+  {
+   "text": "from",
+   "type": "word",
+   "start": 46.814,
+   "end": 46.884
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 46.955,
+   "end": 47.025
+  },
+  {
+   "text": "fire.",
+   "type": "word",
+   "start": 47.095,
+   "end": 47.762
+  },
+  {
+   "text": "That's",
+   "type": "word",
+   "start": 47.797,
+   "end": 48.007
+  },
+  {
+   "text": "how",
+   "type": "word",
+   "start": 48.077,
+   "end": 48.148
+  },
+  {
+   "text": "my",
+   "type": "word",
+   "start": 48.253,
+   "end": 48.358
+  },
+  {
+   "text": "hands",
+   "type": "word",
+   "start": 48.498,
+   "end": 48.639
+  },
+  {
+   "text": "got",
+   "type": "word",
+   "start": 48.744,
+   "end": 48.849
+  },
+  {
+   "text": "burned.",
+   "type": "word",
+   "start": 48.919,
+   "end": 49.656
+  },
+  {
+   "text": "You",
+   "type": "word",
+   "start": 49.691,
+   "end": 49.762
+  },
+  {
+   "text": "would",
+   "type": "word",
+   "start": 49.832,
+   "end": 49.902
+  },
+  {
+   "text": "have",
+   "type": "word",
+   "start": 49.972,
+   "end": 50.042
+  },
+  {
+   "text": "worried,",
+   "type": "word",
+   "start": 50.112,
+   "end": 50.639
+  },
+  {
+   "text": "so",
+   "type": "word",
+   "start": 50.674,
+   "end": 50.744
+  },
+  {
+   "text": "I",
+   "type": "word",
+   "start": 50.884,
+   "end": 50.919
+  },
+  {
+   "text": "stayed",
+   "type": "word",
+   "start": 50.955,
+   "end": 51.165
+  },
+  {
+   "text": "quiet.",
+   "type": "word",
+   "start": 51.235,
+   "end": 52.007
+  },
+  {
+   "text": "That",
+   "type": "word",
+   "start": 52.077,
+   "end": 52.148
+  },
+  {
+   "text": "lock",
+   "type": "word",
+   "start": 52.253,
+   "end": 52.358
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 52.428,
+   "end": 52.639
+  },
+  {
+   "text": "never",
+   "type": "word",
+   "start": 52.709,
+   "end": 52.919
+  },
+  {
+   "text": "for",
+   "type": "word",
+   "start": 52.99,
+   "end": 53.13
+  },
+  {
+   "text": "her.",
+   "type": "word",
+   "start": 53.376,
+   "end": 53.656
+  },
+  {
+   "text": "It",
+   "type": "word",
+   "start": 53.691,
+   "end": 53.762
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 53.832,
+   "end": 53.972
+  },
+  {
+   "text": "for",
+   "type": "word",
+   "start": 54.042,
+   "end": 54.112
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 54.183,
+   "end": 54.253
+  },
+  {
+   "text": "fire.",
+   "type": "word",
+   "start": 54.428,
+   "end": 54.814
+  },
+  {
+   "text": "Sometimes,",
+   "type": "word",
+   "start": 55.148,
+   "end": 55.946
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 56.087,
+   "end": 56.157
+  },
+  {
+   "text": "one",
+   "type": "word",
+   "start": 56.227,
+   "end": 56.367
+  },
+  {
+   "text": "you",
+   "type": "word",
+   "start": 56.437,
+   "end": 56.508
+  },
+  {
+   "text": "call",
+   "type": "word",
+   "start": 56.613,
+   "end": 56.718
+  },
+  {
+   "text": "cruel",
+   "type": "word",
+   "start": 56.858,
+   "end": 57.42
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 57.49,
+   "end": 57.56
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 57.63,
+   "end": 57.701
+  },
+  {
+   "text": "one",
+   "type": "word",
+   "start": 57.771,
+   "end": 57.911
+  },
+  {
+   "text": "keeping",
+   "type": "word",
+   "start": 57.981,
+   "end": 58.192
+  },
+  {
+   "text": "your",
+   "type": "word",
+   "start": 58.262,
+   "end": 58.402
+  },
+  {
+   "text": "family",
+   "type": "word",
+   "start": 58.578,
+   "end": 58.753
+  },
+  {
+   "text": "alive.",
+   "type": "word",
+   "start": 58.999,
+   "end": 59.455
+  }
+ ],
+ "duration": 59.384
+}

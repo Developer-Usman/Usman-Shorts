@@ -1,0 +1,9 @@
+node_modules
+.venv
+__pycache__
+.DS_Store
+.env
+_work/_*
+_work/browser.sh
+# Finished videos: GitHub refuses files over 100 MB, and they can be rendered again
+/Video-*/*.mp4

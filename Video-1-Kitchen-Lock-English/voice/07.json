@@ -1,0 +1,72 @@
+{
+ "words": [
+  {
+   "text": "That's",
+   "type": "word",
+   "start": 0.16,
+   "end": 0.4
+  },
+  {
+   "text": "when",
+   "type": "word",
+   "start": 0.48,
+   "end": 0.56
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 0.64,
+   "end": 0.72
+  },
+  {
+   "text": "saw",
+   "type": "word",
+   "start": 0.8,
+   "end": 0.96
+  },
+  {
+   "text": "his",
+   "type": "word",
+   "start": 1.04,
+   "end": 1.2
+  },
+  {
+   "text": "wife's",
+   "type": "word",
+   "start": 1.28,
+   "end": 1.68
+  },
+  {
+   "text": "hands.",
+   "type": "word",
+   "start": 1.92,
+   "end": 2.52
+  },
+  {
+   "text": "Both",
+   "type": "word",
+   "start": 2.88,
+   "end": 3.04
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 3.12,
+   "end": 3.2
+  },
+  {
+   "text": "them,",
+   "type": "word",
+   "start": 3.28,
+   "end": 3.8
+  },
+  {
+   "text": "burned.",
+   "type": "word",
+   "start": 4.08,
+   "end": 4.8
+  }
+ ],
+ "duration": 4.72,
+ "snapped": false
+}

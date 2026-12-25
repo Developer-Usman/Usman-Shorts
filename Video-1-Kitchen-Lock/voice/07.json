@@ -1,0 +1,72 @@
+{
+ "words": [
+  {
+   "text": "تب",
+   "type": "word",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "text": "اس",
+   "type": "word",
+   "start": 0.32,
+   "end": 0.4
+  },
+  {
+   "text": "نے",
+   "type": "word",
+   "start": 0.48,
+   "end": 0.64
+  },
+  {
+   "text": "بیوی",
+   "type": "word",
+   "start": 0.68,
+   "end": 0.92
+  },
+  {
+   "text": "کے",
+   "type": "word",
+   "start": 0.96,
+   "end": 1.12
+  },
+  {
+   "text": "ہاتھ",
+   "type": "word",
+   "start": 1.2,
+   "end": 1.48
+  },
+  {
+   "text": "دیکھے۔",
+   "type": "word",
+   "start": 1.52,
+   "end": 2.48
+  },
+  {
+   "text": "دونوں",
+   "type": "word",
+   "start": 2.56,
+   "end": 2.96
+  },
+  {
+   "text": "جلے",
+   "type": "word",
+   "start": 3.04,
+   "end": 3.28
+  },
+  {
+   "text": "ہوئے",
+   "type": "word",
+   "start": 3.36,
+   "end": 3.56
+  },
+  {
+   "text": "تھے۔",
+   "type": "word",
+   "start": 3.6,
+   "end": 4.16
+  }
+ ],
+ "duration": 4.08,
+ "snapped": false
+}

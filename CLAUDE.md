@@ -1,0 +1,36 @@
+# Rules for this folder (AhtyshamAfzal style story Shorts)
+
+This is a Shorts folder for the skill `story-shorts-maker`, which is included in `.claude/skills/`. Use that copy when it is run from here: it has fixes for Linux and cloud sessions. Reply in simple Roman Urdu.
+
+## First time on a computer
+1. `python3 _tools/check.py` (Windows: `python`): must report 0 missing.
+2. `python3 _tools/setup.py`: makes `.venv` and downloads the Remotion packages.
+3. Check that the ElevenLabs connector answers (`account_get_usage`). It is needed for sound only.
+
+`<py>` is `../.venv/bin/python` from a video folder (Windows: `..\.venv\Scripts\python.exe`), `<skill>` is `../.claude/skills/story-shorts-maker`.
+
+## The user's rules
+- Platform `code` (Remotion, drawn by Claude, no AI images), style `ahtyshamafzal-old-paper-cartoon`, unless the user says otherwise.
+- **Every new Short is an English video only**, with English lip sync, plus an Urdu audio track for YouTube's Languages: same length and timing, with music and effects, and Urdu title, description and subtitles. No separate Urdu video. Do the dubbing step without being asked. `Video-1-Kitchen-Lock-English/_work/dub_ur.py` is a worked example.
+- Urdu text for viewers is in **Roman Urdu**, never in Urdu script. The voice prompts for ElevenLabs may use Urdu script.
+- Main title and description: simple English. The audience is Pakistan, India and Bangladesh first.
+- No captions on the picture. About one picture per phrase (0.8 to 2 s). Night scenes lit by lamps. Channel length is 41 to 80 s.
+- Original stories only. Learn technique from the channel; never copy its stories, drawings or characters.
+- Never change `AhtyshamAfzal-v3/`: it is the user's original kit.
+- Claude cannot hear: ask the user to listen before upload.
+- ElevenLabs generations cost credits: never repeat a call as a retry.
+
+Read before a new video: `CHANNEL-ANALYSIS.md` (what works), the style file in the skill, `ELEVENLABS.md` (voices and prompts), and `Video-1-Kitchen-Lock-English/` as the finished example (`Art.tsx` has the people, `Shots.tsx` all 38 shots). New videos go in `Video-N-Short-Name/` here.
+
+`_work/` in the videos holds one-off helper scripts of that video. Of these, `final.sh <py> <skill>/scripts` makes the final render, the colour pass and the audit.
+
+## Cloud session (Claude mobile app)
+- Not tested yet. Make a 3-shot test first (`code_video.py render --first 3`).
+- ElevenLabs files download from `elevenlabsusercontent.com`. If that is blocked (403), ask the user to add it to Allowed domains in the environment's settings.
+- The browser is the installed Chrome (`CHROME_PATH`); `code_video.py` picks it by itself. Use `CONC=2` or `CONC=4` if memory is short.
+- Linux has no Impact or Georgia font, so thumbnail letters look different there. Look at the thumbnail before giving it to the user.
+- `.gitignore` leaves out finished MP4 files. To give the user a video through GitHub, make a copy under 95 MB and add it with `git add -f`, after the user's OK.
+
+## Updating
+- On the Mac with the originals: `python3 _tools/update.py "what changed"`. It copies the newest files and writes the date.
+- Anywhere else, after changing this folder: put the date, time and what changed at the top of `LAST-UPDATED.txt` and in the "Last updated" line of `START-HERE.md`.

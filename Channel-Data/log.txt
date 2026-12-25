@@ -1,0 +1,331 @@
+Deprecated Feature: Support for Python version 3.9 has been deprecated. Please update to Python 3.10 or above
+[youtube] Extracting URL: https://www.youtube.com/watch?v=tbNrgom3sSw
+[youtube] tbNrgom3sSw: Downloading webpage
+[youtube] tbNrgom3sSw: Downloading tv client config
+[youtube] tbNrgom3sSw: Downloading tv player API JSON
+[youtube] tbNrgom3sSw: Downloading web safari player API JSON
+WARNING: [youtube] tbNrgom3sSw: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/tbNrgom3sSw.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=wpPpTDn2fTg
+[youtube] wpPpTDn2fTg: Downloading webpage
+[youtube] wpPpTDn2fTg: Downloading tv client config
+[youtube] wpPpTDn2fTg: Downloading tv player API JSON
+[youtube] wpPpTDn2fTg: Downloading web safari player API JSON
+WARNING: [youtube] wpPpTDn2fTg: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/wpPpTDn2fTg.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=0-7TOsvK8lg
+[youtube] 0-7TOsvK8lg: Downloading webpage
+[youtube] 0-7TOsvK8lg: Downloading tv client config
+[youtube] 0-7TOsvK8lg: Downloading tv player API JSON
+[youtube] 0-7TOsvK8lg: Downloading web safari player API JSON
+WARNING: [youtube] 0-7TOsvK8lg: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/0-7TOsvK8lg.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=5_DFsbvos4o
+[youtube] 5_DFsbvos4o: Downloading webpage
+[youtube] 5_DFsbvos4o: Downloading tv client config
+[youtube] 5_DFsbvos4o: Downloading tv player API JSON
+[youtube] 5_DFsbvos4o: Downloading web safari player API JSON
+WARNING: [youtube] 5_DFsbvos4o: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/5_DFsbvos4o.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=AkwrlO6bF9o
+[youtube] AkwrlO6bF9o: Downloading webpage
+[youtube] AkwrlO6bF9o: Downloading tv client config
+[youtube] AkwrlO6bF9o: Downloading tv player API JSON
+[youtube] AkwrlO6bF9o: Downloading web safari player API JSON
+WARNING: [youtube] AkwrlO6bF9o: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/AkwrlO6bF9o.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=5SqzdBtsXnU
+[youtube] 5SqzdBtsXnU: Downloading webpage
+[youtube] 5SqzdBtsXnU: Downloading tv client config
+[youtube] 5SqzdBtsXnU: Downloading tv player API JSON
+[youtube] 5SqzdBtsXnU: Downloading web safari player API JSON
+WARNING: [youtube] 5SqzdBtsXnU: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/5SqzdBtsXnU.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=Zx4rzCJl1QA
+[youtube] Zx4rzCJl1QA: Downloading webpage
+[youtube] Zx4rzCJl1QA: Downloading tv client config
+[youtube] Zx4rzCJl1QA: Downloading tv player API JSON
+[youtube] Zx4rzCJl1QA: Downloading web safari player API JSON
+WARNING: [youtube] Zx4rzCJl1QA: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/Zx4rzCJl1QA.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=lxYWy6DLPik
+[youtube] lxYWy6DLPik: Downloading webpage
+[youtube] lxYWy6DLPik: Downloading tv client config
+[youtube] lxYWy6DLPik: Downloading tv player API JSON
+[youtube] lxYWy6DLPik: Downloading web safari player API JSON
+WARNING: [youtube] lxYWy6DLPik: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/lxYWy6DLPik.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=LDW8GRlTf6Y
+[youtube] LDW8GRlTf6Y: Downloading webpage
+[youtube] LDW8GRlTf6Y: Downloading tv client config
+[youtube] LDW8GRlTf6Y: Downloading tv player API JSON
+[youtube] LDW8GRlTf6Y: Downloading web safari player API JSON
+WARNING: [youtube] LDW8GRlTf6Y: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/LDW8GRlTf6Y.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=IYI_lKGC5gY
+[youtube] IYI_lKGC5gY: Downloading webpage
+[youtube] IYI_lKGC5gY: Downloading tv client config
+[youtube] IYI_lKGC5gY: Downloading tv player API JSON
+[youtube] IYI_lKGC5gY: Downloading web safari player API JSON
+WARNING: [youtube] IYI_lKGC5gY: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/IYI_lKGC5gY.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=Cg5FGcgfjFk
+[youtube] Cg5FGcgfjFk: Downloading webpage
+[youtube] Cg5FGcgfjFk: Downloading tv client config
+[youtube] Cg5FGcgfjFk: Downloading tv player API JSON
+[youtube] Cg5FGcgfjFk: Downloading web safari player API JSON
+WARNING: [youtube] Cg5FGcgfjFk: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/Cg5FGcgfjFk.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=g3MZXevsNkI
+[youtube] g3MZXevsNkI: Downloading webpage
+[youtube] g3MZXevsNkI: Downloading tv client config
+[youtube] g3MZXevsNkI: Downloading tv player API JSON
+[youtube] g3MZXevsNkI: Downloading web safari player API JSON
+WARNING: [youtube] g3MZXevsNkI: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/g3MZXevsNkI.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=bxYB_JNQHoY
+[youtube] bxYB_JNQHoY: Downloading webpage
+[youtube] bxYB_JNQHoY: Downloading tv client config
+[youtube] bxYB_JNQHoY: Downloading tv player API JSON
+[youtube] bxYB_JNQHoY: Downloading web safari player API JSON
+WARNING: [youtube] bxYB_JNQHoY: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/bxYB_JNQHoY.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=x5CxrkJZP68
+[youtube] x5CxrkJZP68: Downloading webpage
+[youtube] x5CxrkJZP68: Downloading tv client config
+[youtube] x5CxrkJZP68: Downloading tv player API JSON
+[youtube] x5CxrkJZP68: Downloading web safari player API JSON
+WARNING: [youtube] x5CxrkJZP68: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/x5CxrkJZP68.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=H0iux0BOqTk
+[youtube] H0iux0BOqTk: Downloading webpage
+[youtube] H0iux0BOqTk: Downloading tv client config
+[youtube] H0iux0BOqTk: Downloading tv player API JSON
+[youtube] H0iux0BOqTk: Downloading web safari player API JSON
+WARNING: [youtube] H0iux0BOqTk: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/H0iux0BOqTk.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=Q07SWrVPzbg
+[youtube] Q07SWrVPzbg: Downloading webpage
+[youtube] Q07SWrVPzbg: Downloading tv client config
+[youtube] Q07SWrVPzbg: Downloading tv player API JSON
+[youtube] Q07SWrVPzbg: Downloading web safari player API JSON
+WARNING: [youtube] Q07SWrVPzbg: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/Q07SWrVPzbg.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=YGu3vCwyXo0
+[youtube] YGu3vCwyXo0: Downloading webpage
+[youtube] YGu3vCwyXo0: Downloading tv client config
+[youtube] YGu3vCwyXo0: Downloading tv player API JSON
+[youtube] YGu3vCwyXo0: Downloading web safari player API JSON
+WARNING: [youtube] YGu3vCwyXo0: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/YGu3vCwyXo0.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=Iups3ydm0Fc
+[youtube] Iups3ydm0Fc: Downloading webpage
+[youtube] Iups3ydm0Fc: Downloading tv client config
+[youtube] Iups3ydm0Fc: Downloading tv player API JSON
+[youtube] Iups3ydm0Fc: Downloading web safari player API JSON
+WARNING: [youtube] Iups3ydm0Fc: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/Iups3ydm0Fc.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=4sTfVZwufaA
+[youtube] 4sTfVZwufaA: Downloading webpage
+[youtube] 4sTfVZwufaA: Downloading tv client config
+[youtube] 4sTfVZwufaA: Downloading tv player API JSON
+[youtube] 4sTfVZwufaA: Downloading web safari player API JSON
+WARNING: [youtube] 4sTfVZwufaA: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/4sTfVZwufaA.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=KY9mdYxGhow
+[youtube] KY9mdYxGhow: Downloading webpage
+[youtube] KY9mdYxGhow: Downloading tv client config
+[youtube] KY9mdYxGhow: Downloading tv player API JSON
+[youtube] KY9mdYxGhow: Downloading web safari player API JSON
+WARNING: [youtube] KY9mdYxGhow: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/KY9mdYxGhow.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=v1kF-iwPeV4
+[youtube] v1kF-iwPeV4: Downloading webpage
+[youtube] v1kF-iwPeV4: Downloading tv client config
+[youtube] v1kF-iwPeV4: Downloading tv player API JSON
+[youtube] v1kF-iwPeV4: Downloading web safari player API JSON
+WARNING: [youtube] v1kF-iwPeV4: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/v1kF-iwPeV4.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=U_d9WEh7HJI
+[youtube] U_d9WEh7HJI: Downloading webpage
+[youtube] U_d9WEh7HJI: Downloading tv client config
+[youtube] U_d9WEh7HJI: Downloading tv player API JSON
+[youtube] U_d9WEh7HJI: Downloading web safari player API JSON
+WARNING: [youtube] U_d9WEh7HJI: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/U_d9WEh7HJI.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=sFd9e8ClkOo
+[youtube] sFd9e8ClkOo: Downloading webpage
+[youtube] sFd9e8ClkOo: Downloading tv client config
+[youtube] sFd9e8ClkOo: Downloading tv player API JSON
+[youtube] sFd9e8ClkOo: Downloading web safari player API JSON
+WARNING: [youtube] sFd9e8ClkOo: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/sFd9e8ClkOo.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=G9KMXoQdOp0
+[youtube] G9KMXoQdOp0: Downloading webpage
+[youtube] G9KMXoQdOp0: Downloading tv client config
+[youtube] G9KMXoQdOp0: Downloading tv player API JSON
+[youtube] G9KMXoQdOp0: Downloading web safari player API JSON
+WARNING: [youtube] G9KMXoQdOp0: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/G9KMXoQdOp0.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=5_bOxCr4_1M
+[youtube] 5_bOxCr4_1M: Downloading webpage
+[youtube] 5_bOxCr4_1M: Downloading tv client config
+[youtube] 5_bOxCr4_1M: Downloading tv player API JSON
+[youtube] 5_bOxCr4_1M: Downloading web safari player API JSON
+WARNING: [youtube] 5_bOxCr4_1M: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/5_bOxCr4_1M.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=hSOyIWW_gig
+[youtube] hSOyIWW_gig: Downloading webpage
+[youtube] hSOyIWW_gig: Downloading tv client config
+[youtube] hSOyIWW_gig: Downloading tv player API JSON
+[youtube] hSOyIWW_gig: Downloading web safari player API JSON
+WARNING: [youtube] hSOyIWW_gig: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/hSOyIWW_gig.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=6OaaUTvEOvw
+[youtube] 6OaaUTvEOvw: Downloading webpage
+[youtube] 6OaaUTvEOvw: Downloading tv client config
+[youtube] 6OaaUTvEOvw: Downloading tv player API JSON
+[youtube] 6OaaUTvEOvw: Downloading web safari player API JSON
+WARNING: [youtube] 6OaaUTvEOvw: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/6OaaUTvEOvw.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=IoLwgWdv3W8
+[youtube] IoLwgWdv3W8: Downloading webpage
+[youtube] IoLwgWdv3W8: Downloading tv client config
+[youtube] IoLwgWdv3W8: Downloading tv player API JSON
+[youtube] IoLwgWdv3W8: Downloading web safari player API JSON
+WARNING: [youtube] IoLwgWdv3W8: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/IoLwgWdv3W8.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=GX45zltVX1c
+[youtube] GX45zltVX1c: Downloading webpage
+[youtube] GX45zltVX1c: Downloading tv client config
+[youtube] GX45zltVX1c: Downloading tv player API JSON
+[youtube] GX45zltVX1c: Downloading web safari player API JSON
+WARNING: [youtube] GX45zltVX1c: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/GX45zltVX1c.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=QlmYwseZGnU
+[youtube] QlmYwseZGnU: Downloading webpage
+[youtube] QlmYwseZGnU: Downloading tv client config
+[youtube] QlmYwseZGnU: Downloading tv player API JSON
+[youtube] QlmYwseZGnU: Downloading web safari player API JSON
+WARNING: [youtube] QlmYwseZGnU: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/QlmYwseZGnU.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=9XsdFbkrsss
+[youtube] 9XsdFbkrsss: Downloading webpage
+[youtube] 9XsdFbkrsss: Downloading tv client config
+[youtube] 9XsdFbkrsss: Downloading tv player API JSON
+[youtube] 9XsdFbkrsss: Downloading web safari player API JSON
+WARNING: [youtube] 9XsdFbkrsss: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/9XsdFbkrsss.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=Rjm-OOAzJg0
+[youtube] Rjm-OOAzJg0: Downloading webpage
+[youtube] Rjm-OOAzJg0: Downloading tv client config
+[youtube] Rjm-OOAzJg0: Downloading tv player API JSON
+[youtube] Rjm-OOAzJg0: Downloading web safari player API JSON
+WARNING: [youtube] Rjm-OOAzJg0: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/Rjm-OOAzJg0.info.json
+[youtube] Extracting URL: https://www.youtube.com/watch?v=sXLE9WM3wjA
+[youtube] sXLE9WM3wjA: Downloading webpage
+[youtube] sXLE9WM3wjA: Downloading tv client config
+[youtube] sXLE9WM3wjA: Downloading tv player API JSON
+[youtube] sXLE9WM3wjA: Downloading web safari player API JSON
+WARNING: [youtube] sXLE9WM3wjA: Some web client https formats have been skipped as they are missing a url. YouTube is forcing SABR streaming for this client. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+WARNING: [youtube] The page needs to be reloaded.
+WARNING: Only images are available for download. use --list-formats to see them
+WARNING: Requested format is not available
+[info] Writing video metadata as JSON to: meta/sXLE9WM3wjA.info.json

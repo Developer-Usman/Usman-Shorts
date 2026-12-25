@@ -1,0 +1,7 @@
+{"seconds":35,"lines":[
+{"file":"n1.mp3","at":0.1,"trim":0.12,"gain":0,"text":"This perfectly|good lid|is about to|fall down|its own hole.|Two builders|cover two holes.|His lid|is square.|Hers is|round.","starts":[0.16,0.56,1.12,1.36,1.6,1.76,2.08,2.28,2.48,2.68,2.88,3.12,4.08,4.32,4.8,5.2,5.36,6.16,6.4,6.56,6.88,7.44,7.84,8.08],"end":8.6},
+{"file":"v1.mp3","at":8.65,"trim":0.8,"gain":2,"text":"Round?|Nice frisbee!","starts":[0.88,1.84,2.24],"end":3.25},
+{"file":"n2.mp3","at":11.2,"trim":0.12,"gain":0,"text":"Then a truck|bumps them both.|His lid|hops,|turns a little,|and...|gone.","starts":[0.16,0.48,0.72,1.04,1.36,1.72,2.32,2.6,2.76,3.36,3.64,3.8,4.16,4.8],"end":5.4},
+{"file":"v2.mp3","at":16.65,"trim":0.12,"gain":0,"text":"My lid!","starts":[0.16,0.4],"end":1.1},
+{"file":"n3.mp3","at":18.0,"trim":0.2,"gain":0,"text":"See, a square|is longer|corner to corner.|Twist it,|and it slips|right through.|But a circle|is the same width|every way|you turn it.|So it can't|fall in.|And carrying|two hundred pounds|of iron?|She just|rolls it.","starts":[0.24,0.72,0.88,1.36,1.68,2.24,2.56,2.84,3.6,3.92,4.373,4.48,4.68,5.04,5.68,6.133,6.32,6.64,6.96,7.12,7.44,7.68,8.16,8.48,8.72,8.92,9.28,9.6,9.76,9.92,10.24,10.4,11.12,11.28,11.68,11.92,12.24,12.56,12.8,13.52,13.76,14.08,14.48],"end":14.7},
+{"file":"w1.mp3","at":33.0,"trim":0.3,"gain":5.5,"text":"Need a|frisbee?","starts":[0.36,0.48,0.6],"end":1.58}]}

@@ -1,0 +1,56 @@
+AUDIT She Locked The Kitchen Every Night English.mp4  1080x1920  60.5s  style ahtyshamafzal-old-paper-cartoon
+PASS  movement            41.15   want 40 to 80
+PASS  % nearly still      28.88   want under 35
+PASS  hard cuts/min       18.84   want 15 to 45
+PASS  colour strength      0.62   want 0.45 to 0.65
+PASS  brightness           0.46   want 0.45 to 0.65
+PASS  frame rate          24.00   want 23.9 to 24.1
+PASS  words per minute   187.70   want 130 to 200
+PASS  loudness LUFS      -14.70   want -16 to -13
+PASS  true peak dB        -1.10   want under -0.1
+PASS  bass hits/min       27.77   want 14 to 40
+PASS  first word at        0.04   want under 0.6
+PASS  length s            60.50   want 60 to 105
+PASS  shots               38.00   want 30 to 60
+
+shot  length  movement  %still  longest still
+   1    1.3s        37      32       0.1s     
+   2    1.8s        32      45       0.1s     
+   3    1.4s        33      46       0.1s     
+   4    1.5s        42      38       0.1s     
+   5    1.8s        42      16       0.0s     
+   6    1.5s        31      48       0.1s     
+   7    1.8s        30      51       0.1s     
+   8    1.2s        35      27       0.1s     
+   9    1.5s        50       0       0.0s     
+  10    1.8s        36      26       0.1s     
+  11    2.7s        49       0       0.0s     
+  12    1.0s        44      33       0.1s     
+  13    1.2s        94       0       0.0s     
+  14    1.2s        54      26       0.1s     
+  15    1.4s        30      52       0.1s     
+  16    1.6s        30      50       0.1s     
+  17    2.0s        35      38       0.2s     
+  18    1.8s        29      54       0.1s     
+  19    1.5s        46      10       0.0s     
+  20    1.9s        32      41       0.1s     
+  21    0.9s        57       0       0.0s     
+  22    1.2s        46      13       0.0s     
+  23    1.7s        45      29       0.1s     
+  24    1.5s        34      35       0.1s     
+  25    1.3s        34      38       0.1s     
+  26    2.4s        36      41       0.1s     
+  27    1.8s        39      38       0.1s     
+  28    1.3s        56       0       0.0s     
+  29    1.7s        40      23       0.1s     
+  30    2.0s        57       2       0.0s     
+  31    1.9s        34      46       0.1s     
+  32    2.4s        30      50       0.2s     
+  33    1.6s        42      16       0.1s     
+  34    1.5s        45      10       0.0s     
+  35    1.3s        41      32       0.1s     
+  36    1.0s        46      16       0.0s     
+  37    1.5s        36       3       0.0s     
+  38    1.6s        37      44       0.1s     
+
+0 number(s) to fix. Now look at _audit/sheet1..3.png (left to right, half a second per frame) with references/audit.md

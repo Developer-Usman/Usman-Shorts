@@ -1,0 +1,6 @@
+{"seconds":20,"lines":[
+{"file":"v1.mp3","at":0,"trim":0,"gain":1,"text":"A wall|of fire|is seconds|behind them.|Then their|boss stops...|and lights|a match.","starts":[0.074,0.16,0.4,0.56,0.92,1.24,1.52,1.84,2.4,2.56,2.76,2.96,3.84,4.04,4.24,4.52],"end":4.88},
+{"file":"v2.mp3","at":4.9,"trim":0.1,"gain":-2,"text":"\"Are you|crazy?!\"","starts":[0.1,0.36,0.56],"end":1.32},
+{"file":"v3a.wav","at":6.15,"trim":0.14,"gain":1,"text":"He burns|the grass|ahead of him,|and lies down|in the ashes.|His men|run past.|The fire|roars|right over him.|But there's|nothing left|to burn.","starts":[0.149,0.28,0.52,0.68,0.92,1.08,1.2,1.52,1.68,2,2.2,2.28,2.4,3.14,3.44,3.72,4.04,4.42,4.72,5.12,5.52,5.76,6.2,6.533,6.64,7.04,7.28,7.44,7.68],"end":8.1},
+{"file":"v3b.wav","at":14.25,"trim":8.4,"gain":2.5,"text":"Thirteen men|died that day.|Wag Dodge|walked out.","starts":[8.5,9.04,9.28,9.52,9.75,10.64,10.92,11.28,11.52],"end":12.0},
+{"file":"v3c.mp3","at":17.8,"trim":12.15,"gain":2.5,"text":"Today,|it's called|an escape fire.","starts":[12.2,12.82,13.04,13.24,13.48,13.76],"end":14.35}]}

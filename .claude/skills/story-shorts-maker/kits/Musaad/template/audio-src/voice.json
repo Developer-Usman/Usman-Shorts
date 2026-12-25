@@ -1,0 +1,130 @@
+{
+ "seconds": 28.5,
+ "lines": [
+  {
+   "file": "n1.mp3",
+   "at": 0,
+   "trim": 0,
+   "gain": 2,
+   "text": "This man thinks his pot just had a baby. Nasruddin borrowed it from him, and brought it back with a tiny one inside.",
+   "starts": [
+    0,
+    0.48,
+    0.8,
+    1.04,
+    1.28,
+    1.6,
+    1.84,
+    2.0,
+    2.32,
+    3.04,
+    3.84,
+    4.16,
+    4.32,
+    4.68,
+    4.98,
+    5.08,
+    5.36,
+    5.52,
+    5.76,
+    6.0,
+    6.08,
+    6.56,
+    6.92
+   ],
+   "end": 7.3
+  },
+  {
+   "file": "h1.mp3",
+   "at": 7.3,
+   "trim": 0,
+   "gain": 0,
+   "text": "Congratulations! Your pot gave birth.",
+   "starts": [
+    0.08,
+    1.6,
+    1.84,
+    2.16,
+    2.48
+   ],
+   "end": 3.05
+  },
+  {
+   "file": "n2.mp3",
+   "at": 10.35,
+   "trim": 0,
+   "gain": 2,
+   "text": "The greedy neighbor happily keeps both. A week later, Nasruddin borrows it again. But this time, he comes back with nothing.",
+   "starts": [
+    0.1,
+    0.32,
+    0.8,
+    1.36,
+    1.92,
+    2.24,
+    3.06,
+    3.2,
+    3.44,
+    4.04,
+    4.72,
+    5.08,
+    5.28,
+    6.04,
+    6.28,
+    6.48,
+    7.04,
+    7.2,
+    7.52,
+    7.76,
+    8.08
+   ],
+   "end": 8.6
+  },
+  {
+   "file": "h2.mp3",
+   "at": 19.0,
+   "trim": 0.3,
+   "gain": 7,
+   "text": "I’m so sorry. Your pot… died.",
+   "starts": [
+    0.4,
+    0.8,
+    1.2,
+    2.32,
+    2.6,
+    3.42
+   ],
+   "end": 3.95
+  },
+  {
+   "file": "g1.mp3",
+   "at": 22.7,
+   "trim": 0,
+   "gain": -1,
+   "text": "Pots can’t die!",
+   "starts": [
+    0.1,
+    0.56,
+    1.04
+   ],
+   "end": 1.75
+  },
+  {
+   "file": "h3.mp3",
+   "at": 24.6,
+   "trim": 0.15,
+   "gain": 4,
+   "text": "But you believed it had a baby.",
+   "starts": [
+    0.24,
+    0.64,
+    0.88,
+    1.36,
+    1.52,
+    1.76,
+    2.1
+   ],
+   "end": 2.7
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "words": [
+  {
+   "text": "First",
+   "type": "word",
+   "start": 0.16,
+   "end": 0.4
+  },
+  {
+   "text": "thing",
+   "type": "word",
+   "start": 0.48,
+   "end": 0.56
+  },
+  {
+   "text": "tomorrow,",
+   "type": "word",
+   "start": 0.64,
+   "end": 1.16
+  },
+  {
+   "text": "get",
+   "type": "word",
+   "start": 1.36,
+   "end": 1.52
+  },
+  {
+   "text": "out",
+   "type": "word",
+   "start": 1.6,
+   "end": 1.68
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 1.72,
+   "end": 1.76
+  },
+  {
+   "text": "my",
+   "type": "word",
+   "start": 1.84,
+   "end": 1.92
+  },
+  {
+   "text": "house!",
+   "type": "word",
+   "start": 2,
+   "end": 2.64
+  }
+ ],
+ "duration": 2.64,
+ "snapped": false
+}

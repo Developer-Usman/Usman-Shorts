@@ -1,0 +1,42 @@
+{
+ "words": [
+  {
+   "text": "Tell",
+   "type": "word",
+   "start": 0.16,
+   "end": 0.4
+  },
+  {
+   "text": "me,",
+   "type": "word",
+   "start": 0.48,
+   "end": 0.68
+  },
+  {
+   "text": "son...",
+   "type": "word",
+   "start": 0.72,
+   "end": 1.44
+  },
+  {
+   "text": "who",
+   "type": "word",
+   "start": 1.76,
+   "end": 2
+  },
+  {
+   "text": "are",
+   "type": "word",
+   "start": 2.08,
+   "end": 2.32
+  },
+  {
+   "text": "you?",
+   "type": "word",
+   "start": 2.44,
+   "end": 2.96
+  }
+ ],
+ "duration": 2.96,
+ "snapped": false
+}

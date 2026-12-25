@@ -1,0 +1,923 @@
+{
+ "words": [
+  {
+   "text": "ہر",
+   "type": "word",
+   "start": 0.119,
+   "end": 0.258
+  },
+  {
+   "text": "رات،",
+   "type": "word",
+   "start": 0.328,
+   "end": 0.78
+  },
+  {
+   "text": "وہ",
+   "type": "word",
+   "start": 0.954,
+   "end": 1.023
+  },
+  {
+   "text": "اپنی",
+   "type": "word",
+   "start": 1.058,
+   "end": 1.302
+  },
+  {
+   "text": "بوڑھی",
+   "type": "word",
+   "start": 1.371,
+   "end": 1.58
+  },
+  {
+   "text": "ساس",
+   "type": "word",
+   "start": 1.65,
+   "end": 1.789
+  },
+  {
+   "text": "کے",
+   "type": "word",
+   "start": 1.858,
+   "end": 1.997
+  },
+  {
+   "text": "سامنے",
+   "type": "word",
+   "start": 2.102,
+   "end": 2.415
+  },
+  {
+   "text": "باورچی",
+   "type": "word",
+   "start": 2.45,
+   "end": 2.763
+  },
+  {
+   "text": "خانے",
+   "type": "word",
+   "start": 2.832,
+   "end": 3.041
+  },
+  {
+   "text": "کو",
+   "type": "word",
+   "start": 3.076,
+   "end": 3.25
+  },
+  {
+   "text": "تالا",
+   "type": "word",
+   "start": 3.284,
+   "end": 3.458
+  },
+  {
+   "text": "لگا",
+   "type": "word",
+   "start": 3.493,
+   "end": 3.667
+  },
+  {
+   "text": "دیتی۔",
+   "type": "word",
+   "start": 3.737,
+   "end": 4.154
+  },
+  {
+   "text": "اماں",
+   "type": "word",
+   "start": 4.223,
+   "end": 4.432
+  },
+  {
+   "text": "دروازہ",
+   "type": "word",
+   "start": 4.467,
+   "end": 4.78
+  },
+  {
+   "text": "کھٹکھٹاتیں۔",
+   "type": "word",
+   "start": 4.85,
+   "end": 5.554
+  },
+  {
+   "text": "بیٹی،",
+   "type": "word",
+   "start": 5.681,
+   "end": 6.377
+  },
+  {
+   "text": "مجھے",
+   "type": "word",
+   "start": 6.516,
+   "end": 6.864
+  },
+  {
+   "text": "بھوک",
+   "type": "word",
+   "start": 6.933,
+   "end": 7.212
+  },
+  {
+   "text": "لگی",
+   "type": "word",
+   "start": 7.281,
+   "end": 7.56
+  },
+  {
+   "text": "ہے۔",
+   "type": "word",
+   "start": 7.629,
+   "end": 8.107
+  },
+  {
+   "text": "مگر",
+   "type": "word",
+   "start": 8.254,
+   "end": 8.398
+  },
+  {
+   "text": "بہو",
+   "type": "word",
+   "start": 8.468,
+   "end": 8.677
+  },
+  {
+   "text": "چابی",
+   "type": "word",
+   "start": 8.816,
+   "end": 9.094
+  },
+  {
+   "text": "مٹھی",
+   "type": "word",
+   "start": 9.163,
+   "end": 9.407
+  },
+  {
+   "text": "میں",
+   "type": "word",
+   "start": 9.442,
+   "end": 9.546
+  },
+  {
+   "text": "دبا",
+   "type": "word",
+   "start": 9.581,
+   "end": 9.79
+  },
+  {
+   "text": "کر",
+   "type": "word",
+   "start": 9.824,
+   "end": 9.929
+  },
+  {
+   "text": "خاموش",
+   "type": "word",
+   "start": 9.998,
+   "end": 10.346
+  },
+  {
+   "text": "رہتی۔",
+   "type": "word",
+   "start": 10.381,
+   "end": 10.99
+  },
+  {
+   "text": "پورا",
+   "type": "word",
+   "start": 11.024,
+   "end": 11.198
+  },
+  {
+   "text": "محلہ",
+   "type": "word",
+   "start": 11.268,
+   "end": 11.546
+  },
+  {
+   "text": "کہتا،",
+   "type": "word",
+   "start": 11.616,
+   "end": 12.033
+  },
+  {
+   "text": "یہ",
+   "type": "word",
+   "start": 12.172,
+   "end": 12.311
+  },
+  {
+   "text": "بہو",
+   "type": "word",
+   "start": 12.346,
+   "end": 12.52
+  },
+  {
+   "text": "نہیں،",
+   "type": "word",
+   "start": 12.59,
+   "end": 13.007
+  },
+  {
+   "text": "ظالم",
+   "type": "word",
+   "start": 13.077,
+   "end": 13.355
+  },
+  {
+   "text": "ہے۔",
+   "type": "word",
+   "start": 13.424,
+   "end": 13.72
+  },
+  {
+   "text": "پھر",
+   "type": "word",
+   "start": 13.755,
+   "end": 13.859
+  },
+  {
+   "text": "ایک",
+   "type": "word",
+   "start": 13.894,
+   "end": 13.998
+  },
+  {
+   "text": "شام",
+   "type": "word",
+   "start": 14.068,
+   "end": 14.277
+  },
+  {
+   "text": "بیٹا",
+   "type": "word",
+   "start": 14.346,
+   "end": 14.555
+  },
+  {
+   "text": "پردیس",
+   "type": "word",
+   "start": 14.624,
+   "end": 14.903
+  },
+  {
+   "text": "سے",
+   "type": "word",
+   "start": 14.937,
+   "end": 15.007
+  },
+  {
+   "text": "لوٹا،",
+   "type": "word",
+   "start": 15.042,
+   "end": 15.503
+  },
+  {
+   "text": "اس",
+   "type": "word",
+   "start": 15.729,
+   "end": 15.798
+  },
+  {
+   "text": "نے",
+   "type": "word",
+   "start": 15.868,
+   "end": 15.937
+  },
+  {
+   "text": "ہتھوڑا",
+   "type": "word",
+   "start": 16.007,
+   "end": 16.285
+  },
+  {
+   "text": "اٹھایا،",
+   "type": "word",
+   "start": 16.32,
+   "end": 16.842
+  },
+  {
+   "text": "اور",
+   "type": "word",
+   "start": 16.946,
+   "end": 17.05
+  },
+  {
+   "text": "تالا",
+   "type": "word",
+   "start": 17.085,
+   "end": 17.398
+  },
+  {
+   "text": "توڑ",
+   "type": "word",
+   "start": 17.468,
+   "end": 17.572
+  },
+  {
+   "text": "دیا۔",
+   "type": "word",
+   "start": 17.607,
+   "end": 18.059
+  },
+  {
+   "text": "صبح",
+   "type": "word",
+   "start": 18.452,
+   "end": 18.507
+  },
+  {
+   "text": "ہوتے",
+   "type": "word",
+   "start": 18.577,
+   "end": 18.82
+  },
+  {
+   "text": "ہی",
+   "type": "word",
+   "start": 18.855,
+   "end": 18.925
+  },
+  {
+   "text": "نکل",
+   "type": "word",
+   "start": 18.96,
+   "end": 19.133
+  },
+  {
+   "text": "جاؤ",
+   "type": "word",
+   "start": 19.168,
+   "end": 19.273
+  },
+  {
+   "text": "میرے",
+   "type": "word",
+   "start": 19.307,
+   "end": 19.447
+  },
+  {
+   "text": "گھر",
+   "type": "word",
+   "start": 19.481,
+   "end": 19.586
+  },
+  {
+   "text": "سے!",
+   "type": "word",
+   "start": 19.62,
+   "end": 19.881
+  },
+  {
+   "text": "بیوی",
+   "type": "word",
+   "start": 20.259,
+   "end": 20.503
+  },
+  {
+   "text": "نے",
+   "type": "word",
+   "start": 20.537,
+   "end": 20.677
+  },
+  {
+   "text": "کچھ",
+   "type": "word",
+   "start": 20.711,
+   "end": 20.85
+  },
+  {
+   "text": "نہ",
+   "type": "word",
+   "start": 20.885,
+   "end": 20.955
+  },
+  {
+   "text": "کہا۔",
+   "type": "word",
+   "start": 21.024,
+   "end": 21.477
+  },
+  {
+   "text": "بس",
+   "type": "word",
+   "start": 21.581,
+   "end": 21.685
+  },
+  {
+   "text": "چابی",
+   "type": "word",
+   "start": 21.894,
+   "end": 22.103
+  },
+  {
+   "text": "اس",
+   "type": "word",
+   "start": 22.172,
+   "end": 22.242
+  },
+  {
+   "text": "کے",
+   "type": "word",
+   "start": 22.277,
+   "end": 22.346
+  },
+  {
+   "text": "ہاتھ",
+   "type": "word",
+   "start": 22.381,
+   "end": 22.555
+  },
+  {
+   "text": "پر",
+   "type": "word",
+   "start": 22.59,
+   "end": 22.659
+  },
+  {
+   "text": "رکھ",
+   "type": "word",
+   "start": 22.694,
+   "end": 22.833
+  },
+  {
+   "text": "دی۔",
+   "type": "word",
+   "start": 22.868,
+   "end": 23.155
+  },
+  {
+   "text": "آدھی",
+   "type": "word",
+   "start": 23.224,
+   "end": 23.433
+  },
+  {
+   "text": "رات",
+   "type": "word",
+   "start": 23.503,
+   "end": 23.642
+  },
+  {
+   "text": "کو",
+   "type": "word",
+   "start": 23.711,
+   "end": 23.781
+  },
+  {
+   "text": "اس",
+   "type": "word",
+   "start": 23.85,
+   "end": 23.92
+  },
+  {
+   "text": "کی",
+   "type": "word",
+   "start": 23.955,
+   "end": 24.059
+  },
+  {
+   "text": "آنکھ",
+   "type": "word",
+   "start": 24.129,
+   "end": 24.285
+  },
+  {
+   "text": "کھلی۔",
+   "type": "word",
+   "start": 24.303,
+   "end": 24.72
+  },
+  {
+   "text": "باورچی",
+   "type": "word",
+   "start": 24.79,
+   "end": 25.137
+  },
+  {
+   "text": "خانے",
+   "type": "word",
+   "start": 25.172,
+   "end": 25.346
+  },
+  {
+   "text": "میں",
+   "type": "word",
+   "start": 25.381,
+   "end": 25.462
+  },
+  {
+   "text": "روشنی",
+   "type": "word",
+   "start": 25.485,
+   "end": 25.833
+  },
+  {
+   "text": "تھی۔",
+   "type": "word",
+   "start": 25.857,
+   "end": 26.207
+  },
+  {
+   "text": "اماں",
+   "type": "word",
+   "start": 26.381,
+   "end": 26.485
+  },
+  {
+   "text": "جلتے",
+   "type": "word",
+   "start": 26.555,
+   "end": 26.763
+  },
+  {
+   "text": "چولہے",
+   "type": "word",
+   "start": 26.798,
+   "end": 27.007
+  },
+  {
+   "text": "کے",
+   "type": "word",
+   "start": 27.042,
+   "end": 27.111
+  },
+  {
+   "text": "پاس",
+   "type": "word",
+   "start": 27.146,
+   "end": 27.32
+  },
+  {
+   "text": "کھڑی",
+   "type": "word",
+   "start": 27.39,
+   "end": 27.529
+  },
+  {
+   "text": "تھیں،",
+   "type": "word",
+   "start": 27.598,
+   "end": 27.946
+  },
+  {
+   "text": "اور",
+   "type": "word",
+   "start": 27.981,
+   "end": 28.016
+  },
+  {
+   "text": "دوپٹے",
+   "type": "word",
+   "start": 28.085,
+   "end": 28.398
+  },
+  {
+   "text": "کا",
+   "type": "word",
+   "start": 28.433,
+   "end": 28.503
+  },
+  {
+   "text": "پلو",
+   "type": "word",
+   "start": 28.572,
+   "end": 28.781
+  },
+  {
+   "text": "شعلوں",
+   "type": "word",
+   "start": 28.816,
+   "end": 29.024
+  },
+  {
+   "text": "کو",
+   "type": "word",
+   "start": 29.059,
+   "end": 29.129
+  },
+  {
+   "text": "چھونے",
+   "type": "word",
+   "start": 29.198,
+   "end": 29.407
+  },
+  {
+   "text": "والا",
+   "type": "word",
+   "start": 29.511,
+   "end": 29.65
+  },
+  {
+   "text": "تھا۔",
+   "type": "word",
+   "start": 29.685,
+   "end": 30.057
+  },
+  {
+   "text": "وہ",
+   "type": "word",
+   "start": 30.079,
+   "end": 30.172
+  },
+  {
+   "text": "بھاگا،",
+   "type": "word",
+   "start": 30.196,
+   "end": 30.683
+  },
+  {
+   "text": "اور",
+   "type": "word",
+   "start": 30.705,
+   "end": 30.729
+  },
+  {
+   "text": "اماں",
+   "type": "word",
+   "start": 30.798,
+   "end": 30.972
+  },
+  {
+   "text": "کو",
+   "type": "word",
+   "start": 31.007,
+   "end": 31.077
+  },
+  {
+   "text": "کھینچ",
+   "type": "word",
+   "start": 31.146,
+   "end": 31.355
+  },
+  {
+   "text": "لیا۔",
+   "type": "word",
+   "start": 31.424,
+   "end": 31.668
+  },
+  {
+   "text": "بیٹا،",
+   "type": "word",
+   "start": 31.891,
+   "end": 32.5
+  },
+  {
+   "text": "تم",
+   "type": "word",
+   "start": 32.587,
+   "end": 32.796
+  },
+  {
+   "text": "کون",
+   "type": "word",
+   "start": 32.865,
+   "end": 33.143
+  },
+  {
+   "text": "ہو؟",
+   "type": "word",
+   "start": 33.213,
+   "end": 33.648
+  },
+  {
+   "text": "تب",
+   "type": "word",
+   "start": 33.95,
+   "end": 34.159
+  },
+  {
+   "text": "اس",
+   "type": "word",
+   "start": 34.228,
+   "end": 34.298
+  },
+  {
+   "text": "نے",
+   "type": "word",
+   "start": 34.367,
+   "end": 34.507
+  },
+  {
+   "text": "بیوی",
+   "type": "word",
+   "start": 34.541,
+   "end": 34.75
+  },
+  {
+   "text": "کے",
+   "type": "word",
+   "start": 34.785,
+   "end": 34.924
+  },
+  {
+   "text": "ہاتھ",
+   "type": "word",
+   "start": 34.993,
+   "end": 35.237
+  },
+  {
+   "text": "دیکھے۔",
+   "type": "word",
+   "start": 35.272,
+   "end": 35.915
+  },
+  {
+   "text": "دونوں",
+   "type": "word",
+   "start": 35.985,
+   "end": 36.333
+  },
+  {
+   "text": "جلے",
+   "type": "word",
+   "start": 36.402,
+   "end": 36.611
+  },
+  {
+   "text": "ہوئے",
+   "type": "word",
+   "start": 36.68,
+   "end": 36.854
+  },
+  {
+   "text": "تھے۔",
+   "type": "word",
+   "start": 36.889,
+   "end": 37.35
+  },
+  {
+   "text": "اماں",
+   "type": "word",
+   "start": 37.639,
+   "end": 38.056
+  },
+  {
+   "text": "سب",
+   "type": "word",
+   "start": 38.126,
+   "end": 38.334
+  },
+  {
+   "text": "بھول",
+   "type": "word",
+   "start": 38.369,
+   "end": 38.613
+  },
+  {
+   "text": "جاتی",
+   "type": "word",
+   "start": 38.647,
+   "end": 38.96
+  },
+  {
+   "text": "ہیں۔",
+   "type": "word",
+   "start": 38.995,
+   "end": 39.256
+  },
+  {
+   "text": "تالا",
+   "type": "word",
+   "start": 39.326,
+   "end": 39.604
+  },
+  {
+   "text": "اماں",
+   "type": "word",
+   "start": 39.708,
+   "end": 39.882
+  },
+  {
+   "text": "پر",
+   "type": "word",
+   "start": 39.917,
+   "end": 40.021
+  },
+  {
+   "text": "نہیں،",
+   "type": "word",
+   "start": 40.091,
+   "end": 40.43
+  },
+  {
+   "text": "آگ",
+   "type": "word",
+   "start": 40.5,
+   "end": 40.778
+  },
+  {
+   "text": "پر",
+   "type": "word",
+   "start": 40.813,
+   "end": 40.987
+  },
+  {
+   "text": "تھا۔",
+   "type": "word",
+   "start": 41.033,
+   "end": 41.456
+  },
+  {
+   "text": "کبھی",
+   "type": "word",
+   "start": 41.67,
+   "end": 41.843
+  },
+  {
+   "text": "کبھی",
+   "type": "word",
+   "start": 41.878,
+   "end": 42.157
+  },
+  {
+   "text": "جسے",
+   "type": "word",
+   "start": 42.226,
+   "end": 42.4
+  },
+  {
+   "text": "آپ",
+   "type": "word",
+   "start": 42.435,
+   "end": 42.574
+  },
+  {
+   "text": "ظالم",
+   "type": "word",
+   "start": 42.713,
+   "end": 42.991
+  },
+  {
+   "text": "سمجھتے",
+   "type": "word",
+   "start": 43.061,
+   "end": 43.443
+  },
+  {
+   "text": "ہیں،",
+   "type": "word",
+   "start": 43.478,
+   "end": 43.843
+  },
+  {
+   "text": "وہی",
+   "type": "word",
+   "start": 44.017,
+   "end": 44.226
+  },
+  {
+   "text": "آپ",
+   "type": "word",
+   "start": 44.296,
+   "end": 44.435
+  },
+  {
+   "text": "کے",
+   "type": "word",
+   "start": 44.504,
+   "end": 44.643
+  },
+  {
+   "text": "اپنوں",
+   "type": "word",
+   "start": 44.713,
+   "end": 44.991
+  },
+  {
+   "text": "کو",
+   "type": "word",
+   "start": 45.015,
+   "end": 45.061
+  },
+  {
+   "text": "بچا",
+   "type": "word",
+   "start": 45.13,
+   "end": 45.339
+  },
+  {
+   "text": "رہا",
+   "type": "word",
+   "start": 45.374,
+   "end": 45.548
+  },
+  {
+   "text": "ہوتا",
+   "type": "word",
+   "start": 45.617,
+   "end": 45.861
+  },
+  {
+   "text": "ہے۔",
+   "type": "word",
+   "start": 45.896,
+   "end": 46.243
+  }
+ ],
+ "duration": 46.12
+}

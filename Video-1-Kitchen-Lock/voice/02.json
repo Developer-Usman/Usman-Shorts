@@ -1,0 +1,36 @@
+{
+ "words": [
+  {
+   "text": "بیٹی،",
+   "type": "word",
+   "start": 1.52,
+   "end": 2.32
+  },
+  {
+   "text": "مجھے",
+   "type": "word",
+   "start": 2.64,
+   "end": 3.04
+  },
+  {
+   "text": "بھوک",
+   "type": "word",
+   "start": 3.12,
+   "end": 3.44
+  },
+  {
+   "text": "لگی",
+   "type": "word",
+   "start": 3.52,
+   "end": 3.84
+  },
+  {
+   "text": "ہے۔",
+   "type": "word",
+   "start": 3.92,
+   "end": 4.56
+  }
+ ],
+ "duration": 4.56,
+ "snapped": false
+}

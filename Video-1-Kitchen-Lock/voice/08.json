@@ -1,0 +1,78 @@
+{
+ "words": [
+  {
+   "text": "اماں",
+   "type": "word",
+   "start": 0.24,
+   "end": 0.72
+  },
+  {
+   "text": "سب",
+   "type": "word",
+   "start": 0.8,
+   "end": 1.04
+  },
+  {
+   "text": "بھول",
+   "type": "word",
+   "start": 1.08,
+   "end": 1.36
+  },
+  {
+   "text": "جاتی",
+   "type": "word",
+   "start": 1.4,
+   "end": 1.76
+  },
+  {
+   "text": "ہیں۔",
+   "type": "word",
+   "start": 1.8,
+   "end": 2.48
+  },
+  {
+   "text": "تالا",
+   "type": "word",
+   "start": 2.56,
+   "end": 2.88
+  },
+  {
+   "text": "اماں",
+   "type": "word",
+   "start": 3,
+   "end": 3.2
+  },
+  {
+   "text": "پر",
+   "type": "word",
+   "start": 3.24,
+   "end": 3.36
+  },
+  {
+   "text": "نہیں،",
+   "type": "word",
+   "start": 3.44,
+   "end": 4.16
+  },
+  {
+   "text": "آگ",
+   "type": "word",
+   "start": 4.24,
+   "end": 4.56
+  },
+  {
+   "text": "پر",
+   "type": "word",
+   "start": 4.6,
+   "end": 4.8
+  },
+  {
+   "text": "تھا۔",
+   "type": "word",
+   "start": 4.853,
+   "end": 5.36
+  }
+ ],
+ "duration": 5.28,
+ "snapped": false
+}

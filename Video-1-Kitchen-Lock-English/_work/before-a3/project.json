@@ -1,0 +1,424 @@
+{
+ "music": {
+  "file": "music.mp3",
+  "skip": 0.0,
+  "under_voice_db": -9,
+  "gap_db": -3,
+  "fade_out": [
+   58.7,
+   60.4
+  ]
+ },
+ "sfx": [
+  {
+   "name": "night",
+   "at": "s1",
+   "until": "s9",
+   "level": -32,
+   "fade_in": 0.3,
+   "fade_out": 0.5
+  },
+  {
+   "name": "night",
+   "at": "s12",
+   "until": "s20",
+   "level": -33,
+   "fade_in": 0.4,
+   "fade_out": 0.5
+  },
+  {
+   "name": "boom",
+   "at": [
+    "s1",
+    "s5",
+    "s14",
+    "s18+0.6",
+    "s20",
+    "s30+0.5",
+    "s33+1.0",
+    "s35+0.4"
+   ],
+   "level": -21
+  },
+  {
+   "name": "boom",
+   "at": [
+    "s9+0.3",
+    "s12+0.5",
+    "s21+0.9",
+    "s23+0.4",
+    "s37+0.2"
+   ],
+   "level": -24
+  },
+  {
+   "name": "lock",
+   "at": "s3+0.40",
+   "level": -19.5
+  },
+  {
+   "name": "key",
+   "at": "s3+0.85",
+   "level": -22
+  },
+  {
+   "name": "knock",
+   "at": "s4-0.1",
+   "level": -18
+  },
+  {
+   "name": "key",
+   "at": [
+    "s17+0.52"
+   ],
+   "level": -26
+  },
+  {
+   "name": "whoosh",
+   "at": [
+    "s9-0.1",
+    "s11-0.1",
+    "s12+0.1",
+    "s23-0.08",
+    "s37-0.2"
+   ],
+   "level": -27
+  },
+  {
+   "name": "whoosh",
+   "at": [
+    "s28-0.2",
+    "s32-0.2",
+    "s30+0.1"
+   ],
+   "level": -29
+  },
+  {
+   "name": "smash",
+   "at": "s13+0.36",
+   "skip": 0.255,
+   "level": -12
+  },
+  {
+   "name": "boom",
+   "at": "s13+0.34",
+   "level": -16
+  },
+  {
+   "name": "garden",
+   "at": "s9",
+   "until": "s12",
+   "level": -31,
+   "fade_in": 0.3,
+   "fade_out": 0.4
+  },
+  {
+   "name": "garden",
+   "at": "s28",
+   "until": "s30",
+   "level": -31,
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "name": "garden",
+   "at": "s37",
+   "until": "end",
+   "level": -30,
+   "fade_in": 0.5,
+   "fade_out": 0.6
+  },
+  {
+   "name": "fire",
+   "at": "s19",
+   "until": "s24",
+   "level": -25,
+   "fade_in": 0.5,
+   "fade_out": 0.4
+  },
+  {
+   "name": "fire",
+   "at": "s24",
+   "until": "s28",
+   "level": -32,
+   "fade_in": 0.2,
+   "fade_out": 0.3
+  },
+  {
+   "name": "fire",
+   "at": "s30",
+   "until": "s32",
+   "level": -24,
+   "fade_in": 0.1,
+   "fade_out": 0.3
+  },
+  {
+   "name": "fire",
+   "at": "s32",
+   "until": "s37",
+   "level": -32,
+   "fade_in": 0.2,
+   "fade_out": 0.5
+  },
+  {
+   "name": "lock",
+   "at": "s38+0.70",
+   "level": -19
+  },
+  {
+   "name": "key",
+   "at": "s7+0.25",
+   "level": -23
+  },
+  {
+   "name": "boom",
+   "at": [
+    "s25+0.1",
+    "s31+0.05"
+   ],
+   "level": -24
+  },
+  {
+   "name": "boom",
+   "at": "s27+0.3",
+   "level": -26
+  },
+  {
+   "name": "boom",
+   "at": "s22+0.05",
+   "level": -28
+  }
+ ],
+ "duration": 60.5,
+ "shots": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 2,
+   "start": 1.3,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 3,
+   "start": 3.13,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 4,
+   "start": 4.53,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 5,
+   "start": 6.02,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 6,
+   "start": 7.85,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 7,
+   "start": 9.39,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 8,
+   "start": 11.15,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 9,
+   "start": 12.35,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 10,
+   "start": 13.89,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 11,
+   "start": 15.71,
+   "join": "flow",
+   "end_frame": false
+  },
+  {
+   "n": 12,
+   "start": 18.4,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 13,
+   "start": 19.43,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 14,
+   "start": 20.68,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 15,
+   "start": 21.88,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 16,
+   "start": 23.27,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 17,
+   "start": 24.82,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 18,
+   "start": 26.85,
+   "join": "flow",
+   "end_frame": false
+  },
+  {
+   "n": 19,
+   "start": 28.61,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 20,
+   "start": 30.11,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 21,
+   "start": 31.98,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 22,
+   "start": 32.89,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 23,
+   "start": 34.1,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 24,
+   "start": 35.77,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 25,
+   "start": 37.29,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 26,
+   "start": 38.61,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 27,
+   "start": 41.0,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 28,
+   "start": 42.78,
+   "join": "flow",
+   "end_frame": false
+  },
+  {
+   "n": 29,
+   "start": 44.05,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 30,
+   "start": 45.73,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 31,
+   "start": 47.7,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 32,
+   "start": 49.59,
+   "join": "flow",
+   "end_frame": false
+  },
+  {
+   "n": 33,
+   "start": 51.98,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 34,
+   "start": 53.59,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 35,
+   "start": 55.05,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 36,
+   "start": 56.34,
+   "join": "cut",
+   "end_frame": false
+  },
+  {
+   "n": 37,
+   "start": 57.39,
+   "join": "flow",
+   "end_frame": false
+  },
+  {
+   "n": 38,
+   "start": 58.9,
+   "join": "cut",
+   "end_frame": false
+  }
+ ],
+ "title": "She Locked The Kitchen Every Night English"
+}
