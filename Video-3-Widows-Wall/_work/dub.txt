@@ -1,0 +1,37 @@
+  0.38-  3.61 speed 1.23 level -24 cut -56  Har raat yeh aadmi ek bewa ke sehan mein koodta hai.
+  3.68-  6.56 speed 1.13 level -23 cut -58  Har subah mitti bhare haath liye nikal jaata hai.
+  6.64-  8.53 speed 1.11 level -20 cut -64  Poora mohalla sargoshiyan karta hai.
+  8.58- 10.09 speed 1.13 level -24 cut -57  Bewa kuch nahi kehti.
+ 10.16- 12.77 speed 1.00 level -22 cut -90  Bas dehleez par ek diya jalta chhor deti hai.
+ 12.88- 16.37 speed 1.06 level -22 cut -50  Phir ek raat padosi andhere mein lathiyan liye baith jaate hain.
+ 16.42- 17.62 speed 1.18 level -17 cut -55  Woh deewar se utarta hai.
+ 17.66- 18.71 speed 1.24 level -19 cut -61  Sab use pakar lete hain.
+ 18.74- 20.99 speed 1.24 level -24 cut -90  Aur us ki chadar se koi bhaari cheez girti hai.
+ 21.02- 22.42 speed 1.00 level -19 cut -94  "Kya churaya hai us ke ghar se?"
+ 23.02- 24.63 speed 1.04 level -24 cut -60  Magar yeh sona nahi.
+ 24.68- 25.76 speed 1.00 level -24 cut -90  Yeh ek eent hai.
+ 26.12- 29.18 speed 1.00 level -21 cut -64  Ghar ke peeche, giri hui deewar phir se khari hai.
+ 29.68- 31.12 speed 1.00 level -24 cut -62  Har raat ek qataar.
+ 31.28- 32.24 speed 1.00 level -24 cut -99  Chalees raatein.
+ 32.62- 34.40 speed 1.00 level -24 cut -99  "To phir chor ki tarah kyun chhupte ho?"
+ 35.25- 36.60 speed 1.00 level -24 cut -90  "Kyunke main chor hoon.
+ 37.17- 39.39 speed 1.00 level -23 cut -91  Yeh eintein main ne us ke shohar ko bechi theen.
+ 39.48- 41.04 speed 1.00 level -23 cut -90  Mujhe pata tha yeh kachchi hain."
+ 41.23- 44.91 speed 1.00 level -24 cut -66  Teen sardiyan pehle, woh deewar baarish mein gir gayi thi.
+ 45.38- 46.69 speed 1.00 level -23 cut -70  Us ka shohar neeche tha.
+ 47.54- 49.35 speed 1.00 level -22 cut -69  Sab ne toofan ko qasoor diya.
+ 49.62- 51.24 speed 1.00 level -24 cut -91  Sirf yeh aadmi jaanta tha.
+ 51.40- 52.72 speed 1.16 level -21 cut -64  Lathiyan uthti hain.
+ 52.76- 55.01 speed 1.00 level -17 cut -92  Magar bewa diya liye beech mein aa jaati hai.
+ 56.22- 58.01 speed 1.00 level -23 cut -88  "Mujhe teesri raat se pata hai."
+ 58.66- 60.41 speed 1.00 level -19 cut -99  "To aap ne mujhe roka kyun nahi?"
+ 61.12- 62.94 speed 1.00 level -24 cut -89  "Intezar tha ke tum khud kaho."
+ 63.60- 67.37 speed 1.08 level -24 cut -92  Woh eent uthati hai, aur wapas us ke haathon mein rakh deti hai.
+ 67.42- 68.52 speed 1.00 level -20 cut -89  "Ab ise poora karo.
+ 68.80- 69.89 speed 1.00 level -21 cut -99  Din ki roshni mein."
+ 70.42- 73.23 speed 1.00 level -20 cut -64  Agli subah woh sab ke saamne deewar banata hai.
+ 73.95- 77.48 speed 1.00 level -21 cut -92  Aur jo lathiyan laaye the, wohi ab eintein utha rahe hain.
+ 77.67- 80.54 speed 1.00 level -22 cut -70  Andhere mein pachtana sirf aadha raasta hai.
+ 80.95- 82.61 speed 1.00 level -24 cut -99  Baaqi aadha, sach hai.
+peak 0.8472646
+levels dB  voice -19.6  music -32.2  sfx -27.1  (good: about -20 / -32 / -28)

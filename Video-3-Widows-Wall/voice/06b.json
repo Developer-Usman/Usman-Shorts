@@ -1,0 +1,82 @@
+{
+ "words": [
+  {
+   "text": "The",
+   "type": "word",
+   "start": 0.104,
+   "end": 0.12
+  },
+  {
+   "text": "sticks",
+   "type": "word",
+   "start": 0.2,
+   "end": 0.52
+  },
+  {
+   "text": "go",
+   "type": "word",
+   "start": 0.6,
+   "end": 0.76
+  },
+  {
+   "text": "up.",
+   "type": "word",
+   "start": 0.84,
+   "end": 1.24
+  },
+  {
+   "text": "But",
+   "type": "word",
+   "start": 1.48,
+   "end": 1.56
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 1.64,
+   "end": 1.68
+  },
+  {
+   "text": "widow",
+   "type": "word",
+   "start": 1.72,
+   "end": 2.04
+  },
+  {
+   "text": "steps",
+   "type": "word",
+   "start": 2.12,
+   "end": 2.44
+  },
+  {
+   "text": "between",
+   "type": "word",
+   "start": 2.52,
+   "end": 2.92
+  },
+  {
+   "text": "them,",
+   "type": "word",
+   "start": 3.04,
+   "end": 3.4
+  },
+  {
+   "text": "holding",
+   "type": "word",
+   "start": 3.48,
+   "end": 3.8
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 3.88,
+   "end": 3.96
+  },
+  {
+   "text": "lamp.",
+   "type": "word",
+   "start": 4.04,
+   "end": 4.6
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "words": [
+  {
+   "text": "She",
+   "type": "word",
+   "start": 0.24,
+   "end": 0.4
+  },
+  {
+   "text": "hears",
+   "type": "word",
+   "start": 0.44,
+   "end": 0.72
+  },
+  {
+   "text": "him.",
+   "type": "word",
+   "start": 0.84,
+   "end": 1.16
+  },
+  {
+   "text": "She",
+   "type": "word",
+   "start": 1.36,
+   "end": 1.52
+  },
+  {
+   "text": "opens",
+   "type": "word",
+   "start": 1.6,
+   "end": 1.84
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 1.92,
+   "end": 2.0
+  },
+  {
+   "text": "mouth.",
+   "type": "word",
+   "start": 2.08,
+   "end": 2.6
+  },
+  {
+   "text": "But",
+   "type": "word",
+   "start": 2.8,
+   "end": 2.88
+  },
+  {
+   "text": "nothing",
+   "type": "word",
+   "start": 3.04,
+   "end": 3.36
+  },
+  {
+   "text": "comes",
+   "type": "word",
+   "start": 3.48,
+   "end": 3.6
+  },
+  {
+   "text": "out.",
+   "type": "word",
+   "start": 3.68,
+   "end": 4.12
+  },
+  {
+   "text": "He",
+   "type": "word",
+   "start": 4.32,
+   "end": 4.4
+  },
+  {
+   "text": "knocks",
+   "type": "word",
+   "start": 4.48,
+   "end": 4.72
+  },
+  {
+   "text": "again,",
+   "type": "word",
+   "start": 4.88,
+   "end": 5.2
+  },
+  {
+   "text": "harder.",
+   "type": "word",
+   "start": 5.36,
+   "end": 5.96
+  },
+  {
+   "text": "Her",
+   "type": "word",
+   "start": 6.16,
+   "end": 6.32
+  },
+  {
+   "text": "arms",
+   "type": "word",
+   "start": 6.4,
+   "end": 6.72
+  },
+  {
+   "text": "won't",
+   "type": "word",
+   "start": 6.8,
+   "end": 7.04
+  },
+  {
+   "text": "move.",
+   "type": "word",
+   "start": 7.12,
+   "end": 7.68
+  },
+  {
+   "text": "Then",
+   "type": "word",
+   "start": 7.92,
+   "end": 8.08
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 8.16,
+   "end": 8.24
+  },
+  {
+   "text": "bolt",
+   "type": "word",
+   "start": 8.4,
+   "end": 8.56
+  },
+  {
+   "text": "breaks.",
+   "type": "word",
+   "start": 8.64,
+   "end": 9.4
+  },
+  {
+   "text": "Freezing",
+   "type": "word",
+   "start": 9.44,
+   "end": 9.92
+  },
+  {
+   "text": "air",
+   "type": "word",
+   "start": 10.0,
+   "end": 10.24
+  },
+  {
+   "text": "pours",
+   "type": "word",
+   "start": 10.28,
+   "end": 10.56
+  },
+  {
+   "text": "in.",
+   "type": "word",
+   "start": 10.8,
+   "end": 11.08
+  },
+  {
+   "text": "He",
+   "type": "word",
+   "start": 11.12,
+   "end": 11.28
+  },
+  {
+   "text": "drags",
+   "type": "word",
+   "start": 11.36,
+   "end": 11.6
+  },
+  {
+   "text": "them",
+   "type": "word",
+   "start": 11.68,
+   "end": 11.92
+  },
+  {
+   "text": "both",
+   "type": "word",
+   "start": 12.04,
+   "end": 12.16
+  },
+  {
+   "text": "into",
+   "type": "word",
+   "start": 12.28,
+   "end": 12.4
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 12.48,
+   "end": 12.56
+  },
+  {
+   "text": "snow…",
+   "type": "word",
+   "start": 12.88,
+   "end": 13.22
+  }
+ ]
+}

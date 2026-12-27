@@ -1,0 +1,36 @@
+{
+ "words": [
+  {
+   "text": "Now",
+   "type": "word",
+   "start": 0.08,
+   "end": 0.24
+  },
+  {
+   "text": "finish",
+   "type": "word",
+   "start": 0.4,
+   "end": 0.64
+  },
+  {
+   "text": "it…",
+   "type": "word",
+   "start": 0.72,
+   "end": 1.16
+  },
+  {
+   "text": "In",
+   "type": "word",
+   "start": 1.44,
+   "end": 1.52
+  },
+  {
+   "text": "daylight.",
+   "type": "word",
+   "start": 1.68,
+   "end": 2.48
+  }
+ ],
+ "duration": 2.4,
+ "snapped": false
+}

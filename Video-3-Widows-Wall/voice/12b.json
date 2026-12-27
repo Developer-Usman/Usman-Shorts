@@ -1,0 +1,100 @@
+{
+ "words": [
+  {
+   "text": "Being",
+   "type": "word",
+   "start": 0.12,
+   "end": 0.36
+  },
+  {
+   "text": "sorry",
+   "type": "word",
+   "start": 0.52,
+   "end": 0.84
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 0.88,
+   "end": 0.92
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 1.0,
+   "end": 1.08
+  },
+  {
+   "text": "dark",
+   "type": "word",
+   "start": 1.16,
+   "end": 1.56
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 1.64,
+   "end": 1.8
+  },
+  {
+   "text": "only",
+   "type": "word",
+   "start": 1.88,
+   "end": 2.2
+  },
+  {
+   "text": "half",
+   "type": "word",
+   "start": 2.36,
+   "end": 2.52
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 2.6,
+   "end": 2.68
+  },
+  {
+   "text": "way.",
+   "type": "word",
+   "start": 2.8,
+   "end": 3.32
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 3.4,
+   "end": 3.48
+  },
+  {
+   "text": "other",
+   "type": "word",
+   "start": 3.56,
+   "end": 3.72
+  },
+  {
+   "text": "half",
+   "type": "word",
+   "start": 3.8,
+   "end": 4.36
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 4.44,
+   "end": 4.52
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 4.6,
+   "end": 4.68
+  },
+  {
+   "text": "truth.",
+   "type": "word",
+   "start": 4.76,
+   "end": 5.4
+  }
+ ]
+}

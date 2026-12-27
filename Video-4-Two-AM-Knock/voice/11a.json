@@ -1,0 +1,64 @@
+{
+ "words": [
+  {
+   "text": "For",
+   "type": "word",
+   "start": 0.08,
+   "end": 0.24
+  },
+  {
+   "text": "thirty",
+   "type": "word",
+   "start": 0.32,
+   "end": 0.64
+  },
+  {
+   "text": "years,",
+   "type": "word",
+   "start": 0.8,
+   "end": 1.36
+  },
+  {
+   "text": "they",
+   "type": "word",
+   "start": 1.52,
+   "end": 1.68
+  },
+  {
+   "text": "thought",
+   "type": "word",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 1.92,
+   "end": 2.0
+  },
+  {
+   "text": "wanted",
+   "type": "word",
+   "start": 2.12,
+   "end": 2.24
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "text": "come",
+   "type": "word",
+   "start": 2.48,
+   "end": 2.56
+  },
+  {
+   "text": "in…",
+   "type": "word",
+   "start": 2.64,
+   "end": 3.0
+  }
+ ]
+}

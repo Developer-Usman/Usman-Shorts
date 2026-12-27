@@ -1,0 +1,76 @@
+{
+ "words": [
+  {
+   "text": "In",
+   "type": "word",
+   "start": 0.34,
+   "end": 0.42
+  },
+  {
+   "text": "1977,",
+   "type": "word",
+   "start": 0.5,
+   "end": 1.753
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 1.807,
+   "end": 1.86
+  },
+  {
+   "text": "boy",
+   "type": "word",
+   "start": 1.98,
+   "end": 2.1
+  },
+  {
+   "text": "left",
+   "type": "word",
+   "start": 2.18,
+   "end": 2.42
+  },
+  {
+   "text": "for",
+   "type": "word",
+   "start": 2.46,
+   "end": 2.5
+  },
+  {
+   "text": "an",
+   "type": "word",
+   "start": 2.58,
+   "end": 2.66
+  },
+  {
+   "text": "exam",
+   "type": "word",
+   "start": 2.9,
+   "end": 3.14
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 3.26,
+   "end": 3.38
+  },
+  {
+   "text": "never",
+   "type": "word",
+   "start": 3.46,
+   "end": 3.7
+  },
+  {
+   "text": "came",
+   "type": "word",
+   "start": 3.82,
+   "end": 3.94
+  },
+  {
+   "text": "back.",
+   "type": "word",
+   "start": 4.02,
+   "end": 4.64
+  }
+ ]
+}

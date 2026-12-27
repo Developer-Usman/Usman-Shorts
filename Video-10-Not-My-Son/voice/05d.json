@@ -1,0 +1,28 @@
+{
+ "words": [
+  {
+   "text": "The",
+   "type": "word",
+   "start": 0.167,
+   "end": 0.22
+  },
+  {
+   "text": "paper",
+   "type": "word",
+   "start": 0.46,
+   "end": 0.7
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 0.78,
+   "end": 0.94
+  },
+  {
+   "text": "fake.",
+   "type": "word",
+   "start": 1.02,
+   "end": 1.53
+  }
+ ]
+}

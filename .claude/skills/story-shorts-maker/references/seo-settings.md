@@ -13,7 +13,7 @@ Checked 2026-12-20. **Official** = read on the platform's help page. **Reported*
 | Playlist | one series playlist, e.g. `True Stories, Animated` | |
 | Audience | No, it's not made for kids | stories for a general audience; "made for kids" turns comments off |
 | Age restriction | No | Yes only for strong content |
-| Related video | newest own video that fits; none for the first | link in the Shorts player |
+| Related video | newest own public video; none for the first | link in the Shorts player |
 | Paid promotion | off | |
 | **AI use** (section Attributes; formerly "Altered content") | **Yes** | real people and events are shown with AI. A label does not limit reach or earnings, says YouTube |
 | Automatic chapters | leave as it is | |

@@ -1,0 +1,78 @@
+{
+ "words": [
+  {
+   "text": "But",
+   "type": "word",
+   "start": 0.08,
+   "end": 0.16
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "text": "mother",
+   "type": "word",
+   "start": 0.44,
+   "end": 0.56
+  },
+  {
+   "text": "looks",
+   "type": "word",
+   "start": 0.64,
+   "end": 0.88
+  },
+  {
+   "text": "for",
+   "type": "word",
+   "start": 0.96,
+   "end": 1.04
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 1.12,
+   "end": 1.2
+  },
+  {
+   "text": "son's",
+   "type": "word",
+   "start": 1.32,
+   "end": 1.6
+  },
+  {
+   "text": "old",
+   "type": "word",
+   "start": 1.68,
+   "end": 1.84
+  },
+  {
+   "text": "scar.",
+   "type": "word",
+   "start": 1.92,
+   "end": 2.6
+  },
+  {
+   "text": "It",
+   "type": "word",
+   "start": 2.8,
+   "end": 2.88
+  },
+  {
+   "text": "isn't",
+   "type": "word",
+   "start": 2.96,
+   "end": 3.2
+  },
+  {
+   "text": "there.",
+   "type": "word",
+   "start": 3.4,
+   "end": 3.84
+  }
+ ],
+ "duration": 3.76,
+ "snapped": false
+}

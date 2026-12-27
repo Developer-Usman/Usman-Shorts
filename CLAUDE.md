@@ -16,6 +16,7 @@ This is a Shorts folder for the skill `story-shorts-maker`, which is included in
 - In the SEO file for the Chrome extension, the video check compares only the file name; it never plays the video.
 - Upload times, Pakistan time, a random minute inside the window, different for each video: Pakistan/India/Bangladesh 16:30 to 17:30 (command `YouTube`), Tier 1 (America, UK, Canada) 22:00 to 23:30 (command `YouTube Tier 1`). Put both in every SEO file.
 - With every finished video give the thumbnail **and its complete AI image prompt**, in `UPLOAD-PACK.md` and in the chat message, also when the thumbnail is drawn in code. Example: `Video-2-Muthu-Master/UPLOAD-PACK.md`.
+- Every finished video also gets the upload folder `Drive-Upload/` (skill step 11, `upload_folder.py`), without being asked. The user uploads it, or says "is video ko upload kro" and Claude does it (step 12, `references/upload.md`). Never upload without being told to, and never twice.
 - When a rule, the skill or a preference changes, ask the user at the end whether to update the GitHub repo. Push only after the yes.
 - Main title and description: simple English. The audience is Pakistan, India and Bangladesh first.
 - No captions on the picture. About one picture per phrase (0.8 to 2 s). Night scenes lit by lamps. Channel length is 41 to 80 s.
@@ -37,4 +38,5 @@ Read before a new video: `CHANNEL-ANALYSIS.md` (what works), the style file in t
 
 ## Updating
 - On the Mac with the originals: `python3 _tools/update.py "what changed"`. It copies the newest files and writes the date.
+- This repo is public. A video is added only after it is public on YouTube: write each new video and its date in `PUBLIC_ON` in `_tools/update.py`. Unused story ideas stay out.
 - Anywhere else, after changing this folder: put the date, time and what changed at the top of `LAST-UPDATED.txt` and in the "Last updated" line of `START-HERE.md`.

@@ -6,6 +6,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.expanduser("~/Desktop/Ahtysham Style")
 SKILL = os.path.expanduser("~/.claude/skills/story-shorts-maker")
 DST = f"{ROOT}/.claude/skills/story-shorts-maker"
+# The GitHub repo is public. A video stays out until the day after it went public on YouTube; add each new one here with its date.
+PUBLIC_ON = {"Video-5-Lantern-Man": "2026-12-30", "Video-6-Mind-The-Gap": "2026-12-28", "Video-7-Marked-Note": "2026-12-28",
+             "Video-8-Lost-Brother": "2026-12-29", "Video-9-Silent-Bride": "2026-12-29"}
 SKIP = {"node_modules", ".venv", ".git", "__pycache__"}
 
 
@@ -34,14 +37,16 @@ def main():
         sys.exit("STOP: the original folders are not on this computer. Nothing was changed.")
     rsync(SKILL, DST)
     rsync(f"{SRC}/AhtyshamAfzal-v3", f"{ROOT}/AhtyshamAfzal-v3")
-    rsync(f"{SRC}/_work", f"{ROOT}/Channel-Data", "--exclude=/sources/")          # saved web pages belong to others
+    rsync(f"{SRC}/_work", f"{ROOT}/Channel-Data", "--exclude=/sources/", "--exclude=/src-*/", "--exclude=/STORIES-backup*", "--exclude=/new*.md")          # saved web pages belong to others; unused story ideas stay private
     subprocess.run(["cp", "-p", f"{SRC}/CHANNEL-ANALYSIS.md", ROOT], check=True)
     for v in sorted(os.listdir(SRC)):
         if v.startswith("Video-") and os.path.isdir(f"{SRC}/{v}") and not [f for f in os.listdir(f"{SRC}/{v}") if f.endswith(".mp4") and f != "TEST.mp4"]:
             print(f"left out, not finished yet: {v}")
+        elif v in PUBLIC_ON and datetime.date.today().isoformat() <= PUBLIC_ON[v]:
+            print(f"left out, public on YouTube on {PUBLIC_ON[v]}: {v}" + (" (REMOVE the copy in this folder)" if os.path.exists(f"{ROOT}/{v}") else ""))
         elif v.startswith("Video-") and os.path.isdir(f"{SRC}/{v}"):       # test pictures, old MP4s and log readers stay out
             rsync(f"{SRC}/{v}", f"{ROOT}/{v}", *[f"--exclude=/_work/**{x}" for x in (".png", ".jpg", ".mp4", "browser.sh", "fetch.py", "err.txt")],
-                  "--exclude=/_work/big/", "--exclude=/_work/_*", *(["--exclude=/_work/voice.py"] if v == "Video-2-Muthu-Master" else []))   # signed download links
+                  "--exclude=/_work/big/", "--exclude=/Drive-Upload/", "--exclude=voice.npy", "--exclude=/_work/_*", *(["--exclude=/_work/voice.py"] if v == "Video-2-Muthu-Master" else []))   # signed download links
     # --- fixes for other computers, only in this copy ---
     cv = f"{DST}/scripts/code_video.py"
     edit(cv, '''    if sys.platform != "darwin" or not found:

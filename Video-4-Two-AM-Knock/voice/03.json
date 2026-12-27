@@ -1,0 +1,54 @@
+{
+ "words": [
+  {
+   "text": "She",
+   "type": "word",
+   "start": 0.24,
+   "end": 0.4
+  },
+  {
+   "text": "whispers,",
+   "type": "word",
+   "start": 0.48,
+   "end": 1.16
+  },
+  {
+   "text": "yes.",
+   "type": "word",
+   "start": 1.36,
+   "end": 2.04
+  },
+  {
+   "text": "And",
+   "type": "word",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "text": "his",
+   "type": "word",
+   "start": 2.48,
+   "end": 2.64
+  },
+  {
+   "text": "footsteps",
+   "type": "word",
+   "start": 2.72,
+   "end": 3.28
+  },
+  {
+   "text": "go",
+   "type": "word",
+   "start": 3.36,
+   "end": 3.44
+  },
+  {
+   "text": "away.",
+   "type": "word",
+   "start": 3.52,
+   "end": 4.16
+  }
+ ],
+ "duration": 4.08,
+ "snapped": false
+}

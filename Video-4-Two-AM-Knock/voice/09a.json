@@ -1,0 +1,22 @@
+{
+ "words": [
+  {
+   "text": "He",
+   "type": "word",
+   "start": 0.16,
+   "end": 0.32
+  },
+  {
+   "text": "can't",
+   "type": "word",
+   "start": 0.4,
+   "end": 0.64
+  },
+  {
+   "text": "finish.",
+   "type": "word",
+   "start": 0.72,
+   "end": 1.64
+  }
+ ]
+}

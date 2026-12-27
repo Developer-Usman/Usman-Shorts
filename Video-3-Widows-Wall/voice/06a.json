@@ -1,0 +1,142 @@
+{
+ "words": [
+  {
+   "text": "Three",
+   "type": "word",
+   "start": 0.16,
+   "end": 0.4
+  },
+  {
+   "text": "winters",
+   "type": "word",
+   "start": 0.48,
+   "end": 0.8
+  },
+  {
+   "text": "ago,",
+   "type": "word",
+   "start": 0.88,
+   "end": 1.52
+  },
+  {
+   "text": "that",
+   "type": "word",
+   "start": 1.84,
+   "end": 2.0
+  },
+  {
+   "text": "wall",
+   "type": "word",
+   "start": 2.08,
+   "end": 2.32
+  },
+  {
+   "text": "came",
+   "type": "word",
+   "start": 2.4,
+   "end": 2.64
+  },
+  {
+   "text": "down",
+   "type": "word",
+   "start": 2.76,
+   "end": 2.88
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 2.92,
+   "end": 2.96
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 3.04,
+   "end": 3.12
+  },
+  {
+   "text": "rain.",
+   "type": "word",
+   "start": 3.28,
+   "end": 3.88
+  },
+  {
+   "text": "Her",
+   "type": "word",
+   "start": 4.32,
+   "end": 4.48
+  },
+  {
+   "text": "husband",
+   "type": "word",
+   "start": 4.56,
+   "end": 4.88
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 4.96,
+   "end": 5.04
+  },
+  {
+   "text": "under",
+   "type": "word",
+   "start": 5.12,
+   "end": 5.36
+  },
+  {
+   "text": "it.",
+   "type": "word",
+   "start": 5.48,
+   "end": 6.04
+  },
+  {
+   "text": "Everyone",
+   "type": "word",
+   "start": 6.48,
+   "end": 6.8
+  },
+  {
+   "text": "blamed",
+   "type": "word",
+   "start": 6.88,
+   "end": 7.12
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 7.2,
+   "end": 7.28
+  },
+  {
+   "text": "storm.",
+   "type": "word",
+   "start": 7.48,
+   "end": 8.12
+  },
+  {
+   "text": "Only",
+   "type": "word",
+   "start": 8.56,
+   "end": 8.8
+  },
+  {
+   "text": "this",
+   "type": "word",
+   "start": 8.88,
+   "end": 9.12
+  },
+  {
+   "text": "man",
+   "type": "word",
+   "start": 9.2,
+   "end": 9.36
+  },
+  {
+   "text": "knew.",
+   "type": "word",
+   "start": 9.44,
+   "end": 9.96
+  }
+ ]
+}

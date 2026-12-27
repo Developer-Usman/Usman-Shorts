@@ -1,6 +1,6 @@
 ---
 name: story-shorts-maker
-description: "Make a complete animated true-story YouTube Short, from story idea to upload-ready MP4 with SEO: narrator plus character voices, captions, sound effects. Asks which platform makes the pictures (Google AI Flow, Codex/ChatGPT, Gemini, or Claude's own Remotion/three.js code), then which visual style, then does story, script, ElevenLabs sound, pictures, render, audit, thumbnail, upload pack, SEO and dubs. Use it whenever the user wants a new story Short or names a style (\"Zelva\", \"Zelvastudio\", \"Musaad\", \"YouChangeHistory\", \"RicksClips\", \"GeoGlobeTales\", \"AhtyshamAfzal\" or \"Leapy style me video banao\"), says \"create stories\", \"nayi video banao\", \"script likho\", \"shot list banao\", \"Flow prompts banao\", \"clips daal diye\", \"final render karo\", \"audit karo\", \"SFX bana do\", \"thumbnail banao\", \"upload pack do\", \"startzelvaseo\", \"SEO karo\", \"upload settings do\", \"dub banao\", \"naya style add karo\" or \"ab kya karna hai\", reports a blocked Flow prompt, or wants changes to a video already in this pipeline, even if they name only one step."
+description: "Make a complete animated true-story YouTube Short, from story idea to upload-ready MP4 with SEO: narrator plus character voices, captions, sound effects. Asks which platform makes the pictures (Google AI Flow, Codex/ChatGPT, Gemini, or Claude's own Remotion/three.js code), then which visual style, then does story, script, ElevenLabs sound, pictures, render, audit, thumbnail, upload pack, SEO, dubs and the YouTube upload. Use it whenever the user wants a new story Short or names a style (\"Zelva\", \"Zelvastudio\", \"Musaad\", \"YouChangeHistory\", \"RicksClips\", \"GeoGlobeTales\", \"AhtyshamAfzal\" or \"Leapy style me video banao\"), says \"create stories\", \"nayi video banao\", \"script likho\", \"shot list banao\", \"Flow prompts banao\", \"clips daal diye\", \"final render karo\", \"audit karo\", \"thumbnail banao\", \"upload pack do\", \"startzelvaseo\", \"SEO karo\", \"upload settings do\", \"dub banao\", \"upload folder banao\", \"is video ko upload kro\", \"naya style add karo\" or \"ab kya karna hai\", reports a blocked Flow prompt, or wants changes to a video already in this pipeline, even if they name only one step."
 ---
 
 # Story Shorts Maker
@@ -30,12 +30,14 @@ Reply in the language the user writes in (Roman Urdu for Roman Urdu). Scripts an
 | "thumbnail banao", "upload pack do" | 8 Upload pack | `thumbnail.md` |
 | "SEO karo", "SEO file bana do", "upload settings do", "startzelvaseo" | 9 SEO | `seo.md` |
 | "dub banao", "Spanish audio banao", "dubs YouTube par lagani hain" | 10 Dubs | `dubbing.md` |
+| "upload folder banao", "Drive ka folder do", "10:30 PM par schedule karo" (not yet uploaded) | 11 Upload folder | `upload.md` |
+| "is video ko upload kro", "YouTube par laga do", "Drive par upload kro" | 12 Upload | `upload.md` |
 | "naya style add karo", "is jaisa style banao", "kaunse styles hain" | Styles | `styles.md` |
 | "ab kya karna hai", "kahan tak hua" | run `steps.py` | - |
 
-**The order is fixed**: 0 Platform, then style, then setup, 1 Stories, 2 Script, 3 Voice, 4 Pictures and clips, 5 Music and effects, 6 Render, 7 Audit, 8 Upload pack, 9 SEO, 10 Dubs (only when asked). If the user asks for a later step while an earlier one is missing, say which one is missing and do that first. Step 5 may run while images are being made.
+**The order is fixed**: 0 Platform, then style, then setup, 1 Stories, 2 Script, 3 Voice, 4 Pictures and clips, 5 Music and effects, 6 Render, 7 Audit, 8 Upload pack, 9 SEO, 10 Dubs (only when asked, or when the user's standing rules want them), 11 Upload folder (always), 12 Upload (only when asked). If the user asks for a later step while an earlier one is missing, say which one is missing and do that first. Step 5 may run while images are being made.
 
-**Stop for the user only here:** the platform; the style; choosing the story; approving the script; listening to the voice; who animates (`codex`, `gemini`); the test of the first 3 shots; the remaining clips, if the user makes them; the finished video. A missing login or a needed install also stops. Between these points keep going without asking.
+**Stop for the user only here:** the platform; the style; choosing the story; approving the script; listening to the voice; who animates (`codex`, `gemini`); the test of the first 3 shots; the remaining clips, if the user makes them; the finished video; the upload (who does it, and the time). A missing login or a needed install also stops. Between these points keep going without asking.
 
 **End every message at a stop with where we are**, in the user's language, three short lines:
 
@@ -52,7 +54,7 @@ Name in the second line whatever the next step needs (a login, credits, a tool, 
 | Story ideas, fact check, script | Picks the story, approves the script |
 | Voice, music and sound effects (ElevenLabs) | Listens and says what to change |
 | Shot list and prompts; on `codex` and `gemini` also images and thumbnail, and the clips if the user wants that; on `code` all pictures | Looks at the test; on `google` makes images, clips and thumbnail in Flow |
-| Cuts, captions, mix, render, audit, upload pack, SEO, audio dubs | Listens to the result, uploads |
+| Cuts, captions, mix, render, audit, upload pack, SEO, audio dubs, upload folder; the upload too when asked | Listens to the result; uploads, or drags the folder into Drive and lets Claude do the rest |
 
 - **One platform per video**, the one the user chose in step 0: `google`, `codex`, `gemini` or `code`. A limit, a failed login or a refusal never leads to another one, and it is not offered either: stop, report, continue later on the same one (`platforms.md`, "Never switch").
 - **One style per video**, the one the user chose: `styles/<name>.md`. Its style line goes into every image prompt unchanged. All style files live in the folder `styles/`, one file each, and nothing about a single style is written anywhere else.
@@ -92,6 +94,7 @@ AUDIT.md  _audit/  result of the last audit, frame sheets                     st
 UPLOAD-PACK.md     titles, thumbnail prompt, pinned comment, sources          step 8
 SEO-<Title>.md, <Title> - subtitles-en.srt                                    step 9
 dubs/<code>/       audio, subtitles and text in other languages               step 10
+Drive-Upload/      package for the automatic upload, READY.txt, UPLOAD-GUIDE.md   step 11
 ```
 
 The scripts are in this skill's `scripts/`; `<skill>` below is this skill's folder. Run them **from the video folder** with `<py>`, a Python that has numpy, pillow and imageio-ffmpeg; `platforms.md` says how to find or make it on a Mac and on Windows.
@@ -231,11 +234,25 @@ When the user asks for SEO, a description or upload settings, follow `references
 2. `<Title> - subtitles-en.srt` with `make_srt.py`.
 3. Check with `seo_check.py "SEO-<Title>.md"` until it says "ready for upload".
 
-The user attaches the SEO file to Claude in Chrome, types only `YouTube` (or another site), and uploads the video themselves.
+The user attaches the SEO file to Claude in Chrome, types only `YouTube` (or another site), and uploads the video themselves. With the automatic upload (steps 11 and 12) the extension is not used for YouTube, only for the other sites.
 
 ## Step 10 - Dubs in other languages (only when asked)
 
 When the user says "dub banao", "Spanish audio banao", "languages add karni hain" or similar, follow `references/dubbing.md`. It makes an audio file, subtitles and a translated title and description per language (default: Spanish, German, French, Portuguese, Japanese, Hindi), under the video's own music and effects, with `scripts/dub.py`. Audio and text only, never a dubbed video. Always finish with `dub.py upload`: it writes `dubs/DUBS-<Video name>.md`, the file the user gives to the Claude Chrome extension to add the dubs on YouTube. After the SEO is done, offer it in one line with the credit cost.
+
+## Step 11 - Upload folder (every video)
+
+When SEO and the dubs the user wants are done, make the upload folder without being asked, following `references/upload.md`:
+
+```bash
+<py> <skill>/scripts/upload_folder.py --at "YYYY-MM-DD HH:MM"
+```
+
+It writes `Drive-Upload/` with everything the automatic upload needs and `UPLOAD-GUIDE.md` in Roman Urdu. Give the user the folder, the public time, and the choice: upload it themselves with the guide, or write "is video ko upload kro".
+
+## Step 12 - Upload (only when the user asks)
+
+Follow `references/upload.md`: Drive, the script's run, then in Studio AI use, related video, playlist and audio tracks, and after it is public the pinned comment. Read back every value after saving, and never upload a video twice.
 
 ## Files in this skill
 
@@ -259,6 +276,7 @@ When the user says "dub banao", "Spanish audio banao", "languages add karni hain
 | `seo-template.md` | exact format of the SEO file |
 | `dubbing.md` | languages, voices, costs, how to add dubs in YouTube |
 | `dub-upload-instructions.md` | text that `dub.py upload` puts into the extension file |
+| `upload.md` | steps 11 and 12: the upload folder, Drive, YouTube Studio |
 
 | Folder `styles/` | Holds |
 |---|---|
@@ -286,6 +304,7 @@ When the user says "dub banao", "Spanish audio banao", "languages add karni hain
 | `youtube_data.js` | run in the browser on youtube.com: suggestions, strongest Shorts, tags | 9 |
 | `make_srt.py`, `seo_check.py` | English subtitles; checks the SEO file | 9 |
 | `dub.py` | `lines`, `build <code>`, then `upload` | 10 |
+| `upload_folder.py` | `Drive-Upload/` for the automatic upload, with checks | 11 |
 | `names.py` | used by the others: the file name from the title | - |
 
 When something new goes wrong or a measured value changes, correct the reference it belongs to, in one place only.

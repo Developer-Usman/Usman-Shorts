@@ -1,0 +1,118 @@
+{
+ "words": [
+  {
+   "text": "The",
+   "type": "word",
+   "start": 0.25,
+   "end": 0.33
+  },
+  {
+   "text": "next",
+   "type": "word",
+   "start": 0.41,
+   "end": 0.65
+  },
+  {
+   "text": "night,",
+   "type": "word",
+   "start": 0.73,
+   "end": 1.29
+  },
+  {
+   "text": "at",
+   "type": "word",
+   "start": 1.37,
+   "end": 1.45
+  },
+  {
+   "text": "two",
+   "type": "word",
+   "start": 1.53,
+   "end": 1.61
+  },
+  {
+   "text": "o'clock,",
+   "type": "word",
+   "start": 1.69,
+   "end": 2.33
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 2.41,
+   "end": 2.49
+  },
+  {
+   "text": "comes",
+   "type": "word",
+   "start": 2.61,
+   "end": 2.73
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 2.81,
+   "end": 2.89
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 2.97,
+   "end": 3.05
+  },
+  {
+   "text": "door.",
+   "type": "word",
+   "start": 3.21,
+   "end": 4.01
+  },
+  {
+   "text": "But",
+   "type": "word",
+   "start": 4.05,
+   "end": 4.09
+  },
+  {
+   "text": "before",
+   "type": "word",
+   "start": 4.17,
+   "end": 4.41
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 4.49,
+   "end": 4.57
+  },
+  {
+   "text": "can",
+   "type": "word",
+   "start": 4.65,
+   "end": 4.73
+  },
+  {
+   "text": "knock,",
+   "type": "word",
+   "start": 4.81,
+   "end": 5.45
+  },
+  {
+   "text": "she",
+   "type": "word",
+   "start": 5.53,
+   "end": 5.61
+  },
+  {
+   "text": "calls",
+   "type": "word",
+   "start": 5.69,
+   "end": 5.93
+  },
+  {
+   "text": "out.",
+   "type": "word",
+   "start": 6.01,
+   "end": 6.49
+  }
+ ]
+}

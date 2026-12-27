@@ -1,0 +1,75 @@
+{
+ "tempo": 1.0,
+ "parts": [
+  {
+   "file": "voice/01.mp3",
+   "words": "voice/01.json",
+   "gap": 0.25
+  },
+  {
+   "file": "voice/02.mp3",
+   "words": "voice/02.json",
+   "gap": 0.45
+  },
+  {
+   "file": "voice/03.mp3",
+   "words": "voice/03.json",
+   "gap": 0.35
+  },
+  {
+   "file": "voice/04.mp3",
+   "words": "voice/04.json",
+   "gap": 0.6
+  },
+  {
+   "file": "voice/05.mp3",
+   "words": "voice/05.json",
+   "gap": 0.6
+  },
+  {
+   "file": "voice/06a.mp3",
+   "words": "voice/06a.json",
+   "gap": 0.5
+  },
+  {
+   "file": "voice/06b.mp3",
+   "words": "voice/06b.json",
+   "gap": 0.5
+  },
+  {
+   "file": "voice/07.mp3",
+   "words": "voice/07.json",
+   "gap": 0.4
+  },
+  {
+   "file": "voice/08.mp3",
+   "words": "voice/08.json",
+   "gap": 0.55
+  },
+  {
+   "file": "voice/09.mp3",
+   "words": "voice/09.json",
+   "gap": 0.6
+  },
+  {
+   "file": "voice/10.mp3",
+   "words": "voice/10.json",
+   "gap": 0.35
+  },
+  {
+   "file": "voice/11.mp3",
+   "words": "voice/11.json",
+   "gap": 0.6
+  },
+  {
+   "file": "voice/12a.mp3",
+   "words": "voice/12a.json",
+   "gap": 0.7
+  },
+  {
+   "file": "voice/12b.mp3",
+   "words": "voice/12b.json",
+   "gap": 0
+  }
+ ]
+}

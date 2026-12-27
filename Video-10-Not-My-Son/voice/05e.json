@@ -1,0 +1,118 @@
+{
+ "words": [
+  {
+   "text": "In",
+   "type": "word",
+   "start": 0.157,
+   "end": 0.21
+  },
+  {
+   "text": "2022,",
+   "type": "word",
+   "start": 0.29,
+   "end": 1.21
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 1.25,
+   "end": 1.33
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 1.45,
+   "end": 1.57
+  },
+  {
+   "text": "found",
+   "type": "word",
+   "start": 1.77,
+   "end": 1.97
+  },
+  {
+   "text": "guilty.",
+   "type": "word",
+   "start": 2.01,
+   "end": 2.65
+  },
+  {
+   "text": "It",
+   "type": "word",
+   "start": 2.69,
+   "end": 2.77
+  },
+  {
+   "text": "took",
+   "type": "word",
+   "start": 2.85,
+   "end": 3.09
+  },
+  {
+   "text": "forty-one",
+   "type": "word",
+   "start": 3.17,
+   "end": 3.81
+  },
+  {
+   "text": "years",
+   "type": "word",
+   "start": 3.89,
+   "end": 4.21
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 4.29,
+   "end": 4.37
+  },
+  {
+   "text": "prove",
+   "type": "word",
+   "start": 4.53,
+   "end": 4.69
+  },
+  {
+   "text": "what",
+   "type": "word",
+   "start": 4.77,
+   "end": 4.85
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 4.93,
+   "end": 5.01
+  },
+  {
+   "text": "mother",
+   "type": "word",
+   "start": 5.17,
+   "end": 5.33
+  },
+  {
+   "text": "saw",
+   "type": "word",
+   "start": 5.37,
+   "end": 5.65
+  },
+  {
+   "text": "at",
+   "type": "word",
+   "start": 5.77,
+   "end": 5.89
+  },
+  {
+   "text": "first",
+   "type": "word",
+   "start": 6.05,
+   "end": 6.21
+  },
+  {
+   "text": "sight.",
+   "type": "word",
+   "start": 6.29,
+   "end": 6.85
+  }
+ ]
+}

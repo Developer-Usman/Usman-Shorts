@@ -1,0 +1,226 @@
+{
+ "words": [
+  {
+   "text": "It",
+   "type": "word",
+   "start": 0.2,
+   "end": 0.28
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 0.36,
+   "end": 0.44
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 0.52,
+   "end": 0.6
+  },
+  {
+   "text": "coldest",
+   "type": "word",
+   "start": 0.68,
+   "end": 1.16
+  },
+  {
+   "text": "night",
+   "type": "word",
+   "start": 1.28,
+   "end": 1.4
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 1.44,
+   "end": 1.48
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 1.56,
+   "end": 1.64
+  },
+  {
+   "text": "year.",
+   "type": "word",
+   "start": 1.96,
+   "end": 2.333
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 2.387,
+   "end": 2.44
+  },
+  {
+   "text": "boy",
+   "type": "word",
+   "start": 2.56,
+   "end": 2.68
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 2.8,
+   "end": 2.92
+  },
+  {
+   "text": "shivering.",
+   "type": "word",
+   "start": 2.96,
+   "end": 3.76
+  },
+  {
+   "text": "So",
+   "type": "word",
+   "start": 3.8,
+   "end": 3.88
+  },
+  {
+   "text": "she",
+   "type": "word",
+   "start": 3.96,
+   "end": 4.04
+  },
+  {
+   "text": "carries",
+   "type": "word",
+   "start": 4.12,
+   "end": 4.36
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 4.44,
+   "end": 4.52
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 4.6,
+   "end": 4.68
+  },
+  {
+   "text": "coal",
+   "type": "word",
+   "start": 4.8,
+   "end": 4.92
+  },
+  {
+   "text": "stove,",
+   "type": "word",
+   "start": 5.0,
+   "end": 5.6
+  },
+  {
+   "text": "shuts",
+   "type": "word",
+   "start": 5.64,
+   "end": 5.88
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 5.92,
+   "end": 5.96
+  },
+  {
+   "text": "window,",
+   "type": "word",
+   "start": 6.04,
+   "end": 6.6
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 6.68,
+   "end": 6.76
+  },
+  {
+   "text": "pushes",
+   "type": "word",
+   "start": 6.84,
+   "end": 7.0
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 7.16,
+   "end": 7.2
+  },
+  {
+   "text": "cloth",
+   "type": "word",
+   "start": 7.24,
+   "end": 7.48
+  },
+  {
+   "text": "under",
+   "type": "word",
+   "start": 7.56,
+   "end": 7.8
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 7.84,
+   "end": 7.88
+  },
+  {
+   "text": "door.",
+   "type": "word",
+   "start": 8.2,
+   "end": 8.56
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 8.6,
+   "end": 8.68
+  },
+  {
+   "text": "room",
+   "type": "word",
+   "start": 8.76,
+   "end": 9.0
+  },
+  {
+   "text": "grows",
+   "type": "word",
+   "start": 9.08,
+   "end": 9.4
+  },
+  {
+   "text": "warm.",
+   "type": "word",
+   "start": 9.76,
+   "end": 10.16
+  },
+  {
+   "text": "Her",
+   "type": "word",
+   "start": 10.2,
+   "end": 10.36
+  },
+  {
+   "text": "head",
+   "type": "word",
+   "start": 10.48,
+   "end": 10.6
+  },
+  {
+   "text": "grows",
+   "type": "word",
+   "start": 10.68,
+   "end": 10.92
+  },
+  {
+   "text": "heavy…",
+   "type": "word",
+   "start": 11.0,
+   "end": 11.54
+  }
+ ]
+}

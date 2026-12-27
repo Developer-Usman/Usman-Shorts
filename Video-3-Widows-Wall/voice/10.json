@@ -1,0 +1,78 @@
+{
+ "words": [
+  {
+   "text": "She",
+   "type": "word",
+   "start": 0.16,
+   "end": 0.32
+  },
+  {
+   "text": "picks",
+   "type": "word",
+   "start": 0.4,
+   "end": 0.64
+  },
+  {
+   "text": "up",
+   "type": "word",
+   "start": 0.72,
+   "end": 0.8
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 0.84,
+   "end": 0.88
+  },
+  {
+   "text": "brick,",
+   "type": "word",
+   "start": 0.96,
+   "end": 1.56
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 1.76,
+   "end": 1.92
+  },
+  {
+   "text": "puts",
+   "type": "word",
+   "start": 2,
+   "end": 2.16
+  },
+  {
+   "text": "it",
+   "type": "word",
+   "start": 2.24,
+   "end": 2.4
+  },
+  {
+   "text": "back",
+   "type": "word",
+   "start": 2.52,
+   "end": 2.64
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 2.68,
+   "end": 2.72
+  },
+  {
+   "text": "his",
+   "type": "word",
+   "start": 2.84,
+   "end": 2.96
+  },
+  {
+   "text": "hands.",
+   "type": "word",
+   "start": 3.2,
+   "end": 3.76
+  }
+ ],
+ "duration": 3.68,
+ "snapped": false
+}

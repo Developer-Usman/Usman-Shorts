@@ -1,0 +1,96 @@
+{
+ "words": [
+  {
+   "text": "Because",
+   "type": "word",
+   "start": 0.08,
+   "end": 0.48
+  },
+  {
+   "text": "I",
+   "type": "word",
+   "start": 0.72,
+   "end": 0.8
+  },
+  {
+   "text": "am",
+   "type": "word",
+   "start": 0.92,
+   "end": 1.04
+  },
+  {
+   "text": "one.",
+   "type": "word",
+   "start": 1.12,
+   "end": 1.68
+  },
+  {
+   "text": "I",
+   "type": "word",
+   "start": 2,
+   "end": 2.16
+  },
+  {
+   "text": "sold",
+   "type": "word",
+   "start": 2.28,
+   "end": 2.4
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 2.48,
+   "end": 2.56
+  },
+  {
+   "text": "husband",
+   "type": "word",
+   "start": 2.64,
+   "end": 2.96
+  },
+  {
+   "text": "these",
+   "type": "word",
+   "start": 3.08,
+   "end": 3.2
+  },
+  {
+   "text": "bricks…",
+   "type": "word",
+   "start": 3.24,
+   "end": 3.96
+  },
+  {
+   "text": "I",
+   "type": "word",
+   "start": 4.32,
+   "end": 4.36
+  },
+  {
+   "text": "knew",
+   "type": "word",
+   "start": 4.4,
+   "end": 4.64
+  },
+  {
+   "text": "they",
+   "type": "word",
+   "start": 4.72,
+   "end": 4.8
+  },
+  {
+   "text": "were",
+   "type": "word",
+   "start": 4.88,
+   "end": 4.96
+  },
+  {
+   "text": "bad.",
+   "type": "word",
+   "start": 5.12,
+   "end": 5.52
+  }
+ ],
+ "duration": 5.44,
+ "snapped": false
+}

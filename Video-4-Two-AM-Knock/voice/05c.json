@@ -1,0 +1,40 @@
+{
+ "words": [
+  {
+   "text": "And",
+   "type": "word",
+   "start": 0.26,
+   "end": 0.34
+  },
+  {
+   "text": "at",
+   "type": "word",
+   "start": 0.42,
+   "end": 0.5
+  },
+  {
+   "text": "two",
+   "type": "word",
+   "start": 0.58,
+   "end": 0.66
+  },
+  {
+   "text": "o'clock,",
+   "type": "word",
+   "start": 0.74,
+   "end": 1.46
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 1.54,
+   "end": 1.7
+  },
+  {
+   "text": "knocks.",
+   "type": "word",
+   "start": 1.74,
+   "end": 2.5
+  }
+ ]
+}

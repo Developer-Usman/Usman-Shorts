@@ -1,0 +1,905 @@
+{
+ "words": [
+  {
+   "text": "Villagers",
+   "type": "word",
+   "start": 0.149,
+   "end": 0.48
+  },
+  {
+   "text": "say",
+   "type": "word",
+   "start": 0.56,
+   "end": 0.72
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 0.8,
+   "end": 0.96
+  },
+  {
+   "text": "missing",
+   "type": "word",
+   "start": 1.04,
+   "end": 1.36
+  },
+  {
+   "text": "son",
+   "type": "word",
+   "start": 1.52,
+   "end": 1.76
+  },
+  {
+   "text": "has",
+   "type": "word",
+   "start": 1.84,
+   "end": 2.0
+  },
+  {
+   "text": "come",
+   "type": "word",
+   "start": 2.12,
+   "end": 2.24
+  },
+  {
+   "text": "home.",
+   "type": "word",
+   "start": 2.4,
+   "end": 2.96
+  },
+  {
+   "text": "But",
+   "type": "word",
+   "start": 3.04,
+   "end": 3.12
+  },
+  {
+   "text": "his",
+   "type": "word",
+   "start": 3.24,
+   "end": 3.36
+  },
+  {
+   "text": "mother",
+   "type": "word",
+   "start": 3.52,
+   "end": 3.68
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 3.76,
+   "end": 3.92
+  },
+  {
+   "text": "staring",
+   "type": "word",
+   "start": 4.0,
+   "end": 4.32
+  },
+  {
+   "text": "at",
+   "type": "word",
+   "start": 4.4,
+   "end": 4.44
+  },
+  {
+   "text": "his",
+   "type": "word",
+   "start": 4.48,
+   "end": 4.64
+  },
+  {
+   "text": "head.",
+   "type": "word",
+   "start": 4.8,
+   "end": 5.1
+  },
+  {
+   "text": "In",
+   "type": "word",
+   "start": 5.888,
+   "end": 5.968
+  },
+  {
+   "text": "1977,",
+   "type": "word",
+   "start": 6.048,
+   "end": 7.301
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 7.355,
+   "end": 7.408
+  },
+  {
+   "text": "boy",
+   "type": "word",
+   "start": 7.528,
+   "end": 7.648
+  },
+  {
+   "text": "left",
+   "type": "word",
+   "start": 7.728,
+   "end": 7.968
+  },
+  {
+   "text": "for",
+   "type": "word",
+   "start": 8.008,
+   "end": 8.048
+  },
+  {
+   "text": "an",
+   "type": "word",
+   "start": 8.128,
+   "end": 8.208
+  },
+  {
+   "text": "exam",
+   "type": "word",
+   "start": 8.448,
+   "end": 8.688
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 8.808,
+   "end": 8.928
+  },
+  {
+   "text": "never",
+   "type": "word",
+   "start": 9.008,
+   "end": 9.248
+  },
+  {
+   "text": "came",
+   "type": "word",
+   "start": 9.368,
+   "end": 9.488
+  },
+  {
+   "text": "back.",
+   "type": "word",
+   "start": 9.568,
+   "end": 10.188
+  },
+  {
+   "text": "Four",
+   "type": "word",
+   "start": 10.438,
+   "end": 10.518
+  },
+  {
+   "text": "years",
+   "type": "word",
+   "start": 10.598,
+   "end": 10.838
+  },
+  {
+   "text": "later,",
+   "type": "word",
+   "start": 10.918,
+   "end": 11.371
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 11.425,
+   "end": 11.478
+  },
+  {
+   "text": "Bihar,",
+   "type": "word",
+   "start": 11.518,
+   "end": 11.998
+  },
+  {
+   "text": "India,",
+   "type": "word",
+   "start": 12.038,
+   "end": 12.678
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 12.758,
+   "end": 12.838
+  },
+  {
+   "text": "young",
+   "type": "word",
+   "start": 12.958,
+   "end": 13.078
+  },
+  {
+   "text": "beggar",
+   "type": "word",
+   "start": 13.158,
+   "end": 13.398
+  },
+  {
+   "text": "says",
+   "type": "word",
+   "start": 13.478,
+   "end": 13.798
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 13.958,
+   "end": 14.118
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 14.198,
+   "end": 14.278
+  },
+  {
+   "text": "that",
+   "type": "word",
+   "start": 14.358,
+   "end": 14.518
+  },
+  {
+   "text": "boy.",
+   "type": "word",
+   "start": 14.878,
+   "end": 15.278
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 15.318,
+   "end": 15.398
+  },
+  {
+   "text": "father",
+   "type": "word",
+   "start": 15.558,
+   "end": 15.718
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 15.798,
+   "end": 15.958
+  },
+  {
+   "text": "rich,",
+   "type": "word",
+   "start": 16.238,
+   "end": 16.571
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 16.625,
+   "end": 16.678
+  },
+  {
+   "text": "nearly",
+   "type": "word",
+   "start": 16.785,
+   "end": 16.998
+  },
+  {
+   "text": "blind.",
+   "type": "word",
+   "start": 17.238,
+   "end": 17.718
+  },
+  {
+   "text": "If",
+   "type": "word",
+   "start": 18.058,
+   "end": 18.218
+  },
+  {
+   "text": "you",
+   "type": "word",
+   "start": 18.338,
+   "end": 18.458
+  },
+  {
+   "text": "say",
+   "type": "word",
+   "start": 18.578,
+   "end": 18.698
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 18.858,
+   "end": 18.938
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 19.018,
+   "end": 19.178
+  },
+  {
+   "text": "my",
+   "type": "word",
+   "start": 19.298,
+   "end": 19.418
+  },
+  {
+   "text": "son,",
+   "type": "word",
+   "start": 19.498,
+   "end": 20.298
+  },
+  {
+   "text": "I",
+   "type": "word",
+   "start": 20.378,
+   "end": 20.458
+  },
+  {
+   "text": "will",
+   "type": "word",
+   "start": 20.578,
+   "end": 20.698
+  },
+  {
+   "text": "keep",
+   "type": "word",
+   "start": 20.818,
+   "end": 20.938
+  },
+  {
+   "text": "him.",
+   "type": "word",
+   "start": 21.058,
+   "end": 21.498
+  },
+  {
+   "text": "But",
+   "type": "word",
+   "start": 21.748,
+   "end": 21.828
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 21.908,
+   "end": 21.988
+  },
+  {
+   "text": "mother",
+   "type": "word",
+   "start": 22.108,
+   "end": 22.228
+  },
+  {
+   "text": "looks",
+   "type": "word",
+   "start": 22.308,
+   "end": 22.548
+  },
+  {
+   "text": "for",
+   "type": "word",
+   "start": 22.628,
+   "end": 22.708
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 22.788,
+   "end": 22.868
+  },
+  {
+   "text": "son's",
+   "type": "word",
+   "start": 22.988,
+   "end": 23.268
+  },
+  {
+   "text": "old",
+   "type": "word",
+   "start": 23.348,
+   "end": 23.508
+  },
+  {
+   "text": "scar.",
+   "type": "word",
+   "start": 23.588,
+   "end": 24.268
+  },
+  {
+   "text": "It",
+   "type": "word",
+   "start": 24.638,
+   "end": 24.718
+  },
+  {
+   "text": "isn't",
+   "type": "word",
+   "start": 24.798,
+   "end": 25.038
+  },
+  {
+   "text": "there.",
+   "type": "word",
+   "start": 25.238,
+   "end": 25.678
+  },
+  {
+   "text": "This",
+   "type": "word",
+   "start": 26.388,
+   "end": 26.418
+  },
+  {
+   "text": "liar",
+   "type": "word",
+   "start": 26.578,
+   "end": 27.058
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 27.138,
+   "end": 27.378
+  },
+  {
+   "text": "not",
+   "type": "word",
+   "start": 27.498,
+   "end": 27.618
+  },
+  {
+   "text": "my",
+   "type": "word",
+   "start": 27.698,
+   "end": 27.938
+  },
+  {
+   "text": "son.",
+   "type": "word",
+   "start": 28.098,
+   "end": 28.498
+  },
+  {
+   "text": "She",
+   "type": "word",
+   "start": 28.958,
+   "end": 29.038
+  },
+  {
+   "text": "goes",
+   "type": "word",
+   "start": 29.118,
+   "end": 29.278
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 29.358,
+   "end": 29.438
+  },
+  {
+   "text": "court.",
+   "type": "word",
+   "start": 29.518,
+   "end": 29.998
+  },
+  {
+   "text": "But",
+   "type": "word",
+   "start": 30.158,
+   "end": 30.238
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 30.318,
+   "end": 30.478
+  },
+  {
+   "text": "stays,",
+   "type": "word",
+   "start": 30.558,
+   "end": 31.158
+  },
+  {
+   "text": "marries,",
+   "type": "word",
+   "start": 31.278,
+   "end": 31.718
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 31.758,
+   "end": 31.998
+  },
+  {
+   "text": "sells",
+   "type": "word",
+   "start": 32.078,
+   "end": 32.318
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 32.398,
+   "end": 32.478
+  },
+  {
+   "text": "family's",
+   "type": "word",
+   "start": 32.558,
+   "end": 32.958
+  },
+  {
+   "text": "land.",
+   "type": "word",
+   "start": 33.038,
+   "end": 33.478
+  },
+  {
+   "text": "Both",
+   "type": "word",
+   "start": 33.678,
+   "end": 33.918
+  },
+  {
+   "text": "parents",
+   "type": "word",
+   "start": 33.998,
+   "end": 34.318
+  },
+  {
+   "text": "die.",
+   "type": "word",
+   "start": 34.398,
+   "end": 34.888
+  },
+  {
+   "text": "One",
+   "type": "word",
+   "start": 35.248,
+   "end": 35.408
+  },
+  {
+   "text": "daughter",
+   "type": "word",
+   "start": 35.488,
+   "end": 35.888
+  },
+  {
+   "text": "fights",
+   "type": "word",
+   "start": 35.968,
+   "end": 36.208
+  },
+  {
+   "text": "on.",
+   "type": "word",
+   "start": 36.368,
+   "end": 36.808
+  },
+  {
+   "text": "He",
+   "type": "word",
+   "start": 36.848,
+   "end": 36.928
+  },
+  {
+   "text": "refuses",
+   "type": "word",
+   "start": 37.008,
+   "end": 37.568
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 37.648,
+   "end": 37.728
+  },
+  {
+   "text": "DNA",
+   "type": "word",
+   "start": 37.808,
+   "end": 38.208
+  },
+  {
+   "text": "test.",
+   "type": "word",
+   "start": 38.528,
+   "end": 38.955
+  },
+  {
+   "text": "Police",
+   "type": "word",
+   "start": 39.061,
+   "end": 39.168
+  },
+  {
+   "text": "say",
+   "type": "word",
+   "start": 39.248,
+   "end": 39.488
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 39.528,
+   "end": 39.568
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 39.648,
+   "end": 39.728
+  },
+  {
+   "text": "another",
+   "type": "word",
+   "start": 39.888,
+   "end": 40.128
+  },
+  {
+   "text": "man.",
+   "type": "word",
+   "start": 40.208,
+   "end": 40.668
+  },
+  {
+   "text": "His",
+   "type": "word",
+   "start": 41.105,
+   "end": 41.158
+  },
+  {
+   "text": "lawyers",
+   "type": "word",
+   "start": 41.238,
+   "end": 41.558
+  },
+  {
+   "text": "bring",
+   "type": "word",
+   "start": 41.638,
+   "end": 41.798
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 41.878,
+   "end": 41.918
+  },
+  {
+   "text": "paper:",
+   "type": "word",
+   "start": 41.958,
+   "end": 42.598
+  },
+  {
+   "text": "that",
+   "type": "word",
+   "start": 42.678,
+   "end": 42.758
+  },
+  {
+   "text": "man",
+   "type": "word",
+   "start": 42.958,
+   "end": 43.158
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 43.238,
+   "end": 43.398
+  },
+  {
+   "text": "dead.",
+   "type": "word",
+   "start": 43.678,
+   "end": 43.898
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 44.255,
+   "end": 44.308
+  },
+  {
+   "text": "paper",
+   "type": "word",
+   "start": 44.548,
+   "end": 44.788
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 44.868,
+   "end": 45.028
+  },
+  {
+   "text": "fake.",
+   "type": "word",
+   "start": 45.108,
+   "end": 45.618
+  },
+  {
+   "text": "In",
+   "type": "word",
+   "start": 46.185,
+   "end": 46.238
+  },
+  {
+   "text": "2022,",
+   "type": "word",
+   "start": 46.318,
+   "end": 47.238
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 47.278,
+   "end": 47.358
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 47.478,
+   "end": 47.598
+  },
+  {
+   "text": "found",
+   "type": "word",
+   "start": 47.798,
+   "end": 47.998
+  },
+  {
+   "text": "guilty.",
+   "type": "word",
+   "start": 48.038,
+   "end": 48.678
+  },
+  {
+   "text": "It",
+   "type": "word",
+   "start": 48.718,
+   "end": 48.798
+  },
+  {
+   "text": "took",
+   "type": "word",
+   "start": 48.878,
+   "end": 49.118
+  },
+  {
+   "text": "forty-one",
+   "type": "word",
+   "start": 49.198,
+   "end": 49.838
+  },
+  {
+   "text": "years",
+   "type": "word",
+   "start": 49.918,
+   "end": 50.238
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 50.318,
+   "end": 50.398
+  },
+  {
+   "text": "prove",
+   "type": "word",
+   "start": 50.558,
+   "end": 50.718
+  },
+  {
+   "text": "what",
+   "type": "word",
+   "start": 50.798,
+   "end": 50.878
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 50.958,
+   "end": 51.038
+  },
+  {
+   "text": "mother",
+   "type": "word",
+   "start": 51.198,
+   "end": 51.358
+  },
+  {
+   "text": "saw",
+   "type": "word",
+   "start": 51.398,
+   "end": 51.678
+  },
+  {
+   "text": "at",
+   "type": "word",
+   "start": 51.798,
+   "end": 51.918
+  },
+  {
+   "text": "first",
+   "type": "word",
+   "start": 52.078,
+   "end": 52.238
+  },
+  {
+   "text": "sight.",
+   "type": "word",
+   "start": 52.318,
+   "end": 52.878
+  },
+  {
+   "text": "And",
+   "type": "word",
+   "start": 53.418,
+   "end": 53.498
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 53.578,
+   "end": 53.738
+  },
+  {
+   "text": "real",
+   "type": "word",
+   "start": 53.858,
+   "end": 53.978
+  },
+  {
+   "text": "son?",
+   "type": "word",
+   "start": 54.058,
+   "end": 54.688
+  },
+  {
+   "text": "Nobody",
+   "type": "word",
+   "start": 54.958,
+   "end": 55.278
+  },
+  {
+   "text": "has",
+   "type": "word",
+   "start": 55.358,
+   "end": 55.598
+  },
+  {
+   "text": "ever",
+   "type": "word",
+   "start": 55.718,
+   "end": 55.838
+  },
+  {
+   "text": "found",
+   "type": "word",
+   "start": 55.918,
+   "end": 56.158
+  },
+  {
+   "text": "him.",
+   "type": "word",
+   "start": 56.278,
+   "end": 56.638
+  }
+ ],
+ "duration": 56.408
+}

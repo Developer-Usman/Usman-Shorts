@@ -1,0 +1,40 @@
+{
+ "words": [
+  {
+   "text": "He",
+   "type": "word",
+   "start": 0.44,
+   "end": 0.6
+  },
+  {
+   "text": "only",
+   "type": "word",
+   "start": 0.68,
+   "end": 1.0
+  },
+  {
+   "text": "wanted",
+   "type": "word",
+   "start": 1.08,
+   "end": 1.4
+  },
+  {
+   "text": "someone",
+   "type": "word",
+   "start": 1.56,
+   "end": 1.72
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 1.84,
+   "end": 1.96
+  },
+  {
+   "text": "answer.",
+   "type": "word",
+   "start": 2.04,
+   "end": 2.76
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "words": [
+  {
+   "text": "The",
+   "type": "word",
+   "start": 0.22,
+   "end": 0.24
+  },
+  {
+   "text": "next",
+   "type": "word",
+   "start": 0.36,
+   "end": 0.48
+  },
+  {
+   "text": "morning,",
+   "type": "word",
+   "start": 0.56,
+   "end": 1.12
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 1.28,
+   "end": 1.44
+  },
+  {
+   "text": "builds",
+   "type": "word",
+   "start": 1.6,
+   "end": 1.8
+  },
+  {
+   "text": "where",
+   "type": "word",
+   "start": 1.84,
+   "end": 2.16
+  },
+  {
+   "text": "everyone",
+   "type": "word",
+   "start": 2.24,
+   "end": 2.72
+  },
+  {
+   "text": "can",
+   "type": "word",
+   "start": 2.8,
+   "end": 2.96
+  },
+  {
+   "text": "see.",
+   "type": "word",
+   "start": 3.04,
+   "end": 3.52
+  },
+  {
+   "text": "And",
+   "type": "word",
+   "start": 3.76,
+   "end": 3.84
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 3.92,
+   "end": 4.0
+  },
+  {
+   "text": "men",
+   "type": "word",
+   "start": 4.08,
+   "end": 4.16
+  },
+  {
+   "text": "who",
+   "type": "word",
+   "start": 4.24,
+   "end": 4.32
+  },
+  {
+   "text": "came",
+   "type": "word",
+   "start": 4.4,
+   "end": 4.56
+  },
+  {
+   "text": "with",
+   "type": "word",
+   "start": 4.64,
+   "end": 4.72
+  },
+  {
+   "text": "sticks",
+   "type": "word",
+   "start": 4.8,
+   "end": 5.36
+  },
+  {
+   "text": "are",
+   "type": "word",
+   "start": 5.44,
+   "end": 5.6
+  },
+  {
+   "text": "carrying",
+   "type": "word",
+   "start": 5.68,
+   "end": 6.0
+  },
+  {
+   "text": "bricks.",
+   "type": "word",
+   "start": 6.08,
+   "end": 6.76
+  }
+ ]
+}

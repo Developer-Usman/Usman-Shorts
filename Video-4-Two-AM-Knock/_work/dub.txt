@@ -1,0 +1,42 @@
+  0.38-  4.86 speed 1.20 level -25 cut -61  Har raat do baje, yeh boorha aadmi apni bahu ka darwaza khatkhatata hai.
+  4.92-  6.15 speed 1.25 level -23 cut -61  Woh kabhi andar nahi aata.
+  6.16-  7.86 speed 1.00 level -24 cut -64  Bas ek hi sawal poochta hai.
+  8.55- 10.06 speed 1.00 level -24 cut -64  "Jaag rahi ho?"
+ 10.19- 12.05 speed 1.00 level -24 cut -58  Woh sargoshi karti hai, ji.
+ 12.27- 14.00 speed 1.00 level -23 cut -60  Aur qadam wapas chale jaate hain.
+ 14.53- 16.28 speed 1.00 level -23 cut -91  "Yeh to mere bachpan se hai.
+ 16.46- 17.76 speed 1.00 level -22 cut -99  Wajah koi nahi jaanta."
+ 17.91- 19.86 speed 1.01 level -18 cut -59  Parosi kehte hain, woh paagal hai.
+ 19.91- 21.71 speed 1.15 level -18 cut -60  To woh darwaze par kundi laga leti hai.
+ 21.75- 24.22 speed 1.00 level -24 cut -64  Magar har raat, dastak phir aati hai.
+ 24.39- 26.71 speed 1.00 level -18 cut -63  Phir shohar kaam ke liye shehar chala jaata hai.
+ 26.79- 31.47 speed 1.05 level -23 cut -62  Ab woh akeli hai, chhota beta saath, aur darwaze ke bahar ek boorha aadmi.
+ 31.52- 33.66 speed 1.06 level -21 cut -61  Yeh saal ki sab se sard raat hai.
+ 33.71- 34.92 speed 1.00 level -24 cut -60  Bachcha kaanp raha hai.
+ 35.12- 40.06 speed 1.25 level -21 cut -61 CHECK overlap 0.14 To woh koylon ki angeethi andar laati hai, khirki band karti hai, aur darwaze ke neeche kapra thoons deti hai.
+ 39.92- 41.48 speed 1.08 level -24 cut -62  Kamra garam ho jaata hai.
+ 41.52- 43.24 speed 1.04 level -24 cut -59  Us ka sar bhaari hone lagta hai.
+ 43.29- 45.66 speed 1.00 level -24 cut -99  Aur do baje, woh dastak deta hai.
+ 45.91- 46.88 speed 1.00 level -24 cut -91  "Jaag rahi ho?"
+ 47.68- 48.75 speed 1.08 level -24 cut -66  Woh sun rahi hai.
+ 48.80- 49.97 speed 1.00 level -20 cut -65  Munh kholti hai.
+ 50.24- 51.69 speed 1.10 level -24 cut -66  Magar awaz nahi nikalti.
+ 51.76- 53.55 speed 1.01 level -17 cut -67  Woh aur zor se khatkhatata hai.
+ 53.60- 55.04 speed 1.00 level -24 cut -71  Us ke baazu nahi hilte.
+ 55.36- 56.83 speed 1.05 level -22 cut -67  Phir kundi toot jaati hai.
+ 56.88- 58.34 speed 1.00 level -21 cut -64  Yakh hawa andar aati hai.
+ 58.56- 61.01 speed 1.00 level -19 cut -67  Woh dono ko ghaseet kar barf mein le aata hai.
+ 61.52- 62.59 speed 1.17 level -23 cut -70  Bachcha khaansta hai.
+ 62.64- 63.50 speed 1.00 level -24 cut -68  Phir rota hai.
+ 63.76- 66.38 speed 1.00 level -24 cut -64  Aur boorha ghutnon ke bal gir jaata hai.
+ 66.59- 71.41 speed 1.13 level -21 cut -92  "Tees sardiyan pehle, main ne apni beti ke liye angeethi jalayi thi, ke use thand na lage.
+ 71.47- 72.27 speed 1.00 level -23 cut -59  Subah...
+ 72.73- 73.72 speed 1.00 level -22 cut -99  Main ne dastak di."
+ 74.32- 76.16 speed 1.00 level -25 cut -92  Woh baat poori nahi kar paata.
+ 76.36- 80.11 speed 1.06 level -20 cut -64  Agli raat, do baje, woh phir us ke darwaze par aata hai.
+ 80.16- 82.90 speed 1.18 level -23 cut -68  Magar dastak se pehle hi, andar se awaz aati hai.
+ 82.97- 84.95 speed 1.00 level -22 cut -99  "Jaag rahi hoon, Baba."
+ 85.18- 88.74 speed 1.16 level -24 cut -64  Tees saal sab samajhte rahe, woh andar aana chahta hai.
+ 88.79- 91.28 speed 1.00 level -24 cut -99  Woh to bas chahta tha, ke koi jawab de.
+peak 0.75902843
+levels dB  voice -19.4  music -31.1  sfx -23.2  (good: about -20 / -32 / -28)

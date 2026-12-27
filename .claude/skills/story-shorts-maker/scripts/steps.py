@@ -117,13 +117,14 @@ def status():
               os.path.getmtime("AUDIT.md") >= os.path.getmtime(final), "AUDIT.md, newer than the video"),
              ("8 Upload pack", os.path.exists("UPLOAD-PACK.md"), "UPLOAD-PACK.md"),
              ("8 Thumbnail", bool(glob.glob(glob.escape(base) + " - thumbnail.*")), "made on the chosen platform"),
-             ("9 SEO", bool(glob.glob("SEO-*.md")), "the user says: SEO karo")]
+             ("9 SEO", bool(glob.glob("SEO-*.md")), "the user says: SEO karo"),
+             ("11 Upload folder", os.path.exists("Drive-Upload/READY.txt"), "Drive-Upload/, after the dubs (upload_folder.py)")]
     todo = [r for r in rows if not r[1]]
     for r in rows:
         mark = "DONE" if r[1] else "NOW " if r is todo[0] else "NEXT" if len(todo) > 1 and r is todo[1] else "    "
         print(f"{mark}  {r[0]:18s} {r[2]}")
     if not todo:
-        print("All steps are done. Only when asked: 10 Dubs.")
+        print("All steps are done. Only when asked: 10 Dubs, 12 Upload (references/upload.md).")
 
 
 if __name__ == "__main__":

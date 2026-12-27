@@ -1,0 +1,58 @@
+{
+ "words": [
+  {
+   "text": "His",
+   "type": "word",
+   "start": 0.207,
+   "end": 0.26
+  },
+  {
+   "text": "lawyers",
+   "type": "word",
+   "start": 0.34,
+   "end": 0.66
+  },
+  {
+   "text": "bring",
+   "type": "word",
+   "start": 0.74,
+   "end": 0.9
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 0.98,
+   "end": 1.02
+  },
+  {
+   "text": "paper:",
+   "type": "word",
+   "start": 1.06,
+   "end": 1.7
+  },
+  {
+   "text": "that",
+   "type": "word",
+   "start": 1.78,
+   "end": 1.86
+  },
+  {
+   "text": "man",
+   "type": "word",
+   "start": 2.06,
+   "end": 2.26
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 2.34,
+   "end": 2.5
+  },
+  {
+   "text": "dead.",
+   "type": "word",
+   "start": 2.78,
+   "end": 3.0
+  }
+ ]
+}

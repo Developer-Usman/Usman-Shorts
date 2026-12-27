@@ -1,0 +1,274 @@
+{
+ "words": [
+  {
+   "text": "The",
+   "type": "word",
+   "start": 0.08,
+   "end": 0.16
+  },
+  {
+   "text": "neighbours",
+   "type": "word",
+   "start": 0.24,
+   "end": 0.64
+  },
+  {
+   "text": "say",
+   "type": "word",
+   "start": 0.76,
+   "end": 0.88
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 0.96,
+   "end": 1.04
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 1.16,
+   "end": 1.28
+  },
+  {
+   "text": "mad.",
+   "type": "word",
+   "start": 1.36,
+   "end": 1.88
+  },
+  {
+   "text": "So",
+   "type": "word",
+   "start": 2.08,
+   "end": 2.16
+  },
+  {
+   "text": "she",
+   "type": "word",
+   "start": 2.24,
+   "end": 2.32
+  },
+  {
+   "text": "puts",
+   "type": "word",
+   "start": 2.4,
+   "end": 2.56
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 2.64,
+   "end": 2.72
+  },
+  {
+   "text": "bolt",
+   "type": "word",
+   "start": 2.84,
+   "end": 2.96
+  },
+  {
+   "text": "on",
+   "type": "word",
+   "start": 3.04,
+   "end": 3.12
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 3.16,
+   "end": 3.2
+  },
+  {
+   "text": "door.",
+   "type": "word",
+   "start": 3.28,
+   "end": 3.72
+  },
+  {
+   "text": "But",
+   "type": "word",
+   "start": 3.92,
+   "end": 4.08
+  },
+  {
+   "text": "every",
+   "type": "word",
+   "start": 4.16,
+   "end": 4.4
+  },
+  {
+   "text": "night,",
+   "type": "word",
+   "start": 4.48,
+   "end": 4.84
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 4.96,
+   "end": 5.04
+  },
+  {
+   "text": "knock",
+   "type": "word",
+   "start": 5.08,
+   "end": 5.36
+  },
+  {
+   "text": "comes",
+   "type": "word",
+   "start": 5.52,
+   "end": 5.68
+  },
+  {
+   "text": "back.",
+   "type": "word",
+   "start": 5.84,
+   "end": 6.28
+  },
+  {
+   "text": "Then",
+   "type": "word",
+   "start": 6.56,
+   "end": 6.72
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 6.8,
+   "end": 6.88
+  },
+  {
+   "text": "husband",
+   "type": "word",
+   "start": 7.0,
+   "end": 7.28
+  },
+  {
+   "text": "leaves",
+   "type": "word",
+   "start": 7.36,
+   "end": 7.6
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 7.68,
+   "end": 7.76
+  },
+  {
+   "text": "work",
+   "type": "word",
+   "start": 7.84,
+   "end": 7.92
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 8.0,
+   "end": 8.04
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 8.08,
+   "end": 8.16
+  },
+  {
+   "text": "city.",
+   "type": "word",
+   "start": 8.24,
+   "end": 8.92
+  },
+  {
+   "text": "Now",
+   "type": "word",
+   "start": 8.96,
+   "end": 9.2
+  },
+  {
+   "text": "she",
+   "type": "word",
+   "start": 9.28,
+   "end": 9.36
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 9.44,
+   "end": 9.52
+  },
+  {
+   "text": "alone,",
+   "type": "word",
+   "start": 9.84,
+   "end": 10.213
+  },
+  {
+   "text": "with",
+   "type": "word",
+   "start": 10.267,
+   "end": 10.32
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 10.36,
+   "end": 10.4
+  },
+  {
+   "text": "little",
+   "type": "word",
+   "start": 10.48,
+   "end": 10.72
+  },
+  {
+   "text": "boy,",
+   "type": "word",
+   "start": 10.96,
+   "end": 11.227
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 11.253,
+   "end": 11.28
+  },
+  {
+   "text": "an",
+   "type": "word",
+   "start": 11.36,
+   "end": 11.52
+  },
+  {
+   "text": "old",
+   "type": "word",
+   "start": 11.6,
+   "end": 11.84
+  },
+  {
+   "text": "man",
+   "type": "word",
+   "start": 11.92,
+   "end": 12.16
+  },
+  {
+   "text": "outside",
+   "type": "word",
+   "start": 12.24,
+   "end": 12.56
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 12.64,
+   "end": 12.72
+  },
+  {
+   "text": "door.",
+   "type": "word",
+   "start": 12.8,
+   "end": 13.4
+  }
+ ]
+}

@@ -39,7 +39,7 @@ Follow `seo-data.md`. YouTube first (`scripts/youtube_data.js`), then Google, th
 Then reread the file as the extension would: is each field unambiguous, is anything asked of it that only the user may do?
 
 ## 5. Hand over
-Send the SEO file. In chat, briefly: the final title, the one or two findings that shaped the choices, what could not be checked, and the steps: open the upload page, add video and thumbnail, attach the SEO file to Claude in Chrome, type the platform name. If the upload happens more than 7 days after the file was made, advise making it again ("SEO karo"). Remind the user that the extension stops before Publish.
+Send the SEO file. In chat, briefly: the final title, the one or two findings that shaped the choices, what could not be checked, and the steps: open the upload page, add video and thumbnail, attach the SEO file to Claude in Chrome, type the platform name. If the upload happens more than 7 days after the file was made, advise making it again ("SEO karo"). Remind the user that the extension stops before Publish. With the automatic upload go on with step 11 (`upload.md`) instead.
 
 If the video folder has `dubs/`, its languages are added after the YouTube upload: name the languages that are ready and the steps at the end of `dubbing.md`. If the new SEO changed the title or the facts in the description, bring the `... Title and Description.md` files in `dubs/` in line and run `dub.py upload` again, which renews `dubs/DUBS-<Video name>.md`, the file for the Chrome extension. If there are no dubs, offer them in one line ("dub banao"); do not make them without being asked, because they cost credits.
 

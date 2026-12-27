@@ -1,0 +1,24 @@
+{
+ "words": [
+  {
+   "text": "I'm",
+   "type": "word",
+   "start": 0.24,
+   "end": 0.48
+  },
+  {
+   "text": "awake,",
+   "type": "word",
+   "start": 0.6,
+   "end": 1
+  },
+  {
+   "text": "Baba.",
+   "type": "word",
+   "start": 1.04,
+   "end": 1.76
+  }
+ ],
+ "duration": 1.76,
+ "snapped": false
+}

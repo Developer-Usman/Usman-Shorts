@@ -1,0 +1,34 @@
+{
+ "words": [
+  {
+   "text": "Nobody",
+   "type": "word",
+   "start": 0.17,
+   "end": 0.49
+  },
+  {
+   "text": "has",
+   "type": "word",
+   "start": 0.57,
+   "end": 0.81
+  },
+  {
+   "text": "ever",
+   "type": "word",
+   "start": 0.93,
+   "end": 1.05
+  },
+  {
+   "text": "found",
+   "type": "word",
+   "start": 1.13,
+   "end": 1.37
+  },
+  {
+   "text": "him.",
+   "type": "word",
+   "start": 1.49,
+   "end": 1.85
+  }
+ ]
+}

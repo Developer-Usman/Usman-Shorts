@@ -1,0 +1,42 @@
+{
+ "words": [
+  {
+   "text": "What",
+   "type": "word",
+   "start": 0.16,
+   "end": 0.32
+  },
+  {
+   "text": "did",
+   "type": "word",
+   "start": 0.4,
+   "end": 0.48
+  },
+  {
+   "text": "you",
+   "type": "word",
+   "start": 0.6,
+   "end": 0.72
+  },
+  {
+   "text": "steal",
+   "type": "word",
+   "start": 0.8,
+   "end": 1.12
+  },
+  {
+   "text": "from",
+   "type": "word",
+   "start": 1.2,
+   "end": 1.36
+  },
+  {
+   "text": "her?",
+   "type": "word",
+   "start": 1.48,
+   "end": 1.92
+  }
+ ],
+ "duration": 1.92,
+ "snapped": false
+}

@@ -1,0 +1,48 @@
+{
+ "words": [
+  {
+   "text": "I",
+   "type": "word",
+   "start": 0.08,
+   "end": 0.24
+  },
+  {
+   "text": "have",
+   "type": "word",
+   "start": 0.32,
+   "end": 0.4
+  },
+  {
+   "text": "known",
+   "type": "word",
+   "start": 0.48,
+   "end": 0.8
+  },
+  {
+   "text": "since",
+   "type": "word",
+   "start": 0.88,
+   "end": 1.12
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 1.2,
+   "end": 1.28
+  },
+  {
+   "text": "third",
+   "type": "word",
+   "start": 1.36,
+   "end": 1.6
+  },
+  {
+   "text": "night.",
+   "type": "word",
+   "start": 1.68,
+   "end": 2.48
+  }
+ ],
+ "duration": 2.48,
+ "snapped": false
+}

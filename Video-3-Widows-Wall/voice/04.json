@@ -1,0 +1,54 @@
+{
+ "words": [
+  {
+   "text": "Then",
+   "type": "word",
+   "start": 0.16,
+   "end": 0.4
+  },
+  {
+   "text": "why",
+   "type": "word",
+   "start": 0.56,
+   "end": 0.72
+  },
+  {
+   "text": "do",
+   "type": "word",
+   "start": 0.76,
+   "end": 0.8
+  },
+  {
+   "text": "you",
+   "type": "word",
+   "start": 0.88,
+   "end": 1.04
+  },
+  {
+   "text": "hide",
+   "type": "word",
+   "start": 1.16,
+   "end": 1.28
+  },
+  {
+   "text": "like",
+   "type": "word",
+   "start": 1.36,
+   "end": 1.44
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 1.52,
+   "end": 1.6
+  },
+  {
+   "text": "thief?",
+   "type": "word",
+   "start": 1.68,
+   "end": 2.4
+  }
+ ],
+ "duration": 2.32,
+ "snapped": false
+}

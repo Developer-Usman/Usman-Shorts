@@ -1,0 +1,222 @@
+{
+ "words": [
+  {
+   "text": "Three",
+   "type": "word",
+   "start": 0.16,
+   "end": 0.4
+  },
+  {
+   "text": "winters",
+   "type": "word",
+   "start": 0.48,
+   "end": 0.8
+  },
+  {
+   "text": "ago,",
+   "type": "word",
+   "start": 0.88,
+   "end": 1.52
+  },
+  {
+   "text": "that",
+   "type": "word",
+   "start": 1.84,
+   "end": 2
+  },
+  {
+   "text": "wall",
+   "type": "word",
+   "start": 2.08,
+   "end": 2.32
+  },
+  {
+   "text": "came",
+   "type": "word",
+   "start": 2.4,
+   "end": 2.64
+  },
+  {
+   "text": "down",
+   "type": "word",
+   "start": 2.76,
+   "end": 2.88
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 2.92,
+   "end": 2.96
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 3.04,
+   "end": 3.12
+  },
+  {
+   "text": "rain.",
+   "type": "word",
+   "start": 3.28,
+   "end": 3.88
+  },
+  {
+   "text": "Her",
+   "type": "word",
+   "start": 4.32,
+   "end": 4.48
+  },
+  {
+   "text": "husband",
+   "type": "word",
+   "start": 4.56,
+   "end": 4.88
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 4.96,
+   "end": 5.04
+  },
+  {
+   "text": "under",
+   "type": "word",
+   "start": 5.12,
+   "end": 5.36
+  },
+  {
+   "text": "it.",
+   "type": "word",
+   "start": 5.48,
+   "end": 6.04
+  },
+  {
+   "text": "Everyone",
+   "type": "word",
+   "start": 6.48,
+   "end": 6.8
+  },
+  {
+   "text": "blamed",
+   "type": "word",
+   "start": 6.88,
+   "end": 7.12
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 7.2,
+   "end": 7.28
+  },
+  {
+   "text": "storm.",
+   "type": "word",
+   "start": 7.48,
+   "end": 8.12
+  },
+  {
+   "text": "Only",
+   "type": "word",
+   "start": 8.56,
+   "end": 8.8
+  },
+  {
+   "text": "this",
+   "type": "word",
+   "start": 8.88,
+   "end": 9.12
+  },
+  {
+   "text": "man",
+   "type": "word",
+   "start": 9.2,
+   "end": 9.36
+  },
+  {
+   "text": "knew.",
+   "type": "word",
+   "start": 9.44,
+   "end": 9.96
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 10.304,
+   "end": 10.32
+  },
+  {
+   "text": "sticks",
+   "type": "word",
+   "start": 10.4,
+   "end": 10.72
+  },
+  {
+   "text": "go",
+   "type": "word",
+   "start": 10.8,
+   "end": 10.96
+  },
+  {
+   "text": "up.",
+   "type": "word",
+   "start": 11.04,
+   "end": 11.44
+  },
+  {
+   "text": "But",
+   "type": "word",
+   "start": 11.68,
+   "end": 11.76
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 11.84,
+   "end": 11.88
+  },
+  {
+   "text": "widow",
+   "type": "word",
+   "start": 11.92,
+   "end": 12.24
+  },
+  {
+   "text": "steps",
+   "type": "word",
+   "start": 12.32,
+   "end": 12.64
+  },
+  {
+   "text": "between",
+   "type": "word",
+   "start": 12.72,
+   "end": 13.12
+  },
+  {
+   "text": "them,",
+   "type": "word",
+   "start": 13.24,
+   "end": 13.6
+  },
+  {
+   "text": "holding",
+   "type": "word",
+   "start": 13.68,
+   "end": 14
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 14.08,
+   "end": 14.16
+  },
+  {
+   "text": "lamp.",
+   "type": "word",
+   "start": 14.24,
+   "end": 14.8
+  }
+ ],
+ "duration": 14.72,
+ "snapped": false
+}
