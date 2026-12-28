@@ -54,7 +54,7 @@ Name in the second line whatever the next step needs (a login, credits, a tool, 
 | Story ideas, fact check, script | Picks the story, approves the script |
 | Voice, music and sound effects (ElevenLabs) | Listens and says what to change |
 | Shot list and prompts; on `codex` and `gemini` also images and thumbnail, and the clips if the user wants that; on `code` all pictures | Looks at the test; on `google` makes images, clips and thumbnail in Flow |
-| Cuts, captions, mix, render, audit, upload pack, SEO, audio dubs, upload folder; the upload too when asked | Listens to the result; uploads, or drags the folder into Drive and lets Claude do the rest |
+| Cuts, captions, mix, render, audit, upload pack, SEO, audio dubs, upload folder; the upload too when asked | Listens to the result; uploads, or lets Claude do all of it |
 
 - **One platform per video**, the one the user chose in step 0: `google`, `codex`, `gemini` or `code`. A limit, a failed login or a refusal never leads to another one, and it is not offered either: stop, report, continue later on the same one (`platforms.md`, "Never switch").
 - **One style per video**, the one the user chose: `styles/<name>.md`. Its style line goes into every image prompt unchanged. All style files live in the folder `styles/`, one file each, and nothing about a single style is written anywhere else.
@@ -238,7 +238,7 @@ The user attaches the SEO file to Claude in Chrome, types only `YouTube` (or ano
 
 ## Step 10 - Dubs in other languages (only when asked)
 
-When the user says "dub banao", "Spanish audio banao", "languages add karni hain" or similar, follow `references/dubbing.md`. It makes an audio file, subtitles and a translated title and description per language (default: Spanish, German, French, Portuguese, Japanese, Hindi), under the video's own music and effects, with `scripts/dub.py`. Audio and text only, never a dubbed video. Always finish with `dub.py upload`: it writes `dubs/DUBS-<Video name>.md`, the file the user gives to the Claude Chrome extension to add the dubs on YouTube. After the SEO is done, offer it in one line with the credit cost.
+When the user says "dub banao", "Spanish audio banao", "languages add karni hain" or similar, follow `references/dubbing.md`. It makes an audio file, subtitles and a translated title and description per language (default: Spanish, German, French, Portuguese, Japanese, Hindi), under the video's own music and effects, with `scripts/dub.py`. **Urdu** (one audio with several voices, for Urdu and Hindi) has its own way there, with `scripts/dub_voices.py`. Audio and text only, never a dubbed video. Always finish with `dub.py upload`: it writes `dubs/DUBS-<Video name>.md`, the file the user gives to the Claude Chrome extension to add the dubs on YouTube. After the SEO is done, offer it in one line with the credit cost.
 
 ## Step 11 - Upload folder (every video)
 
@@ -252,7 +252,7 @@ It writes `Drive-Upload/` with everything the automatic upload needs and `UPLOAD
 
 ## Step 12 - Upload (only when the user asks)
 
-Follow `references/upload.md`: Drive, the script's run, then in Studio AI use, related video, playlist and audio tracks, and after it is public the pinned comment. Read back every value after saving, and never upload a video twice.
+Follow `references/upload.md`: Claude puts everything into Drive itself, the big video in parts (`split_video.py`), so the user drags nothing; then the script's run, then in Studio AI use, related video, playlist and audio tracks, and after it is public the pinned comment. Read back every value after saving, and never upload a video twice.
 
 ## Files in this skill
 
@@ -304,7 +304,9 @@ Follow `references/upload.md`: Drive, the script's run, then in Studio AI use, r
 | `youtube_data.js` | run in the browser on youtube.com: suggestions, strongest Shorts, tags | 9 |
 | `make_srt.py`, `seo_check.py` | English subtitles; checks the SEO file | 9 |
 | `dub.py` | `lines`, `build <code>`, then `upload` | 10 |
+| `dub_voices.py` | Urdu dub with several voices: `split <code>`, `build <code>` | 10 |
 | `upload_folder.py` | `Drive-Upload/` for the automatic upload, with checks | 11 |
+| `split_video.py`, `JoinParts.gs` | big video into Drive in parts; the second one runs in the user's Apps Script and joins them | 12 |
 | `names.py` | used by the others: the file name from the title | - |
 
 When something new goes wrong or a measured value changes, correct the reference it belongs to, in one place only.

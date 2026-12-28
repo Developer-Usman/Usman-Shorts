@@ -172,7 +172,7 @@ def main():
 
 Do tareeqe hain. Sirf **ek** chunein, warna do videos ban jayengi.
 - **Khud:** neeche ke steps.
-- **Claude se:** Claude Code mein likhein `is video ko upload kro`. Wo ye sab karega; aap sirf folder Drive mein drag karenge, kyunke Claude 10 MB se bari file nahi daal sakta.
+- **Claude se:** Claude Code mein likhein `is video ko upload kro`. Wo ye sab karega, Drive mein folder aur video dalna bhi.
 
 Waqt badalna ho to Drive mein dalne se **pehle** Claude ko naya waqt batayein, ya `metadata.json` ki `publishAt` line badlein. Khali (`""`) ka matlab Private. Guzra hua waqt script qabool nahi karti.
 

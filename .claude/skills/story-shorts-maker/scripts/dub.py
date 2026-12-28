@@ -239,11 +239,12 @@ Sirf wo files chunein jin ke naam mein **Audio** ya **Subtitles** likha hai. Baq
     print(f"OK dubs/DUBS-{name}.md  {len(langs)} languages: {', '.join(x[1] for x in langs)}")
 
 
-if len(sys.argv) == 2 and sys.argv[1] == "lines":
-    make_lines()
-elif len(sys.argv) == 3 and sys.argv[1] == "build":
-    build(sys.argv[2])
-elif len(sys.argv) == 2 and sys.argv[1] == "upload":
-    upload_file()
-else:
-    sys.exit(__doc__)
+if __name__ == "__main__":
+    if len(sys.argv) == 2 and sys.argv[1] == "lines":
+        make_lines()
+    elif len(sys.argv) == 3 and sys.argv[1] == "build":
+        build(sys.argv[2])
+    elif len(sys.argv) == 2 and sys.argv[1] == "upload":
+        upload_file()
+    else:
+        sys.exit(__doc__)

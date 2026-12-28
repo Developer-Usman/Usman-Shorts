@@ -8,7 +8,8 @@ SKILL = os.path.expanduser("~/.claude/skills/story-shorts-maker")
 DST = f"{ROOT}/.claude/skills/story-shorts-maker"
 # The GitHub repo is public. A video stays out until the day after it went public on YouTube; add each new one here with its date.
 PUBLIC_ON = {"Video-5-Lantern-Man": "2026-12-30", "Video-6-Mind-The-Gap": "2026-12-28", "Video-7-Marked-Note": "2026-12-28",
-             "Video-8-Lost-Brother": "2026-12-29", "Video-9-Silent-Bride": "2026-12-29"}
+             "Video-8-Lost-Brother": "2026-12-29", "Video-9-Silent-Bride": "2026-12-29",
+             "Video-11-Rope-Wife": "2026-12-29"}
 SKIP = {"node_modules", ".venv", ".git", "__pycache__"}
 
 

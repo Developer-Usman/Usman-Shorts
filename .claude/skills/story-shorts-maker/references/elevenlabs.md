@@ -17,6 +17,9 @@ On 2026-12-22 every call failed for hours with `Query rejected by admin query se
 
 If two connectors are present, compare the credits from `account_get_usage`: they can belong to different accounts. Use the one with the user's credits. When giving the user a flow link, use only `https://elevenlabs.io/app/flows/<flow_id>`; the returned link carries a login code (`oobCode`) that must not be passed on or saved.
 
+## When the text is blocked by moderation
+ElevenLabs can refuse a harmless line for its words: in Video 11 two openings with "rope" and "wrist" were blocked, a third wording went through. Nothing was wrong with the call, so do not repeat it. Rewrite the sentence so that it says the same without the pair of words that sounds like violence, keep the hook, update `SCRIPT.md`, and tell the user what changed.
+
 ## Voice: the normal way
 
 1. `creative_create_flow`, named after the video. Reuse this flow_id for everything in the video and note it in `SCRIPT.md`.

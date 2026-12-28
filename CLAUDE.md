@@ -11,12 +11,12 @@ This is a Shorts folder for the skill `story-shorts-maker`, which is included in
 
 ## The user's rules
 - Platform `code` (Remotion, drawn by Claude, no AI images), style `ahtyshamafzal-old-paper-cartoon`, unless the user says otherwise.
-- **Every new Short is an English video only**, with English lip sync, plus an Urdu audio track for YouTube's Languages: same length and timing, with music and effects, and Urdu title, description and subtitles. No separate Urdu video. In YouTube's Languages add Urdu **and Hindi**: both get the same audio file and the same Roman Urdu title, description and subtitles. Do the dubbing step without being asked. `Video-1-Kitchen-Lock-English/_work/dub_ur.py` is a worked example.
+- **Every new Short is an English video only**, with English lip sync, plus an Urdu audio track for YouTube's Languages: same length and timing, with music and effects, and Urdu title, description and subtitles. No separate Urdu video. In YouTube's Languages add Urdu **and Hindi**: both get the same audio file and the same Roman Urdu title, description and subtitles. Do the dubbing step without being asked. Made with the skill's `dub_voices.py` (`references/dubbing.md`, first section).
 - Urdu text for viewers is in **Roman Urdu**, never in Urdu script. The voice prompts for ElevenLabs may use Urdu script.
 - In the SEO file for the Chrome extension, the video check compares only the file name; it never plays the video.
 - Upload times, Pakistan time, a random minute inside the window, different for each video: Pakistan/India/Bangladesh 16:30 to 17:30 (command `YouTube`), Tier 1 (America, UK, Canada) 22:00 to 23:30 (command `YouTube Tier 1`). Put both in every SEO file.
 - With every finished video give the thumbnail **and its complete AI image prompt**, in `UPLOAD-PACK.md` and in the chat message, also when the thumbnail is drawn in code. Example: `Video-2-Muthu-Master/UPLOAD-PACK.md`.
-- Every finished video also gets the upload folder `Drive-Upload/` (skill step 11, `upload_folder.py`), without being asked. The user uploads it, or says "is video ko upload kro" and Claude does it (step 12, `references/upload.md`). Never upload without being told to, and never twice.
+- Every finished video also gets the upload folder `Drive-Upload/` (skill step 11, `upload_folder.py`), without being asked. The user uploads it, or says "is video ko upload kro" and Claude does all of it, putting the folder and the video into Drive too: never ask the user to drag files (step 12, `references/upload.md`). Never upload without being told to, and never twice.
 - When a rule, the skill or a preference changes, ask the user at the end whether to update the GitHub repo. Push only after the yes.
 - Main title and description: simple English. The audience is Pakistan, India and Bangladesh first.
 - No captions on the picture. About one picture per phrase (0.8 to 2 s). Night scenes lit by lamps. Channel length is 41 to 80 s.
