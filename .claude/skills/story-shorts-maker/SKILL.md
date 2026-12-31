@@ -1,6 +1,6 @@
 ---
 name: story-shorts-maker
-description: "Make a complete animated true-story YouTube Short, from story idea to upload-ready MP4 with SEO: narrator plus character voices, captions, sound effects. Asks which platform makes the pictures (Google AI Flow, Codex/ChatGPT, Gemini, or Claude's own Remotion/three.js code), then which visual style, then does story, script, ElevenLabs sound, pictures, render, audit, thumbnail, upload pack, SEO, dubs and the YouTube upload. Use it whenever the user wants a new story Short or names a style (\"Zelva\", \"Zelvastudio\", \"Musaad\", \"YouChangeHistory\", \"RicksClips\", \"GeoGlobeTales\", \"AhtyshamAfzal\" or \"Leapy style me video banao\"), says \"create stories\", \"nayi video banao\", \"script likho\", \"shot list banao\", \"Flow prompts banao\", \"clips daal diye\", \"final render karo\", \"audit karo\", \"thumbnail banao\", \"upload pack do\", \"startzelvaseo\", \"SEO karo\", \"upload settings do\", \"dub banao\", \"upload folder banao\", \"is video ko upload kro\", \"naya style add karo\" or \"ab kya karna hai\", reports a blocked Flow prompt, or wants changes to a video already in this pipeline, even if they name only one step."
+description: "Make a complete animated true-story YouTube Short, from story idea to upload-ready MP4 with SEO: narrator plus character voices, captions, sound effects. Asks which platform makes the pictures (Google AI Flow, Codex/ChatGPT, Gemini, or Claude's own Remotion/three.js code), then which visual style, then does story, script, ElevenLabs sound, pictures, render, audit, thumbnail, upload pack, SEO, dubs and the YouTube upload. Use it whenever the user wants a new story Short or names a style (\"AhtyshamAfzal style me video banao\", \"Afzal style\"), says \"create stories\", \"nayi video banao\", \"script likho\", \"shot list banao\", \"Flow prompts banao\", \"clips daal diye\", \"final render karo\", \"audit karo\", \"thumbnail banao\", \"upload pack do\", \"startzelvaseo\", \"SEO karo\", \"upload settings do\", \"dub banao\", \"upload folder banao\", \"is video ko upload kro\", \"naya style add karo\" or \"ab kya karna hai\", reports a blocked Flow prompt, or wants changes to a video already in this pipeline, even if they name only one step."
 ---
 
 # Story Shorts Maker
@@ -26,7 +26,7 @@ Reply in the language the user writes in (Roman Urdu for Roman Urdu). Scripts an
 | "test theek hai, baqi banao" | 4 the rest, then 6, 7, 8 without a stop if Claude animates | the platform's reference, `render.md`, `audit.md`, `thumbnail.md` |
 | "clips daal diye, final render karo" | 6, 7, 8 without a stop | `render.md`, `audit.md`, `thumbnail.md` |
 | "music thora tez", "shot 7 hata do" | 6 Changes | `render.md` |
-| "audit karo", "Zelva jaisi hai ya nahi" | 7 Audit | `audit.md` |
+| "audit karo", "reference jaisi hai ya nahi" | 7 Audit | `audit.md` |
 | "thumbnail banao", "upload pack do" | 8 Upload pack | `thumbnail.md` |
 | "SEO karo", "SEO file bana do", "upload settings do", "startzelvaseo" | 9 SEO | `seo.md` |
 | "dub banao", "Spanish audio banao", "dubs YouTube par lagani hain" | 10 Dubs | `dubbing.md` |
@@ -280,7 +280,7 @@ Follow `references/upload.md`: Claude puts everything into Drive itself, the big
 
 | Folder `styles/` | Holds |
 |---|---|
-| `zelva-indigo-apricot-cartoon.md` | the first style |
+| `ahtyshamafzal-old-paper-cartoon.md` | the only style since 2026-12-31 |
 | `<name>.md` | every further style, one file each; `steps.py styles` lists them |
 | `_TEMPLATE.md` | empty form for a new style |
 | `../kits/<kit>/` | for platform code: full recipe `STYLE.md`, `reference.jpg`, working example `template/` |

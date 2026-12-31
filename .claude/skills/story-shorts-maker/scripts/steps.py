@@ -3,7 +3,7 @@
   python steps.py check google|codex|gemini|code   what this computer still needs for that platform
   python steps.py choose google|codex|gemini|code  run in the video folder: saves the choice in platform.json
   python steps.py styles                      every style in the styles folder, with a check of its file
-  python steps.py style zelva-indigo-apricot-cartoon          run in the video folder: saves the style in platform.json
+  python steps.py style ahtyshamafzal-old-paper-cartoon          run in the video folder: saves the style in platform.json
   python steps.py animate claude              ... who moves the images (codex and gemini only): Claude's animate.py,
   python steps.py animate "Kling" --clips 5,10    or another tool, with the clip lengths it offers in seconds
   python steps.py                             run in the video folder: what is done, what is now, what comes next"""
@@ -69,8 +69,8 @@ def check(name):
         if not ok:
             miss.append("node")
         for p, what in ((".claude/tools/remotion/node_modules/remotion", "Remotion packages (else npm downloads them, about 650 MB)"),
-                        ("map-data/world_21600x10800.jpg", "satellite maps, only for GeoGlobeTales"),
-                        (".claude/tools/rea-venv/bin/python", "map tools (cv2, shapely), only for GeoGlobeTales")):
+                        ("map-data/world_21600x10800.jpg", "satellite maps, only for a map style"),
+                        (".claude/tools/rea-venv/bin/python", "map tools (cv2, shapely), only for a map style")):
             here = any(os.path.exists(os.path.join(d, p)) for d in (".", ".."))
             print(("OK      " if here else "LOOK    not found: ") + what)
     elif name == "gemini":
@@ -95,7 +95,7 @@ def status():
     by_hand = img == "google" or anim not in (None, "claude")
     rows = [("0 Platform", img in NAMES, NAMES.get(img, "older folder with FLOW-PROMPTS.md: run steps.py choose google" if os.path.exists("FLOW-PROMPTS.md")
                                                      else "ask the user: Google AI, Codex/ChatGPT, Gemini or Claude code")),
-            ("0 Style", c.get("style") in styles.names(), c.get("style") or "ask the user (steps.py styles); a video from before styles: zelva-indigo-apricot-cartoon"),
+            ("0 Style", c.get("style") in styles.names(), c.get("style") or "ask the user (steps.py styles); a video from before styles: ahtyshamafzal-old-paper-cartoon"),
             ("2 Script", os.path.exists("SCRIPT.md"), "the user approves it"),
             ("3 Voice", os.path.exists("voiceover.mp3") and os.path.exists("words.json"), "ElevenLabs; the user listens")]
     if img not in ("google", "code"):

@@ -31,7 +31,7 @@ ElevenLabs can refuse a harmless line for its words: in Video 11 two openings wi
    - `clean_words.py` may warn "probably another take" although it is the right one: the last word's end time often runs 0.4 s or more past the sound. If the words came from this part's own session_id and the pauses fit, ignore the warning and do not use `--snap`.
    - **Longer pauses inside a part** (before a reveal or the last line): `split_voice.py 07 2.85 15.55` cuts it at those seconds; list `07a`, `07b`, `07c` in `voice.json` with their own `gap` (0.6-0.8 before a reveal). No new generation is needed.
    - Check that the words of `words.json` together are the script, ignoring punctuation.
-7. Aim for the style's `words_per_minute` over the whole video (130-160 for zelva-indigo-apricot-cartoon). If the narrator is faster, use longer `gap` values first, then `tempo` down to about 0.92.
+7. Aim for the style's `words_per_minute` over the whole video (130-200 for ahtyshamafzal-old-paper-cartoon). If the narrator is faster, use longer `gap` values first, then `tempo` down to about 0.92.
 8. Render once with blank stills in `images/` and send the user the sound as `AUDIO-PREVIEW.mp3`, before any images or clips are made. If they dislike the voice, offer another one; that is a new, paid generation.
 
 ## Only when a node holds several takes

@@ -122,7 +122,7 @@ Make the first 3 shots only (images, then `animate.py 1 2 3`), run `measure.py c
 Image generation refuses or softens injured minors, gore, weapons aimed at people and visible bodies. Show such moments indirectly from the start: the object in front and a distant silhouette, a reaction, shadows, the aftermath. The voice carries the detail. If an image fails twice, rewrite the prompt this way; do not repeat the same prompt.
 
 ## Images from Gemini (platform gemini only)
-Worked on 2026-12-21 for video 1: 20 images in about 15 minutes, in the background, on the user's free Gemini account. In the zelva-indigo-apricot-cartoon style Gemini draws the same look from the same prompts (a little more shading than Codex).
+Worked on 2026-12-21 for video 1: 20 images in about 15 minutes, in the background, on the user's free Gemini account. In the flat cartoon style of that video (since removed) Gemini draws the same look from the same prompts (a little more shading than Codex).
 
 - Use **gemini.google.com in the built-in browser pane**, not the Gemini desktop app: the app needs the whole screen, and the user said no to that. The user signs in to Google in the pane once themselves.
 - Start `<py> <skill>/scripts/gemini_image.py receive` in the video folder in the background. Stop it when done.
@@ -141,7 +141,7 @@ Worked on 2026-12-21 for video 1: 20 images in about 15 minutes, in the backgrou
 - If Gemini says the daily limit is reached, stop and tell the user (`platforms.md`, "Never switch").
 
 ## derive_image.py: only when the user asks for it
-Its colours and shapes fit the zelva-indigo-apricot-cartoon style; for another style pass `--color` and `--rim`, or do without.
+Its colours and shapes were made for a removed indigo and apricot style; pass `--color` and `--rim`, or do without.
 
 Makes simple pictures by code: `silhouette` and `paper` from an existing figure, `prop` (banknote, shutter, placard, name board, pen, scroll, cap, a sari woman) and `backdrop` (field, hall, election ground, counter, hut at dusk). Never use it by yourself to get round a limit. When the user asks to finish without new images:
 

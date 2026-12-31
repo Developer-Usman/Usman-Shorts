@@ -6,7 +6,7 @@ Claude draws the whole video in Remotion and three.js: no AI images, no image cr
 |---|---|
 | `<skill>/kits/<kit>/` | `STYLE.md` the full recipe, `reference.jpg`, `template/` a finished working example. Never edit a kit for one video |
 | `<Shorts folder>/.claude/tools/remotion/` | installed Remotion 4.0.551 and three.js packages; `new` clones them |
-| `<Shorts folder>/map-data/` | public-domain satellite pictures, borders and rivers, for GeoGlobeTales |
+| `<Shorts folder>/map-data/` | public-domain satellite pictures, borders and rivers, only for a map style |
 | `<Shorts folder>/.claude/tools/rea-venv/` | Python with cv2 and shapely for maps, and the `rea-video` tool |
 | skills `threejs`, `remotion-best-practices` | read them when writing code; `remotion-markup/3d.md` for 3D |
 
@@ -28,7 +28,7 @@ Steps 0-3 are the usual ones. Then, from the video folder:
    - Times come from `src/shots.json` (`frames`, and `from` and `frames` of each shot): `import shots from "./shots.json"`, and `durationInFrames={shots.frames}`. The composition stays `Short`, 1080x1920, 24 fps.
    - Take all `<Audio>` lines out of `Composition.tsx`. Leave the voice (`vo.wav`) in if the user wants to watch it in Remotion Studio; the render ignores it.
    - All movement comes from `useCurrentFrame()`, never `useFrame()`.
-   - Numbers spoken as words are shown as digits by editing `src/captions.json` after the last `sync`, or through the kit's own list (`SHOW` in GeoGlobeTales).
+   - Numbers spoken as words are shown as digits by editing `src/captions.json` after the last `sync`.
 4. Shots 1-3 first. `code_video.py sheet <frames>` with one or two frames of each shot, look at `_work/sheet.jpg`, and fix cropped people, hidden props, closed eyes, unreadable captions. Repeat until right.
 5. `code_video.py render --first 3`, audit `TEST.mp4`, show the user, stop.
 6. After the yes: the other shots, step 5 (music, effects; the kit's own effects are already in `sfx/`), sheets again, `code_video.py render` in the background, audit.
@@ -40,7 +40,7 @@ At the test, the later shots may still show the example: only the first shots ar
 ## If a render stops
 "Waiting for root component to load", with old projects too: on this Mac Chrome's separate graphics process got no display timer. `code_video.py` starts Chrome with `--in-process-gpu` through `_work/browser.sh` and so avoids it. Give the same `--browser-executable` to any `npx remotion` command run by hand.
 
-## Maps (GeoGlobeTales)
+## Maps (only for a kit with `prep.py`; none now)
 1. Change the settings at the top of `remotion/prep.py`: areas, countries, borders, river. `new` has already set the path to `map-data/`.
 2. From `remotion/`: `../../.claude/tools/rea-venv/bin/python prep.py`.
 3. Close shots outside southern Africa need another NASA picture (about 40 MB): ask the user first, with file, source and size, as `STYLE.md` says, and save it in `map-data/`.

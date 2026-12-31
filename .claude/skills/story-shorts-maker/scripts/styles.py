@@ -3,7 +3,7 @@ Used by steps.py, render.py, audit.py and measure.py. The format is styles/_TEMP
 import glob, json, os, re
 
 FOLDER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "styles")
-DEFAULT = "zelva-indigo-apricot-cartoon"                       # videos made before styles existed
+DEFAULT = "ahtyshamafzal-old-paper-cartoon"                       # videos made before styles existed
 HEADINGS = ["Where it comes from", "Style line", "Motion line", "Camera", "Drawing", "Colour", "Story tone",
             "Voice and music", "Captions", "Thumbnail", "What stays ours"]
 TARGETS = {"movement": [70, 999], "nearly_still": [0, 25], "cuts": [0, 20], "colour": [.40, .62], "brightness": [.50, .72],

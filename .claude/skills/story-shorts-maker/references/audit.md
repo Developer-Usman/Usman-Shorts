@@ -3,7 +3,7 @@
 Run this after **every** render, test or final, before sending the video. The user asked for it: a video that does not match the reference gets fixed, not delivered with excuses.
 
 ## 1. Numbers
-`audit.py` (finished video) or `audit.py TEST.mp4`. Every line says PASS or FIX with the remedy, then each shot is listed; WEAK means it stands still. Bass hits are counted below 80 Hz; in the zelva-indigo-apricot-cartoon style our first video, which felt thin, scores about 15 and the reference should be a little higher.
+`audit.py` (finished video) or `audit.py TEST.mp4`. Every line says PASS or FIX with the remedy, then each shot is listed; WEAK means it stands still. Bass hits are counted below 80 Hz; in a style since removed, our first video, which felt thin, scores about 15 and the reference should be a little higher.
 
 ## 2. Eyes
 Read the video's style file, then every `_audit/sheetN.png`. The style file wins where a row below says something else. Numbers passed on video 3 while these were still visible, so look for each one:

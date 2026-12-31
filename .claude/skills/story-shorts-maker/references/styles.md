@@ -1,9 +1,9 @@
 # Styles: choosing one, adding one
 
-Each visual style is **one file** in `styles/`, for example `styles/zelva-indigo-apricot-cartoon.md`. Everything that differs between styles is in that file: style line, motion line, camera, drawing, colour, story tone, narrator, music, captions, thumbnail look, and the numbers the audit checks. A style with a `kit` in its settings can also be made on platform `code`, with the full recipe in `kits/<kit>/`. All other references hold for every style. A file starting with `_` is not a style.
+Each visual style is **one file** in `styles/`, for example `styles/ahtyshamafzal-old-paper-cartoon.md`. Everything that differs between styles is in that file: style line, motion line, camera, drawing, colour, story tone, narrator, music, captions, thumbnail look, and the numbers the audit checks. A style with a `kit` in its settings can also be made on platform `code`, with the full recipe in `kits/<kit>/`. All other references hold for every style. A file starting with `_` is not a style.
 
 ## Names
-Every style has one proper name that identifies it, 2-4 words: its **signature** (colours, light or texture) plus its **medium**, such as `Zelva Indigo Apricot Cartoon`. Not `Style 2`, `New style` or `Cartoon`, and no channel's or artist's name unless the user asks for it, as with Zelva (2026-12-22) and the seven styles the user brought under their channel names (2026-12-25). Such a name is a label for us only: never put it in an image, video or thumbnail prompt, a title, description, tag or any other public text. It must differ clearly from the names that exist. The same name is used everywhere: the question, the first heading, `name` in the settings, and the file (`zelva-indigo-apricot-cartoon.md`). Say the full name whenever a style is mentioned to the user. `steps.py styles` checks this.
+Every style has one proper name that identifies it, 2-4 words: its **signature** (colours, light or texture) plus its **medium**, such as `AhtyshamAfzal Old Paper Cartoon`. Not `Style 2`, `New style` or `Cartoon`, and no channel's or artist's name unless the user asks for it, as with AhtyshamAfzal (2026-12-25). Such a name is a label for us only: never put it in an image, video or thumbnail prompt, a title, description, tag or any other public text. It must differ clearly from the names that exist. The same name is used everywhere: the question, the first heading, `name` in the settings, and the file (`ahtyshamafzal-old-paper-cartoon.md`). Say the full name whenever a style is mentioned to the user. `steps.py styles` checks this.
 
 ## The question
 Ask it right after the platform answer, before the setup check and before stories (the user's rule, 2026-12-22):
@@ -12,24 +12,17 @@ Ask it right after the platform answer, before the setup check and before storie
 2. Ask in the user's language, also when there is only one style:
 
 > Kaunsa style use karna hai?
-> 1. **Zelva Indigo Apricot Cartoon**: flat 2D caricature, mote kaale outlines, neela saaya aur narangi roshni.
-> 2. **Zelvastudio Cel Ink Cartoon**: sachi tense kahani, do-rang cel cartoon, neela-violet saaya, 3D camera.
-> 3. **Musaad Golden Clay Cartoon**: chalaki aur mazaq, naram 3D cartoon, purana shehar, sunehri roshni.
-> 4. **YouChangeHistory Bright Outline Cartoon**: roz ki cheez ajeeb kyun bani hai, stick-figure log, laal arrow.
-> 5. **RicksClips Sunlit Paper Cartoon**: hairat-angez kahani ka chhupa raaz, dhoop wali 3D duniya, safed log.
-> 6. **GeoGlobeTales Satellite Map Cartoon**: naqshe ka ajeeb sawal, asli satellite naqsha (sirf platform 4, Claude code).
-> 7. **Leapy Dark Firelit Cartoon**: khatre mein pagalpan lagne wala faisla, andheri cinematic duniya.
-> 8. **AhtyshamAfzal Old Paper Cartoon**: sabaq wali ghar ya gaon ki kahani, purane kaghaz ki garm roshni, tez close-ups.
-> 9. **Naya style add karna**: aap reference ya tafseel dein, main us ki file bana dunga.
+> 1. **AhtyshamAfzal Old Paper Cartoon**: sabaq wali ghar ya gaon ki kahani, purane kaghaz ki garm roshni, tez close-ups.
+> 2. **Naya style add karna**: aap reference ya tafseel dein, main us ki file bana dunga.
 
 3. The question tool holds 4 options, so with more than 3 styles use a numbered list in the message, never the tool with a shortened list. The list above is only an example of the form: `steps.py styles` decides what is in it.
    - Behind each style say what does not fit the chosen platform: "sirf Claude code" or "Claude code par nahi" (from `platforms:`), and "AI images ke sath naya" where the status says so.
    - If the user picks one that cannot be made on the chosen platform, `steps.py style` refuses. Say so and ask: change the platform, or another style? Never change either yourself.
    - Name the kind of story each style suits: stories in step 1 follow "Story tone" of the chosen style.
-4. If the user already named a style ("Leapy style me video banao"), do not ask; repeat it in one line.
-5. Note it beside the platform at the top of `STORIES.md` (`Platform: codex · Style: zelva-indigo-apricot-cartoon`). In the video folder: `steps.py style zelva-indigo-apricot-cartoon`, which saves it in `platform.json`.
+4. If the user already named a style ("Afzal style me video banao"), do not ask; repeat it in one line.
+5. Note it beside the platform at the top of `STORIES.md` (`Platform: codex · Style: ahtyshamafzal-old-paper-cartoon`). In the video folder: `steps.py style ahtyshamafzal-old-paper-cartoon`, which saves it in `platform.json`.
 
-One style per video. Work on a video that has a style does not ask again. Videos made before styles existed are `zelva-indigo-apricot-cartoon`. If the user wants another style after images were made, say that they have to be made again.
+One style per video. Work on a video that has a style does not ask again. Videos made before styles existed are `ahtyshamafzal-old-paper-cartoon`. If the user wants another style after images were made, say that they have to be made again.
 
 ## Using it
 Read the whole style file before step 2, and look again at the section a step needs. `<STYLE LINE>`, `<MOTION LINE>`, `<THUMBNAIL LOOK>` and `<LETTERING>` in other references mean the text from the chosen file, copied unchanged. `render.py` takes the captions from it, `audit.py` and `measure.py` the targets; `captions` in `project.json` still wins for one video.
@@ -45,4 +38,4 @@ Read the whole style file before step 2, and look again at the section a step ne
 
 Save the file in this skill's `styles/`. If the user keeps another copy of the skill, such as a master folder or a `.skill` file, say that the new file has to go there too, and offer to copy it.
 
-**Changing a style**: edit its file only. **Removing one**: only when the user asks; delete its file.
+**Changing a style**: edit its file only. **Removing one**: only when the user asks; delete its file and its kit, and clear its name from the references and `DEFAULT` in `scripts/styles.py`. On 2026-12-31 the user removed every style except AhtyshamAfzal Old Paper Cartoon: do not offer or recreate the others.

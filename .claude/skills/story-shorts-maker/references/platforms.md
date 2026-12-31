@@ -39,7 +39,7 @@ Ask it before anything else when the user starts a new story or video. Use the q
 - If the user's message already names the platform, do not ask again: show that platform's step list and go on to the style question.
 - One choice per video. For the next new video, ask again.
 - Do not ask for work on a video that has `platform.json`, nor for audit, changes to sound or captions, SEO or dubs. An older folder without that file: `FLOW-PROMPTS.md` means `google`; with `images.json`, ask whether the rest should come from Codex or Gemini.
-- Until the video folder exists, write the choice at the top of `STORIES.md` (`Platform: codex · Style: zelva-indigo-apricot-cartoon`). In the new video folder run `steps.py choose google|codex|gemini|code`, which saves `platform.json`. The scripts read it.
+- Until the video folder exists, write the choice at the top of `STORIES.md` (`Platform: codex · Style: ahtyshamafzal-old-paper-cartoon`). In the new video folder run `steps.py choose google|codex|gemini|code`, which saves `platform.json`. The scripts read it.
 
 | | 1 `google` | 2 `codex` | 3 `gemini` | 4 `code` |
 |---|---|---|---|---|
@@ -91,7 +91,7 @@ Ask the user to open Flow in their own browser with the account that has the Goo
 Open `https://gemini.google.com/app` in the built-in browser pane. If it shows a sign-in button, ask the user to sign in there once and to say when it is done. Use the website, not the Gemini desktop app, which would take over the screen. How to make images: `animation.md`, "Images from Gemini".
 
 ### 4 Claude code
-`steps.py check code` looks for Node.js 20 or newer, the Remotion packages and, for GeoGlobeTales, the maps and map tools. Everything was set up in the Shorts folder on 2026-12-25 (`.claude/tools/`, `.claude/skills/`, `map-data/`). On another computer: Node.js from nodejs.org after the user's yes; the packages are then downloaded by `code_video.py new`; `map-data/` has to be copied over.
+`steps.py check code` looks for Node.js 20 or newer, the Remotion packages and, for a map style, the maps and map tools. Everything was set up in the Shorts folder on 2026-12-25 (`.claude/tools/`, `.claude/skills/`, `map-data/`). On another computer: Node.js from nodejs.org after the user's yes; the packages are then downloaded by `code_video.py new`; `map-data/` has to be copied over.
 
 ## The second question: who animates (only `codex` and `gemini`)
 Ask at the start of step 4, **before the first image is drawn**, because the answer decides which images are needed:
