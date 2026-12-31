@@ -59,7 +59,7 @@ Studio is cut off in a narrow pane: set the viewport to 1400x1100 first and back
 Set a background timer for 4 minutes after the public time, and tell the user that the computer must be on and the app open until then.
 
 1. Content list: **Public**. Tell the user with the link `https://youtube.com/shorts/<id>`.
-2. Comments: post the pinned comment from `UPLOAD-GUIDE.md` word for word, then its menu > **Pin** > Pin.
+2. Comments: post the pinned comment from `UPLOAD-GUIDE.md` word for word, then its menu > **Pin** > Pin. Check the pin on the public page `https://www.youtube.com/watch?v=<id>` ("Pinned by"), not in Studio: after a reload Studio's list hides your own comment behind the filter "Unresponded" and shows no pin label, even when it is pinned. Never post the comment again because of that.
 3. Languages: every audio "Published". Ask the user to listen once on the phone.
 
 ### Changing a time in Studio

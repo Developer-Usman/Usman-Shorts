@@ -4,6 +4,7 @@
                            dubs/ur/<Video name> - Urdu Audio.mp3 and - Urdu Subtitles.srt
 Needs in dubs/ur/_work/:
   lines.tsv        start <tab> latest end <tab> voice part <tab> phrase        (| in the phrase = next subtitle, # = comment)
+  gain.json        optional, dB per voice part, when one voice measures louder than the others: {"2": -2.5}
   0.mp3 1.mp3 ...  one file per voice part, one take, phrases in the order of lines.tsv; 0 is the narrator
 One voice with word times: use dub.py instead."""
 import json, os, re, subprocess, sys
@@ -88,6 +89,7 @@ def build(code, work, rows):
     for p in cuts:
         if len(cuts[p]) != sum(r[2] == p for r in rows) + 1:
             sys.exit("lines.tsv has changed since the split: run split again")
+    gain = json.load(open(work + "gain.json")) if os.path.exists(work + "gain.json") else {}
     au = {}
     for p in cuts:                                                    # all voices equally loud
         x = load(f"{work}{p}.mp3").mean(1)
@@ -110,6 +112,7 @@ def build(code, work, rows):
         on = np.flatnonzero(level(y, k) > 10 ** (-46 / 20))
         y = y[max(0, on[0] * k - int(.02 * SR)):(on[-1] + 1) * k + int(.05 * SR)]
         y = y * 10 ** (min(8, max(0, -22 - db(y))) / 20)              # lift the softest lines
+        y = y * 10 ** (gain.get(str(p), 0) / 20)
         if len(y) / SR / (t1 - t0) > 1.08:                            # too long: shorten its pauses before speeding it up
             keep, run = [], 0
             for w, q in enumerate(level(y, k) < 10 ** (-42 / 20)):

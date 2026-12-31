@@ -7,9 +7,9 @@ The video stays English. One Urdu audio with **several voices** is used for both
 
 1. `dub.py lines` for the English phrases and their times. Write `dubs/ur/_work/lines.tsv`: `start<TAB>latest end<TAB>voice part<TAB>Roman Urdu phrase`. Part 0 is the narrator, 1, 2 ... one character each. `|` starts the next subtitle. Say it as an Urdu storyteller would, short enough for its time.
 2. Voices: the Urdu ones in the style file; search `creative_list_voices` for a missing age or gender. `eleven_v4`, generations_count 1, one node for each part on the video's flow. The narrator reads all of part 0 in one take. Save as `dubs/ur/_work/0.mp3`, `1.mp3` ...
-3. `dub_voices.py split ur` finds the phrases in each part from its pauses, because the narrator's take came without word times. On a CHECK line look at the seconds: a neighbour phrase may have taken a pause that is not its own.
+3. `dub_voices.py split ur` finds the phrases in each part from its pauses, because the narrator's take came without word times. On a CHECK line look at the seconds: a neighbour phrase may have taken a pause that is not its own. Several CHECK lines in a row mean the phrases between them have shifted too (Video 12: 11 phrases), so do not trust the ones without a CHECK: run `creative_transcribe_audio` with `connect_from` = the speech node (0 credits, gives word times) and put the right borders into `cuts.json`.
 4. `dub_voices.py build ur` places them, adds the video's music and effects, and writes audio (-14 LUFS) and subtitles. CHECK overlap or CHECK fast: give the phrase more time in `lines.tsv` (start it in the pause before, or a later end) and build again; that is free. Only then shorten the text and generate again.
-5. Measure the loudness (about -14 LUFS) and the length (as the video). Write `dubs/ur/<Video name> - Urdu Title and Description.md` as in step 7 below. Note voices and credits in `SCRIPT.md`.
+5. Measure the loudness (about -14 LUFS) and the length (as the video). Measure each speaker too: a deep voice came out 3 LUFS too loud; correct it with `gain.json` and build again. Write `dubs/ur/<Video name> - Urdu Title and Description.md` as in step 7 below. Note voices and credits in `SCRIPT.md`.
 6. Send the audio and ask the user to listen to all of it: a word cut at a phrase border can only be heard.
 
 ## Languages
