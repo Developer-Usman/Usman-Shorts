@@ -54,7 +54,7 @@ Score 0-2 each. Keep a story at 12 or more out of 16, with nothing at 0 in the f
 
 **Dark real people.** If the main person did serious harm outside the story, say so to the user with the source, leave it out of the video, draw the person cold rather than charming, and use no admiring words in title, description or comment (video 2, Mr Brown).
 
-Throw out: anything from Zelva, Ricks Clips or a similar channel; stories already in the Shorts folder; unverifiable internet legends; recent private victims; ongoing court cases; stories whose only point is a death; religious or political provocation. If a story has been retold a lot, keep it only with a detail or angle others miss, and say so.
+Throw out: the plot, script or title of another channel's video (a true event seen there may be told from our own sources, `trends.md` section 4); stories already in the Shorts folder; unverifiable internet legends; recent private victims; ongoing court cases; stories whose only point is a death; religious or political provocation. If a story has been retold a lot, keep it only with a detail or angle others miss, and say so.
 
 ## The crowd check
 
@@ -82,7 +82,7 @@ Where open stories hide: local newspaper archives and obituaries, bravery medal 
 | 30-60 s | Three rising steps. Use a count: "Two down, four to go", "Day six." |
 | 60-80 s | Lowest point, then the act. Second spoken line. |
 | 80-95 s | Payoff, short sentences. |
-| last 5 s | The **twist fact**. Stop there. No moral, no "subscribe". |
+| last 5 s | The **twist fact**. Stop there. No moral, no "subscribe". In a moral story: one line that carries the lesson (`moral-stories.md`), never "the moral is". |
 
 Every sentence either raises a question or answers one, and a new question opens before the last one closes. Test the links between beats: they should read "but" or "so", never "and then".
 
@@ -118,14 +118,16 @@ When a fresh check shows something that contradicts this file, correct it here.
 
 Save to `STORIES.md` in the Shorts folder (append; it is also the list of used ideas), and show the same in chat:
 
-Open with **Taaza data (date)** from `references/trends.md`. Then for each of 5 stories, in the user's language:
+Open with **Taaza data (date)** in the format of `references/trends.md`, section 5. Then for each of 5 stories, in the user's language:
 ```
 ### 1. <English title + emoji>   Score 14/16 · <engine>
 **Kahani:** the whole story in 5-7 lively sentences, ending included
 **Pehla jumla (English):** "..."
 **Aakhri jumla (English):** "..."
 **Kyun chalegi:** one line
-**Abhi kya chal raha hai:** the recent hit whose pattern this follows, with views and age (or: none, a classic)
+**Sabaq:** only for a moral story: the lesson in one plain sentence
+**Topic / event:** the hot topic or event from the research that it comes from; for an event also the last useful day
+**Abhi kya chal raha hai:** the recent hit whose pattern this follows, with views, age and outlier score or subscribers
 **Bheer:** open or busy, with the numbers
 **Sach:** what two opened sources confirm, what is disputed, with links
 ```

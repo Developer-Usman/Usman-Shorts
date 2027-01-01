@@ -10,6 +10,7 @@ DST = f"{ROOT}/.claude/skills/story-shorts-maker"
 PUBLIC_ON = {"Video-5-Lantern-Man": "2026-12-30", "Video-6-Mind-The-Gap": "2026-12-28", "Video-7-Marked-Note": "2026-12-28",
              "Video-8-Lost-Brother": "2026-12-29", "Video-9-Silent-Bride": "2026-12-29",
              "Video-11-Rope-Wife": "2026-12-29"}
+CHANNEL = next(iter(re.findall(r"/channel/([\w-]+)/", open(f"{SKILL}/references/trends.md", encoding="utf-8").read())), "") if os.path.isdir(SKILL) else ""
 SKIP = {"node_modules", ".venv", ".git", "__pycache__"}
 
 
@@ -65,6 +66,7 @@ def main():
     for v in ("Video-1-Kitchen-Lock-English", "Video-2-Muthu-Master"):
         edit(f"{ROOT}/{v}/_work/dub_ur.py", "SK=os.path.expanduser('~/.claude/skills/story-shorts-maker/scripts')",
              "SK=os.path.abspath('../.claude/skills/story-shorts-maker/scripts')")
+    edit(f"{DST}/references/trends.md", "https://studio.youtube.com/channel/" + CHANNEL + "/analytics/hub_research", "https://studio.youtube.com > Insights > Research")      # the channel link stays private
     # --- small skill for claude.ai / the phone: this style only ---
     zp = f"{ROOT}/story-shorts-maker-AHTYSHAM.zip"
     with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:

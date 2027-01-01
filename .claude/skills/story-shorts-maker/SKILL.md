@@ -1,23 +1,25 @@
 ---
 name: story-shorts-maker
-description: "Make a complete animated true-story YouTube Short, from story idea to upload-ready MP4 with SEO: narrator plus character voices, captions, sound effects. Asks which platform makes the pictures (Google AI Flow, Codex/ChatGPT, Gemini, or Claude's own Remotion/three.js code), then which visual style, then does story, script, ElevenLabs sound, pictures, render, audit, thumbnail, upload pack, SEO, dubs and the YouTube upload. Use it whenever the user wants a new story Short or names a style (\"AhtyshamAfzal style me video banao\", \"Afzal style\"), says \"create stories\", \"nayi video banao\", \"script likho\", \"shot list banao\", \"Flow prompts banao\", \"clips daal diye\", \"final render karo\", \"audit karo\", \"thumbnail banao\", \"upload pack do\", \"startzelvaseo\", \"SEO karo\", \"upload settings do\", \"dub banao\", \"upload folder banao\", \"is video ko upload kro\", \"naya style add karo\" or \"ab kya karna hai\", reports a blocked Flow prompt, or wants changes to a video already in this pipeline, even if they name only one step."
+description: "Make an animated true-story YouTube Short, from story idea to upload-ready MP4 with SEO: narrator plus character voices, captions, sound effects. Asks which platform makes the pictures (Google AI Flow, Codex/ChatGPT, Gemini, or Claude's own Remotion/three.js code), then which visual style, then does story, script, ElevenLabs sound, pictures, render, audit, thumbnail, upload pack, SEO, dubs and the YouTube upload. Use it whenever the user wants a new story Short or names a style (\"AhtyshamAfzal style me video banao\", \"Afzal style\"), says \"create stories\", \"viral topics\", \"nayi video banao\", \"script likho\", \"shot list banao\", \"Flow prompts banao\", \"clips daal diye\", \"final render karo\", \"audit karo\", \"thumbnail banao\", \"upload pack do\", \"startzelvaseo\", \"SEO karo\", \"upload settings do\", \"dub banao\", \"upload folder banao\", \"is video ko upload kro\", \"naya style add karo\" or \"ab kya karna hai\", reports a blocked Flow prompt, or wants changes to a video already in this pipeline, even if they name only one step."
 ---
 
 # Story Shorts Maker
 
-Produces a 60-105 second vertical Short (1080x1920, 24 fps): a true story told by a narrator over 14-20 animated shots joined into long flowing camera moves. Most rules here exist because something went wrong once.
+Produces a 60-105 second vertical Short (1080x1920, 24 fps): a true, original or moral story told by a narrator over 14-20 animated shots joined into long flowing camera moves. Most rules here exist because something went wrong once.
 
 Reply in the language the user writes in (Roman Urdu for Roman Urdu). Scripts and image/video prompts stay in English unless asked otherwise.
 
 ## Start here
 
-1. **New story or video?** Do step 0 first: ask for the platform, showing all steps that follow, then ask for the style, then check the setup. Nothing else before both answers, not even the trend search.
+1. **New story or video?** Do step 0 first: ask for the platform, showing all steps that follow, then ask for the style, then check the setup. Nothing else before both answers, not even the trend search (unless the user asked only for research).
 2. **Existing video?** Run `steps.py` in its folder: it shows what is done, what is now and what comes next. Continue there, on the platform and in the style of `platform.json`.
 3. Read the reference before doing a step; it holds the measured values and the mistakes to avoid.
 
 | The user says | Step | Read first |
 |---|---|---|
-| first message about a new video, "create stories", "10 kahaniyan do" | 0 Platform and style, 1 Stories | `platforms.md`, `styles.md`, `trends.md`, then `stories.md` |
+| first message about a new video, "create stories", "10 kahaniyan do" | 0 Platform and style, 1 Stories | `platforms.md`, `styles.md`, `trends.md`, `moral-stories.md`, then `stories.md` |
+| "viral topics dekho", "trending research karo", "latest event par story do" | 1 Stories; only the research if no stories are wanted (then step 0 is not needed) | `trends.md` |
+| "moral stories do", "sabaq wali kahani" | 0, then 1 Stories, all of them moral | `trends.md`, `moral-stories.md`, `stories.md` |
 | "story 2 banao", "script likho" | 2 Script and facts (0 first if no platform or style is chosen) | `stories.md`, the style file |
 | "script theek hai, aage barho" | 3 Voice | `elevenlabs.md` |
 | "awaz theek hai" | 4 Pictures: animation question, shot list, test of 3 shots; 5 Sound | the platform's reference, below |
@@ -120,11 +122,11 @@ After the answer, show the chosen platform's steps once more as a numbered list.
 
 When the user types **create stories** (or asks for ideas in any words), ask only the platform and style questions of step 0, then create them without further questions. A number ("create 10 stories") or a theme ("create stories survival") changes the count or narrows the engine; the default is 5 mixed.
 
-1. **Collect today's data first**, every time, following `references/trends.md`: run `scripts/trend_check.js` in the browser, then the other platforms and the web. The user wants stories of the kind people are watching and liking right now, so do not think of stories before this is done.
+1. **Research first**, every time, following `references/trends.md`: YouTube Studio Research, our own channel, the Shorts feed, `scripts/trend_check.js`, Google Trends and the web. Out of it come 5-8 hot topics and the latest or coming events. The user wants stories on what people are watching right now, so do not think of stories before this is done.
 2. Read `references/stories.md`: the six engines, the pick test and the output format. Note what is used already: the project folders and `STORIES.md` in the Shorts folder.
-3. Think of 15-20 candidates, most of them on the engines and patterns that are winning in the fresh data, score them, then run the crowd check from `stories.md` and drop the burnt ones. The first ideas that come to mind are the ones every AI channel posted this week, so go past them.
+3. Think of 15-20 candidates, each from a hot topic or an event of step 1: originals on that topic, true stories found in the research, and moral stories (`references/moral-stories.md`). The shares for the final list are in `trends.md`, section 4. Score them, then run the crowd check from `stories.md` and drop the burnt ones. The first ideas that come to mind are the ones every AI channel posted this week, so go past them.
 4. Open at least two sources for each survivor and check the hook, the key numbers and above all the twist. Drop the story if the twist does not hold.
-5. Write the fresh-data summary, the stories and the full script of the best one, save them, show them, and ask which number to make.
+5. Write the research summary (sources, topics, events), the stories and the full script of the best one, save them, show them, and ask which number to make.
 
 ## Step 2 - Script, then facts
 
@@ -133,7 +135,7 @@ Follow the beat plan in `references/stories.md`. Write 150-240 words, for 62-100
 - The first sentence is the most shocking moment, already happening: "A seventeen-year-old girl is falling through the sky." No introduction.
 - Present tense, short sentences, each one drawable. Think in camera journeys: one or two sentences that share a place become one shot.
 - A new turn every 2-3 sentences, then an emotional reversal near the end.
-- Last line: a fact that changes how the opening looks. The question for viewers goes in the pinned comment.
+- Last line: a fact that changes how the opening looks; in a moral story, one line that carries the lesson without preaching (`moral-stories.md`). The question for viewers goes in the pinned comment.
 
 **Fact-check before the voiceover.** Once the voice is recorded, fixing a wrong detail costs a new take, new timings and new cuts. Last time the check came after the render, and "swollen shut" turned out to be unsupported. Open at least two sources, check each number, date, name and injury, and correct the script. In `SCRIPT.md`, list what each source confirmed, where sources disagree, and what stayed unverified.
 
@@ -259,8 +261,9 @@ Follow `references/upload.md`: Claude puts everything into Drive itself, the big
 | Reference | Holds |
 |---|---|
 | `platforms.md` | the platform question, setup and logins, the no-switching rule, who animates |
-| `trends.md` | how to collect today's data before every story list |
+| `trends.md` | the research before every story list: sources with links, hot topics, latest events, from topic to story |
 | `stories.md` | engines, pick test, crowd check, beat plan, output format |
+| `moral-stories.md` | moral stories: what works now, shapes, how to build the lesson, limits |
 | `styles.md` | the style question, using a style, adding a new one |
 | `elevenlabs.md` | voices, word times, music, effects |
 | `flow-prompts.md` | google: format of `FLOW-PROMPTS.md`, prompt rules, blocked shots |
@@ -289,7 +292,7 @@ Follow `references/upload.md`: Claude puts everything into Drive itself, the big
 |---|---|---|
 | `steps.py` | checks setup, lists styles, saves platform and style, shows done / now / next | all |
 | `styles.py` | used by the others: reads and checks the style files | - |
-| `trend_check.js`, `crowd_check.js` | run in the browser on youtube.com: what is hot, what is overused | 1 |
+| `trend_check.js`, `shorts_feed.js`, `crowd_check.js` | run in the browser on youtube.com: what is hot, what the Shorts feed serves, what is overused | 1 |
 | `clean_words.py`, `split_voice.py`, `join_voice.py` | word times; cut a part at its pauses; one voice track from the parts | 3 |
 | `plan_cuts.py` | cut times, makes `project.json` | 4 |
 | `codex_image.py` | platform codex: draws one image or a whole `images.json`; removes the background of figures | 4, 8 |

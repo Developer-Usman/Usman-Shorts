@@ -71,7 +71,7 @@ Outline `#2b1a12`; skin `#b57d57` `#a87149` `#94603c`; walls and ground `#c0895a
 
 ## Story tone
 - A family, trust or honesty story with a lesson. It opens on the wrong deed, turns on one object shown close, and shows that object again at the end. The channel's own last sentence speaks to the viewer's life, as a gentle thought.
-- Here videos are true stories unless the user wants a parable; never call a parable true, and say "author unknown" when it is.
+- Here videos are true stories, originals or moral stories (`references/moral-stories.md`), as the user picks; never call a parable true, and say "author unknown" when it is.
 - Never show the face or body of a prophet or the faces of companions, and never invent a hadith or a quotation. No blood; stop violence before it happens.
 
 ## Voice and music

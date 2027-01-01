@@ -10,7 +10,7 @@ Checked 2026-12-20. **Official** = read on the platform's help page. **Reported*
 | Title | max 100 characters | aim under 50 |
 | Description | max 5,000 characters, no `<` or `>` | |
 | Thumbnail | the user adds it | some accounts do not have the upload for Shorts yet (reported); then pick the best frame |
-| Playlist | one series playlist, e.g. `True Stories, Animated` | |
+| Playlist | one series playlist, e.g. `True Stories, Animated`; an invented or moral story goes in a playlist whose name does not say "true" | |
 | Audience | No, it's not made for kids | stories for a general audience; "made for kids" turns comments off |
 | Age restriction | No | Yes only for strong content |
 | Related video | newest own public video; none for the first | link in the Shorts player |
