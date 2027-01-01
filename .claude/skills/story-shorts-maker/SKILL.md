@@ -122,7 +122,7 @@ After the answer, show the chosen platform's steps once more as a numbered list.
 
 When the user types **create stories** (or asks for ideas in any words), ask only the platform and style questions of step 0, then create them without further questions. A number ("create 10 stories") or a theme ("create stories survival") changes the count or narrows the engine; the default is 5 mixed.
 
-1. **Research first**, every time, following `references/trends.md`: YouTube Studio Research, our own channel, the Shorts feed, `scripts/trend_check.js`, Google Trends and the web. Out of it come 5-8 hot topics and the latest or coming events. The user wants stories on what people are watching right now, so do not think of stories before this is done.
+1. **Research first**, every time, following `references/trends.md`: YouTube Studio Research, our own channel, `scripts/trend_check.js`, Google Trends and the web. Out of it come 5-8 hot topics and the latest or coming events. The user wants stories on what people are watching right now, so do not think of stories before this is done.
 2. Read `references/stories.md`: the six engines, the pick test and the output format. Note what is used already: the project folders and `STORIES.md` in the Shorts folder.
 3. Think of 15-20 candidates, each from a hot topic or an event of step 1: originals on that topic, true stories found in the research, and moral stories (`references/moral-stories.md`). The shares for the final list are in `trends.md`, section 4. Score them, then run the crowd check from `stories.md` and drop the burnt ones. The first ideas that come to mind are the ones every AI channel posted this week, so go past them.
 4. Open at least two sources for each survivor and check the hook, the key numbers and above all the twist. Drop the story if the twist does not hold.
@@ -292,7 +292,7 @@ Follow `references/upload.md`: Claude puts everything into Drive itself, the big
 |---|---|---|
 | `steps.py` | checks setup, lists styles, saves platform and style, shows done / now / next | all |
 | `styles.py` | used by the others: reads and checks the style files | - |
-| `trend_check.js`, `shorts_feed.js`, `crowd_check.js` | run in the browser on youtube.com: what is hot, what the Shorts feed serves, what is overused | 1 |
+| `trend_check.js`, `crowd_check.js` | run in the browser on youtube.com: what is hot, what is overused | 1 |
 | `clean_words.py`, `split_voice.py`, `join_voice.py` | word times; cut a part at its pauses; one voice track from the parts | 3 |
 | `plan_cuts.py` | cut times, makes `project.json` | 4 |
 | `codex_image.py` | platform codex: draws one image or a whole `images.json`; removes the background of figures | 4, 8 |

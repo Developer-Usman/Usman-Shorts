@@ -10,20 +10,21 @@ Contents: 1 the sources, 2 find the hot topics, 3 latest events, 4 from topic to
 |---|---|---|
 | A | Studio **Research**: https://studio.youtube.com > Insights > Research | which Shorts beat their own channel's normal views |
 | B | Studio **Overview** and **Audience** (same page, other tabs) | what our own viewers watch and where they live |
-| C | **Shorts feed**: https://www.youtube.com/shorts | what YouTube is serving right now |
-| D | `scripts/trend_check.js` on youtube.com | the fastest story Shorts of the last 45 days |
-| E | **Google Trends** and the web | latest events and what people search |
-| F | TikTok's trend list | extra, often empty |
+| C | `scripts/trend_check.js` on youtube.com | the fastest story Shorts of the last 45 days |
+| D | **Google Trends** and the web | latest events and what people search |
+| E | TikTok's trend list | extra, often empty |
 
-Try A to E every time; "did not check" is not a result. If one fails, repeat it once, then name it with the reason in the source line (section 5). If everything fails, say so plainly and ask whether to continue on older data; never present old numbers as today's.
+Try A to D every time; "did not check" is not a result. If one fails, repeat it once, then name it with the reason in the source line (section 5). If everything fails, say so plainly and ask whether to continue on older data; never present old numbers as today's.
 
-Use the built-in browser, in tabs of your own. A and B need the user's sign-in; if Studio shows a sign-in page, ask the user to sign in and do C to E meanwhile. Only read: change nothing in Studio, and like, comment on or subscribe to nothing.
+Do not use the youtube.com/shorts feed (the user's rule, 2027-01-02): it serves comedy, edits and ads that have nothing to do with our stories, and they spoil the research.
+
+Use the built-in browser, in tabs of your own. A and B need the user's sign-in; if Studio shows a sign-in page, ask the user to sign in and do C and D meanwhile. Only read: change nothing in Studio, and like, comment on or subscribe to nothing.
 
 ### A. Studio Research
 Set the viewport to 1400x1100 (`desktop` again at the end) and wait about 10 s: the page is empty at first. Read with `get_page_text`.
 
 1. **Without a search**: the row "Shorts getting more views than usual" holds about 24 Shorts chosen for this channel's niche. Each has subscribers, outlier score, views and age. Look at the long videos' row too, for topics.
-2. **5-7 searches**: two on what works on our channel (husband and wife, mother-in-law, family secret), two on true stories ("true story animated", "real life hero"), one on moral stories ("moral story animated", "sabaq amoz kahani", "karma story"), one on the event or topic found in E, one in Hindi or Roman Urdu. Set type **Shorts**, then **Publish date > Last 7 days**, or 30 days if little comes back. The menu opens slowly, sometimes after more than 5 s, and a click too early lands on a video: take a screenshot, click only when the menu is there, and check that the button now reads "Last 30 days" before using the results. Hover a strong hit for **More like this**.
+2. **5-7 searches**: two on what works on our channel (husband and wife, mother-in-law, family secret), two on true stories ("true story animated", "real life hero"), one on moral stories ("moral story animated", "sabaq amoz kahani", "karma story"), one on the event or topic found in D, one in Hindi or Roman Urdu. Set type **Shorts**, then **Publish date > Last 7 days**, or 30 days if little comes back. The menu opens slowly, sometimes after more than 5 s, and a click too early lands on a video: take a screenshot, click only when the menu is there, and check that the button now reads "Last 30 days" before using the results. Hover a strong hit for **More like this**.
 3. Without a date filter old giants (1-3 years) are mixed in. They prove a topic lasts, not that it is hot.
 
 **Outlier score** is how far a video beats its own channel's earlier videos: 5x is strong, 10x and more means the topic or story did it. Very new videos and tiny channels often have no score; then compare views with subscribers (350K views on 300 subscribers is a hit). "Watched by my viewers" is a filter YouTube describes but this channel did not have it on 2027-01-02; use it once it appears. Do not press "Analyse videos" or Ask Studio: reading the rows is enough.
@@ -31,22 +32,19 @@ Set the viewport to 1400x1100 (`desktop` again at the end) and wait about 10 s: 
 ### B. Our own channel
 Overview: views of the last 48 hours per video. Audience: top countries, age, "Popular with different audiences", "What your audience watches". Content: how many stayed instead of swiping away. Our own hit counts more than a stranger's: it was measured on our viewers. The top country decides which Trends page is read first and which places and customs a story uses.
 
-### C. Shorts feed
-Front the tab, run `scripts/shorts_feed.js`, press Down 12 times 4 s apart, run it again. It returns views, views per day, age, likes and channel size. The feed is mixed (comedy, edits, ads): ignore ads and take **topics and feelings** from it, such as kindness, mothers, school, a famous building. It is personal to this account, so it is a hint and never proof on its own. It also adds to the account's watch history, so keep it to these 12.
-
-### D. trend_check.js
-Run it on a youtube.com page. Change some of the searches in `Q` each time and add the user's theme and the topics from A and E.
+### C. trend_check.js
+Run it on a youtube.com page. Change some of the searches in `Q` each time and add the user's theme and the topics from A and D.
 
 - **perDay** shows speed now. **views against subs** matters more: 1M views on a channel with 6,000 subscribers means the *story* did it.
 - **likePct** shows love: 5% and more is strong here, 1-2% is curiosity only.
 - The script can take longer than the browser tool's 45 s limit. That is not a failure: wait with the `wait` action and read the result, do not start it again.
 - `empty` searches returned nothing; repeat once. `errors` above 10: run again.
 
-### E. Google Trends and the web
+### D. Google Trends and the web
 - `https://trends.google.com/trending?geo=IN&hours=168`, then `geo=PK`, then `geo=US`. Order by our top countries in B. Most rows are sport, films, prices and exams: pick the two or three with a human story in them.
 - 3-5 web searches with the month and year, see section 3.
 
-### F. Others
+### E. Others
 `https://ads.tiktok.com/creative/creativeCenter/trends/hashtag?period=7&region=US`: signed out it shows only the top 3. Instagram and Facebook show almost nothing without a sign-in: say they were not checked.
 
 ## 2. Find the hot topics
@@ -105,7 +103,7 @@ Start the list, in chat and in `STORIES.md`, in the user's language:
 
 ```
 ## Taaza data (YYYY-MM-DD)
-**Dekha gaya:** Studio Research ✓ · Apna channel ✓ · Shorts feed ✓ · YouTube search ✓ · Google Trends IN, PK, US ✓ · Web ✓ · TikTok ✗ (wajah)
+**Dekha gaya:** Studio Research ✓ · Apna channel ✓ · YouTube search ✓ · Google Trends IN, PK, US ✓ · Web ✓ · TikTok ✗ (wajah)
 
 | Garam topic | Heat | Saboot (video, views, umar, outlier ya subs) | Log kyun dekh rahe hain |
 |---|---|---|---|
