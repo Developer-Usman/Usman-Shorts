@@ -1,4 +1,6 @@
-# Audit: does it match the reference?
+# Audit of the video: does it match the reference?
+
+This is the part for test and final video of the audit that every step has (`step-audits.md`). `step_audit.py test` or `final` runs the numbers below and more, and records the pass.
 
 Run this after **every** render, test or final, before sending the video. The user asked for it: a video that does not match the reference gets fixed, not delivered with excuses.
 

@@ -1,6 +1,7 @@
-LAST UPDATED: 02 January 2027, 01:35 AM
+LAST UPDATED: 02 January 2027, 04:39 PM
 
 HISTORY
+02 January 2027, 04:39 PM: Every step is audited and fixed before the result is handed over: new step_audit.py and step-audits.md
 02 January 2027, 01:35 AM: Story research no longer uses the Shorts feed
 02 January 2027, 01:14 AM: Story research: Studio Research, hot topics, latest events; moral stories
 01 January 2027, 12:46 AM: Dubbing: per-voice loudness (gain.json) and checks; upload: check the pinned comment on the public page

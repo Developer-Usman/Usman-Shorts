@@ -13,7 +13,8 @@ Reply in the language the user writes in (Roman Urdu for Roman Urdu). Scripts an
 
 1. **New story or video?** Do step 0 first: ask for the platform, showing all steps that follow, then ask for the style, then check the setup. Nothing else before both answers, not even the trend search (unless the user asked only for research).
 2. **Existing video?** Run `steps.py` in its folder: it shows what is done, what is now and what comes next. Continue there, on the platform and in the style of `platform.json`.
-3. Read the reference before doing a step; it holds the measured values and the mistakes to avoid.
+3. **Audit every step before the user gets its result**, fix what the audit finds, audit again, and only then deliver: `references/step-audits.md`. No step is exempt, and no reminder is needed.
+4. Read the reference before doing a step; it holds the measured values and the mistakes to avoid.
 
 | The user says | Step | Read first |
 |---|---|---|
@@ -28,7 +29,7 @@ Reply in the language the user writes in (Roman Urdu for Roman Urdu). Scripts an
 | "test theek hai, baqi banao" | 4 the rest, then 6, 7, 8 without a stop if Claude animates | the platform's reference, `render.md`, `audit.md`, `thumbnail.md` |
 | "clips daal diye, final render karo" | 6, 7, 8 without a stop | `render.md`, `audit.md`, `thumbnail.md` |
 | "music thora tez", "shot 7 hata do" | 6 Changes | `render.md` |
-| "audit karo", "reference jaisi hai ya nahi" | 7 Audit | `audit.md` |
+| "audit karo", "reference jaisi hai ya nahi" | 7 Audit; "script ka audit", "SEO check karo" and the like: that step | `audit.md`, `step-audits.md` |
 | "thumbnail banao", "upload pack do" | 8 Upload pack | `thumbnail.md` |
 | "SEO karo", "SEO file bana do", "upload settings do", "startzelvaseo" | 9 SEO | `seo.md` |
 | "dub banao", "Spanish audio banao", "dubs YouTube par lagani hain" | 10 Dubs | `dubbing.md` |
@@ -41,15 +42,18 @@ Reply in the language the user writes in (Roman Urdu for Roman Urdu). Scripts an
 
 **Stop for the user only here:** the platform; the style; choosing the story; approving the script; listening to the voice; who animates (`codex`, `gemini`); the test of the first 3 shots; the remaining clips, if the user makes them; the finished video; the upload (who does it, and the time). A missing login or a needed install also stops. Between these points keep going without asking.
 
-**End every message at a stop with where we are**, in the user's language, three short lines:
+**End every message at a stop with where we are**, in the user's language, four short lines:
 
 > **Ho gaya:** Step 2, script aur fact check.
+> **Audit:** pass. 1 cheez theek ki: title 54 huroof ka tha, ab 46.
 > **Agla kaam:** Step 3, awaz ElevenLabs se. Is ke liye ElevenLabs connected hona chahiye.
 > **Aap se chahiye:** script parh kar "theek hai" likhein.
 
-Name in the second line whatever the next step needs (a login, credits, a tool, time), so the user can prepare it.
+Name in the line "Agla kaam" whatever the next step needs (a login, credits, a tool, time), so the user can prepare it.
 
 ## Fixed rules
+
+- **Audited before delivered.** Stories, script, voice, pictures, test, sounds, final video, pack, thumbnail, SEO, dubs, upload folder and upload: measure, look, fix, measure again, record, then hand over (`references/step-audits.md`). Something that cannot be fixed is said first, never hidden under "ho gaya".
 
 | Claude | User |
 |---|---|
@@ -93,6 +97,7 @@ music.mp3  sfx/                                                               st
 TEST.mp4           first 3 shots                                              step 6
 <Title>.mp4        finished video (older folders: FINAL.mp4)                  step 6
 AUDIT.md  _audit/  result of the last audit, frame sheets                     step 7
+audits.json        which steps passed their audit, with what was fixed         all
 UPLOAD-PACK.md     titles, thumbnail prompt, pinned comment, sources          step 8
 SEO-<Title>.md, <Title> - subtitles-en.srt                                    step 9
 dubs/<code>/       audio, subtitles and text in other languages               step 10
@@ -126,7 +131,8 @@ When the user types **create stories** (or asks for ideas in any words), ask onl
 2. Read `references/stories.md`: the six engines, the pick test and the output format. Note what is used already: the project folders and `STORIES.md` in the Shorts folder.
 3. Think of 15-20 candidates, each from a hot topic or an event of step 1: originals on that topic, true stories found in the research, and moral stories (`references/moral-stories.md`). The shares for the final list are in `trends.md`, section 4. Score them, then run the crowd check from `stories.md` and drop the burnt ones. The first ideas that come to mind are the ones every AI channel posted this week, so go past them.
 4. Open at least two sources for each survivor and check the hook, the key numbers and above all the twist. Drop the story if the twist does not hold.
-5. Write the research summary (sources, topics, events), the stories and the full script of the best one, save them, show them, and ask which number to make.
+5. Write the research summary (sources, topics, events), the stories and the full script of the best one, and save them.
+6. Audit the list with `step_audit.py stories` and `step-audits.md`, fix it, then show it and ask which number to make.
 
 ## Step 2 - Script, then facts
 
@@ -139,7 +145,7 @@ Follow the beat plan in `references/stories.md`. Write 150-240 words, for 62-100
 
 **Fact-check before the voiceover.** Once the voice is recorded, fixing a wrong detail costs a new take, new timings and new cuts. Last time the check came after the render, and "swollen shut" turned out to be unsupported. Open at least two sources, check each number, date, name and injury, and correct the script. In `SCRIPT.md`, list what each source confirmed, where sources disagree, and what stayed unverified.
 
-Make the video folder `Video-N-Short-Name/`, run `steps.py choose <platform>` and `steps.py style <name>` in it, save `SCRIPT.md` with 5 titles (a contradiction plus one emoji), then get the user's OK on the script.
+Make the video folder `Video-N-Short-Name/`, run `steps.py choose <platform>` and `steps.py style <name>` in it, save `SCRIPT.md` with 5 titles (a contradiction plus one emoji), audit it (`step_audit.py script`), then get the user's OK on the script.
 
 ## Step 3 - Voiceover and word times
 
@@ -149,7 +155,7 @@ First check that ElevenLabs answers and tell the user the credits (`platforms.md
 <py> <skill>/scripts/clean_words.py voice/01.mp3 _work/transcript-01.json voice/01.json
 ```
 
-It removes tone tags that leak into the transcript and warns when the transcript belongs to another take. For a longer pause inside a part, cut it with `split_voice.py`. Then list the parts in `voice.json` and run `join_voice.py`, which makes the final `voiceover.mp3` and `words.json` at matched loudness. Let the user listen before any picture is made.
+It removes tone tags that leak into the transcript and warns when the transcript belongs to another take. For a longer pause inside a part, cut it with `split_voice.py`. Then list the parts in `voice.json` and run `join_voice.py`, which makes the final `voiceover.mp3` and `words.json` at matched loudness. Audit it (`step_audit.py voice`), then let the user listen before any picture is made.
 
 ## Step 4 - Pictures and clips
 
@@ -197,7 +203,7 @@ If a picture or clip is refused or wrong, rewrite its prompts as the reference s
 
 ## Step 5 - Music and sound effects
 
-Both are covered in `references/elevenlabs.md`. Music is one instrumental track a little longer than the video. For effects, go through the shot list and make 10-15 short sounds: ambience beds for each location, one specific sound per big action, plus a reusable whoosh, boom and heartbeat. Plan about 20 low hits or impacts a minute, placed on camera arrivals and reveals. Save them as `sfx/<name>.mp3`.
+Both are covered in `references/elevenlabs.md`. Music is one instrumental track a little longer than the video. For effects, go through the shot list and make 10-15 short sounds: ambience beds for each location, one specific sound per big action, plus a reusable whoosh, boom and heartbeat. Plan about 20 low hits or impacts a minute, placed on camera arrivals and reveals. Save them as `sfx/<name>.mp3`. When they are placed in `project.json`, audit them (`step_audit.py sound`) before the render.
 
 ## Step 6 - Render
 
@@ -215,7 +221,7 @@ Only then send the user the video with its location. Mention any weak shots that
 
 ## Step 7 - Audit (after every test and every final render)
 
-Read `references/audit.md` and follow it: run `audit.py` (or `audit.py TEST.mp4`), look at every frame sheet, compare with the reference, fix, render and audit again until it matches. Write `AUDIT.md`. The user also starts this with "audit karo".
+Read `references/audit.md` and follow it: run `step_audit.py final` (or `step_audit.py test`), which includes `audit.py`, look at every frame sheet, compare with the reference, fix, render and audit again until it matches. Write `AUDIT.md` and record the pass with `--ok`. The user also starts this with "audit karo".
 
 ## Step 8 - Upload pack
 
@@ -226,6 +232,8 @@ Save it as `UPLOAD-PACK.md` as soon as the final video passes the audit:
 - A pinned comment asking the viewer a question (the SEO file later holds the final wording).
 - Sources, and which moments are dramatised.
 
+Audit both before sending them: `step_audit.py pack` and `step_audit.py thumbnail`.
+
 Description, tags, hashtags and settings do not belong in the pack: they come from step 9, and two versions lead to the wrong one being pasted. End the delivery message by telling the user to write "SEO karo".
 
 ## Step 9 - SEO and upload settings
@@ -234,13 +242,13 @@ When the user asks for SEO, a description or upload settings, follow `references
 
 1. `SEO-<Title>.md` in the format of `seo-template.md`, with every text and setting for YouTube, TikTok, Instagram and Facebook.
 2. `<Title> - subtitles-en.srt` with `make_srt.py`.
-3. Check with `seo_check.py "SEO-<Title>.md"` until it says "ready for upload".
+3. Audit with `step_audit.py seo` (it runs `seo_check.py`) until nothing is left to fix, then record it.
 
 The user attaches the SEO file to Claude in Chrome, types only `YouTube` (or another site), and uploads the video themselves. With the automatic upload (steps 11 and 12) the extension is not used for YouTube, only for the other sites.
 
 ## Step 10 - Dubs in other languages (only when asked)
 
-When the user says "dub banao", "Spanish audio banao", "languages add karni hain" or similar, follow `references/dubbing.md`. It makes an audio file, subtitles and a translated title and description per language (default: Spanish, German, French, Portuguese, Japanese, Hindi), under the video's own music and effects, with `scripts/dub.py`. **Urdu** (one audio with several voices, for Urdu and Hindi) has its own way there, with `scripts/dub_voices.py`. Audio and text only, never a dubbed video. Always finish with `dub.py upload`: it writes `dubs/DUBS-<Video name>.md`, the file the user gives to the Claude Chrome extension to add the dubs on YouTube. After the SEO is done, offer it in one line with the credit cost.
+When the user says "dub banao", "Spanish audio banao", "languages add karni hain" or similar, follow `references/dubbing.md`. It makes an audio file, subtitles and a translated title and description per language (default: Spanish, German, French, Portuguese, Japanese, Hindi), under the video's own music and effects, with `scripts/dub.py`. **Urdu** (one audio with several voices, for Urdu and Hindi) has its own way there, with `scripts/dub_voices.py`. Audio and text only, never a dubbed video. Audit with `step_audit.py dubs`. Always finish with `dub.py upload`: it writes `dubs/DUBS-<Video name>.md`, the file the user gives to the Claude Chrome extension to add the dubs on YouTube. After the SEO is done, offer it in one line with the credit cost.
 
 ## Step 11 - Upload folder (every video)
 
@@ -250,7 +258,7 @@ When SEO and the dubs the user wants are done, make the upload folder without be
 <py> <skill>/scripts/upload_folder.py --at "YYYY-MM-DD HH:MM"
 ```
 
-It writes `Drive-Upload/` with everything the automatic upload needs and `UPLOAD-GUIDE.md` in Roman Urdu. Give the user the folder, the public time, and the choice: upload it themselves with the guide, or write "is video ko upload kro".
+It writes `Drive-Upload/` with everything the automatic upload needs and `UPLOAD-GUIDE.md` in Roman Urdu. Audit it with `step_audit.py upload`. Give the user the folder, the public time, and the choice: upload it themselves with the guide, or write "is video ko upload kro".
 
 ## Step 12 - Upload (only when the user asks)
 
@@ -271,6 +279,7 @@ Follow `references/upload.md`: Claude puts everything into Drive itself, the big
 | `code-video.md` | platform code: kits, steps, maps, what differs from a kit's `STYLE.md` |
 | `animation.md` | codex, gemini with Claude animating: `SHOTS.md`, `images.json`, `animation.json`: formats, prompt rules, camera and pose recipes |
 | `render.md` | every field of `project.json`, levels |
+| `step-audits.md` | the audit every step passes before the user gets it: the round, what to check per step, what the user sees |
 | `audit.md` | the check after every render |
 | `thumbnail.md` | thumbnail prompt and image |
 | `seo.md` | step 9 from finding the video to handing over the file |
@@ -303,7 +312,8 @@ Follow `references/upload.md`: Claude puts everything into Drive itself, the big
 | `derive_image.py` | only when the user asks: silhouettes, paper cut-outs, simple props and backdrops by code | 4 |
 | `contact_sheet.py`, `measure.py` | look at clips; movement and colour of clips | 4, 6 |
 | `render.py` | the video: `--check`, `--first 3`, or all | 6 |
-| `audit.py` | PASS or FIX against the style's targets | 7 |
+| `step_audit.py` | the audit of every step: PASS, FIX, LOOK; `--ok` records it in `audits.json` | all |
+| `audit.py` | PASS or FIX of a video against the style's targets, used by `step_audit.py` | 7 |
 | `youtube_data.js` | run in the browser on youtube.com: suggestions, strongest Shorts, tags | 9 |
 | `make_srt.py`, `seo_check.py` | English subtitles; checks the SEO file | 9 |
 | `dub.py` | `lines`, `build <code>`, then `upload` | 10 |

@@ -131,4 +131,4 @@ Open with **Taaza data (date)** in the format of `references/trends.md`, section
 **Bheer:** open or busy, with the numbers
 **Sach:** what two opened sources confirm, what is disputed, with links
 ```
-Mark the best one and write its **full English script** straight away, with speakers marked and word count, so there is something finished to react to. End by asking which number to produce.
+Before showing it, audit the list (`step-audits.md`, step 1). Mark the best one and write its **full English script** straight away, with speakers marked and word count, so there is something finished to react to. End by asking which number to produce.

@@ -21,6 +21,7 @@ This is a Shorts folder for the skill `story-shorts-maker`, which is included in
 - Main title and description: simple English. The audience is Pakistan, India and Bangladesh first.
 - No captions on the picture. About one picture per phrase (0.8 to 2 s). Night scenes lit by lamps. Channel length is 41 to 80 s.
 - Every story list starts with the research in the skill's `references/trends.md` (Studio Research, own channel, YouTube search, Google Trends, web; never the youtube.com/shorts feed): hot topics and latest events first, then stories. Of five stories at least 3 follow a hot topic, 1 a latest or coming event, 1 is true with two sources, 1 is a moral story (`references/moral-stories.md`); one story may fill two places.
+- **Every step is audited before the user gets its result** (stories, script, voice, pictures, sounds, test, final video, pack, thumbnail, SEO, dubs, upload folder, upload): `step_audit.py <step>`, look, fix, audit again, record with `--ok`, then deliver with one audit line. Rules in the skill's `references/step-audits.md`.
 - Our own stories and scripts only; a true event may be told from our own sources. Learn technique from the channel; never copy its stories, drawings or characters.
 - Never change `AhtyshamAfzal-v3/`: it is the user's original kit.
 - Claude cannot hear: ask the user to listen before upload.

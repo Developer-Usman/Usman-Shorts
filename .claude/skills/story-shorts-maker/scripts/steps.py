@@ -8,7 +8,7 @@
   python steps.py animate "Kling" --clips 5,10    or another tool, with the clip lengths it offers in seconds
   python steps.py                             run in the video folder: what is done, what is now, what comes next"""
 import glob, importlib.util, json, os, re, shutil, subprocess, sys
-import styles
+import step_audit, styles
 
 sys.stdout.reconfigure(encoding="utf-8")
 NAMES = {"google": "Google AI (Flow / Veo)", "codex": "Codex / ChatGPT", "gemini": "Gemini", "code": "Claude code (Remotion 3D, no AI images)"}
@@ -119,10 +119,25 @@ def status():
              ("8 Thumbnail", bool(glob.glob(glob.escape(base) + " - thumbnail.*")), "made on the chosen platform"),
              ("9 SEO", bool(glob.glob("SEO-*.md")), "the user says: SEO karo"),
              ("11 Upload folder", os.path.exists("Drive-Upload/READY.txt"), "Drive-Upload/, after the dubs (upload_folder.py)")]
-    todo = [r for r in rows if not r[1]]
+    # Every step needs its audit (references/step-audits.md). Videos finished before this rule, without audits.json, are left alone.
+    keys = {"2 Script": "script", "3 Voice": "voice", "4 Test, 3 shots": "test", "5 Music, effects": "sound", "6 Final video": "final",
+            "8 Upload pack": "pack", "8 Thumbnail": "thumbnail", "9 SEO": "seo", "11 Upload folder": "upload"}
+    before = not os.path.exists("audits.json") and os.path.exists("Drive-Upload/READY.txt")
+    need = {}
     for r in rows:
-        mark = "DONE" if r[1] else "NOW " if r is todo[0] else "NEXT" if len(todo) > 1 and r is todo[1] else "    "
-        print(f"{mark}  {r[0]:18s} {r[2]}")
+        k = keys.get(r[0])
+        if k and r[1] and not before and not (k == "test" and (os.path.exists(final) or not os.path.exists("TEST.mp4"))):
+            if (s := step_audit.state(k)) != "ok":
+                need[r[0]] = f"step_audit.py {k}" + (" again, the file changed after its audit" if s == "old" else "")
+    if not before and glob.glob("dubs/*/* Audio.mp3") and (s := step_audit.state("dubs")) != "ok":
+        rows.insert(-1, ("10 Dubs", True, "dubs/"))
+        need["10 Dubs"] = "step_audit.py dubs" + (" again, a file changed after its audit" if s == "old" else "")
+    todo = [r for r in rows if not r[1] or r[0] in need]
+    for r in rows:
+        mark = "AUDIT" if r[0] in need else "DONE" if r[1] else "NOW" if r is todo[0] else "NEXT" if len(todo) > 1 and r is todo[1] else ""
+        print(f"{mark:5s} {r[0]:18s} {need.get(r[0], r[2])}")
+    if need:
+        print("AUDIT = made, but not checked: audit and fix it before the user gets it or the next step starts.")
     if not todo:
         print("All steps are done. Only when asked: 10 Dubs, 12 Upload (references/upload.md).")
 
